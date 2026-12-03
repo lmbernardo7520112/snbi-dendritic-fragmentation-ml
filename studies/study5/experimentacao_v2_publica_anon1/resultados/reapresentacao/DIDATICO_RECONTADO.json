@@ -1,0 +1,67 @@
+{
+  "rows": [
+    {
+      "estado": "antes",
+      "positivos": "669/1180",
+      "negativos incluídos": "0/65",
+      "previsto em unknown": 7771
+    },
+    {
+      "estado": "depois_update10",
+      "positivos": "1134/1180",
+      "negativos incluídos": "1/65",
+      "previsto em unknown": 147573
+    }
+  ],
+  "initial_loss_numpy": 0.9444090608599417,
+  "post_loss_numpy": 0.6963581249662323,
+  "numeric_counts": {
+    "antes": {
+      "TP": 669,
+      "FP": 0,
+      "FN": 511,
+      "TN": 65,
+      "positive_hit": 669,
+      "positive_total": 1180,
+      "negative_included": 0,
+      "negative_total": 65,
+      "positive_recovery": 0.5669491525423729,
+      "negative_fraction": 0.0,
+      "conditional_dice": 0.7236343969713358,
+      "conditional_iou": 0.5669491525423729,
+      "conditional_precision": 1.0,
+      "conditional_accuracy": 0.5895582329317269,
+      "unknown_predicted": 7771,
+      "unknown_total": 236899,
+      "valid_pixels": 238144,
+      "invalid_pixels": 0,
+      "known_coverage": 0.0052279293200752485,
+      "global_metrics_eligible": false,
+      "scope": "conditional_on_directed_known_valid_support"
+    },
+    "depois_update10": {
+      "TP": 1134,
+      "FP": 1,
+      "FN": 46,
+      "TN": 64,
+      "positive_hit": 1134,
+      "positive_total": 1180,
+      "negative_included": 1,
+      "negative_total": 65,
+      "positive_recovery": 0.9610169491525423,
+      "negative_fraction": 0.015384615384615385,
+      "conditional_dice": 0.9796976241900648,
+      "conditional_iou": 0.9602032176121931,
+      "conditional_precision": 0.9991189427312775,
+      "conditional_accuracy": 0.9622489959839358,
+      "unknown_predicted": 147573,
+      "unknown_total": 236899,
+      "valid_pixels": 238144,
+      "invalid_pixels": 0,
+      "known_coverage": 0.0052279293200752485,
+      "global_metrics_eligible": false,
+      "scope": "conditional_on_directed_known_valid_support"
+    }
+  },
+  "independent_validation": false
+}

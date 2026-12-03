@@ -1,0 +1,51 @@
+{
+  "id": "T67_AJUSTE_02",
+  "frame": 67,
+  "cvat_frame": 3,
+  "previous_proposal_id": "T67_TEMP",
+  "previous_box_native_xyxy": [
+    1050,
+    690,
+    1070,
+    710
+  ],
+  "new_box_native_xyxy": [
+    1058,
+    712,
+    1078,
+    732
+  ],
+  "box_convention": "[x0,y0,x1,y1);native pixel indices",
+  "technical_display_translation_native_xy": [
+    8,
+    22
+  ],
+  "human_suggested_display_ranges_native_px": {
+    "x": [
+      5,
+      10
+    ],
+    "y": [
+      20,
+      25
+    ]
+  },
+  "choice_author": "IA;technical display choice within human suggested ranges",
+  "status": "APPROXIMATE_REGION_CONFIRMED_ENDPOINT_INDETERMINATE",
+  "label": "guia IA ajustada por orientação humana; região aproximada confirmada, terminação indeterminada",
+  "box_size_native_px": [
+    20,
+    20
+  ],
+  "exact_human_endpoint": null,
+  "localization_uncertainty_numeric": null,
+  "temporal_correspondence": null,
+  "measured_portion_displacement": null,
+  "whole_box_membership": null,
+  "human_source_sha256": "7012a06ed4c0f12e31b2b345daebb824773b8293a11df00d8c3da43b37b26d54",
+  "human_approximate_region_confirmed": true,
+  "human_confirmation_source_sha256": "2d68ce44d2cffa3daf05a6e8a4ed9028d17a895219fae221bef0e5deeab7a600",
+  "review_closed": true,
+  "endpoint_status": "INDETERMINATE_VISUAL_CONFOUNDING_WITH_NEIGHBOR",
+  "whole_frame_review": false
+}

@@ -1,0 +1,580 @@
+{
+  "status": "PASS",
+  "tested_standard_zip_sha256": "47e14b3f135de334ee5ddb5bc64be9434bb8c690952fe4b8bf9d14ac4a9b3f64",
+  "tested_optional_zip_sha256": "54bdafe714ee5f06d2ead01455a2e0f8e6cfea8a04fac8106365e99de4d6c7a4",
+  "modes": {
+    "standard": {
+      "execution": {
+        "status": "PASS",
+        "execution_mode": "standard",
+        "fresh_kernel": true,
+        "seconds": 14.803656291001971,
+        "code_cells": 30,
+        "errors": 0,
+        "embedded_figures": 20,
+        "execution_log": [
+          {
+            "cell": 1,
+            "id": "preparar",
+            "execution_count": 1
+          },
+          {
+            "cell": 3,
+            "id": "A-panorama",
+            "execution_count": 2
+          },
+          {
+            "cell": 5,
+            "id": "B-codigo",
+            "execution_count": 3
+          },
+          {
+            "cell": 7,
+            "id": "B-validade",
+            "execution_count": 4
+          },
+          {
+            "cell": 9,
+            "id": "C-uniao",
+            "execution_count": 5
+          },
+          {
+            "cell": 10,
+            "id": "C-p01",
+            "execution_count": 6
+          },
+          {
+            "cell": 12,
+            "id": "D-canais",
+            "execution_count": 7
+          },
+          {
+            "cell": 13,
+            "id": "D-arquitetura",
+            "execution_count": 8
+          },
+          {
+            "cell": 15,
+            "id": "D-comparar",
+            "execution_count": 9
+          },
+          {
+            "cell": 16,
+            "id": "D-sam-protocolos",
+            "execution_count": 10
+          },
+          {
+            "cell": 18,
+            "id": "R-tabelas",
+            "execution_count": 11
+          },
+          {
+            "cell": 20,
+            "id": "E-exemplo",
+            "execution_count": 12
+          },
+          {
+            "cell": 22,
+            "id": "F-papeis",
+            "execution_count": 13
+          },
+          {
+            "cell": 23,
+            "id": "F-curvas",
+            "execution_count": 14
+          },
+          {
+            "cell": 25,
+            "id": "G-nominal",
+            "execution_count": 15
+          },
+          {
+            "cell": 27,
+            "id": "G-contagemvisual",
+            "execution_count": 16
+          },
+          {
+            "cell": 28,
+            "id": "G-substituicoes",
+            "execution_count": 17
+          },
+          {
+            "cell": 30,
+            "id": "G-fcs-recontagem",
+            "execution_count": 18
+          },
+          {
+            "cell": 31,
+            "id": "G-fcs-visual",
+            "execution_count": 19
+          },
+          {
+            "cell": 33,
+            "id": "G-didatico-resultados",
+            "execution_count": 20
+          },
+          {
+            "cell": 35,
+            "id": "H-versoes",
+            "execution_count": 21
+          },
+          {
+            "cell": 37,
+            "id": "I-recibo",
+            "execution_count": 22
+          },
+          {
+            "cell": 38,
+            "id": "I-opcional",
+            "execution_count": 23
+          },
+          {
+            "cell": 40,
+            "id": "J-sequencia",
+            "execution_count": 24
+          },
+          {
+            "cell": 41,
+            "id": "J-limites-visuais",
+            "execution_count": 25
+          },
+          {
+            "cell": 43,
+            "id": "J-controles",
+            "execution_count": 26
+          },
+          {
+            "cell": 44,
+            "id": "J-fluxos-preservados",
+            "execution_count": 27
+          },
+          {
+            "cell": 46,
+            "id": "J-aritmetica",
+            "execution_count": 28
+          },
+          {
+            "cell": 49,
+            "id": "K-matriz-compacta",
+            "execution_count": 29
+          },
+          {
+            "cell": 50,
+            "id": "K-contadores",
+            "execution_count": 30
+          }
+        ],
+        "local_validation_only": true,
+        "Colab_remote_verified": false
+      },
+      "verification": {
+        "status": "PASS",
+        "execution_mode": "standard",
+        "notebook_cells": 52,
+        "executed_code_cells": 30,
+        "embedded_figures_byte_verified": 20,
+        "figures_with_immediate_interpretation": 20,
+        "frozen_files_verified": 162,
+        "canonical_loss_metrics_and_historical_macro_verified": true,
+        "v1_baseline_files_unchanged": 0,
+        "current_parent_checkpoint_loads": 0,
+        "current_optional_checkpoint_loads": 0,
+        "current_neural_forwards": 0,
+        "current_optimizer_updates": 0,
+        "new_flow_fields": 0,
+        "historical_training_demonstrated": true,
+        "new_training_required_by_supplied_text": false,
+        "independent_test_established": false,
+        "remote_Colab_verified": false
+      },
+      "tests_passed": 31,
+      "root": "/tmp/study5_214_v2_standard_1g66rgno",
+      "all_frozen_runtime_inputs_equal": true,
+      "notebook_diff_only_explicit_optional_flag": false,
+      "neural_forwards": 0,
+      "optimizer_updates": 0,
+      "safe_checkpoint_loads": 0
+    },
+    "optional-io": {
+      "execution": {
+        "status": "PASS",
+        "execution_mode": "optional-io",
+        "fresh_kernel": true,
+        "seconds": 16.688861474998703,
+        "code_cells": 30,
+        "errors": 0,
+        "embedded_figures": 20,
+        "execution_log": [
+          {
+            "cell": 1,
+            "id": "preparar",
+            "execution_count": 1
+          },
+          {
+            "cell": 3,
+            "id": "A-panorama",
+            "execution_count": 2
+          },
+          {
+            "cell": 5,
+            "id": "B-codigo",
+            "execution_count": 3
+          },
+          {
+            "cell": 7,
+            "id": "B-validade",
+            "execution_count": 4
+          },
+          {
+            "cell": 9,
+            "id": "C-uniao",
+            "execution_count": 5
+          },
+          {
+            "cell": 10,
+            "id": "C-p01",
+            "execution_count": 6
+          },
+          {
+            "cell": 12,
+            "id": "D-canais",
+            "execution_count": 7
+          },
+          {
+            "cell": 13,
+            "id": "D-arquitetura",
+            "execution_count": 8
+          },
+          {
+            "cell": 15,
+            "id": "D-comparar",
+            "execution_count": 9
+          },
+          {
+            "cell": 16,
+            "id": "D-sam-protocolos",
+            "execution_count": 10
+          },
+          {
+            "cell": 18,
+            "id": "R-tabelas",
+            "execution_count": 11
+          },
+          {
+            "cell": 20,
+            "id": "E-exemplo",
+            "execution_count": 12
+          },
+          {
+            "cell": 22,
+            "id": "F-papeis",
+            "execution_count": 13
+          },
+          {
+            "cell": 23,
+            "id": "F-curvas",
+            "execution_count": 14
+          },
+          {
+            "cell": 25,
+            "id": "G-nominal",
+            "execution_count": 15
+          },
+          {
+            "cell": 27,
+            "id": "G-contagemvisual",
+            "execution_count": 16
+          },
+          {
+            "cell": 28,
+            "id": "G-substituicoes",
+            "execution_count": 17
+          },
+          {
+            "cell": 30,
+            "id": "G-fcs-recontagem",
+            "execution_count": 18
+          },
+          {
+            "cell": 31,
+            "id": "G-fcs-visual",
+            "execution_count": 19
+          },
+          {
+            "cell": 33,
+            "id": "G-didatico-resultados",
+            "execution_count": 20
+          },
+          {
+            "cell": 35,
+            "id": "H-versoes",
+            "execution_count": 21
+          },
+          {
+            "cell": 37,
+            "id": "I-recibo",
+            "execution_count": 22
+          },
+          {
+            "cell": 38,
+            "id": "I-opcional",
+            "execution_count": 23
+          },
+          {
+            "cell": 40,
+            "id": "J-sequencia",
+            "execution_count": 24
+          },
+          {
+            "cell": 41,
+            "id": "J-limites-visuais",
+            "execution_count": 25
+          },
+          {
+            "cell": 43,
+            "id": "J-controles",
+            "execution_count": 26
+          },
+          {
+            "cell": 44,
+            "id": "J-fluxos-preservados",
+            "execution_count": 27
+          },
+          {
+            "cell": 46,
+            "id": "J-aritmetica",
+            "execution_count": 28
+          },
+          {
+            "cell": 49,
+            "id": "K-matriz-compacta",
+            "execution_count": 29
+          },
+          {
+            "cell": 50,
+            "id": "K-contadores",
+            "execution_count": 30
+          }
+        ],
+        "local_validation_only": true,
+        "Colab_remote_verified": false
+      },
+      "verification": {
+        "status": "PASS",
+        "execution_mode": "optional-io",
+        "notebook_cells": 52,
+        "executed_code_cells": 30,
+        "embedded_figures_byte_verified": 20,
+        "figures_with_immediate_interpretation": 20,
+        "frozen_files_verified": 162,
+        "canonical_loss_metrics_and_historical_macro_verified": true,
+        "v1_baseline_files_unchanged": 0,
+        "current_parent_checkpoint_loads": 0,
+        "current_optional_checkpoint_loads": 2,
+        "current_neural_forwards": 0,
+        "current_optimizer_updates": 0,
+        "new_flow_fields": 0,
+        "historical_training_demonstrated": true,
+        "new_training_required_by_supplied_text": false,
+        "independent_test_established": false,
+        "remote_Colab_verified": false
+      },
+      "tests_passed": 31,
+      "root": "/tmp/study5_214_v2_optional-io_g2sd7rl3",
+      "all_frozen_runtime_inputs_equal": true,
+      "notebook_diff_only_explicit_optional_flag": true,
+      "neural_forwards": 0,
+      "optimizer_updates": 0,
+      "actual_IO_receipt_copy": "IO_OPCIONAL_VALIDADO_NO_NOTEBOOK_V2.json",
+      "safe_checkpoint_loads": 2,
+      "tensors_equal": 64,
+      "source_checkpoint_sha256": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b"
+    }
+  },
+  "runtime_assets_sha256": {
+    "Study5_Experimentacao_Trilha3_2_1_4_v2.ipynb": "f6d4d8bf7413486f1406c05c8ede50e5b895acaba59b368027e13cc84862d97a",
+    "MANIFESTO_DADOS.json": "fe793a02d559d6ec1b305fff2f6f04c9535e4b9dd31d75b8f0c7d91e077ef194",
+    "ID_EDICAO.json": "f3208021b94c1da62337b4b836fba8c0e0de90a7d3bee4f8e45bedfd5f1e5af5",
+    "executar_notebook_v2.py": "5f28ab063ed11ee4e7f3b79b1449c1acc0893db5e17df9363eeb7151402f49c4",
+    "verificar_entrega_v2.py": "36253cb24f7cc94a25b60c040c471fe850406132800338f197b93ea4253b2110",
+    "dados/INTERPRETACOES_FIGURAS_V2.json": "4de0dc41ec1a2c722fff97f2134cf8a4a54ae093b90144bbbaf47a39a64cc5f4",
+    "dados/MATRIZ_COMPACTA_V2.json": "03fd863bb20bf9bdc9129748dade9af433968c8e079e4c06fdbe513378a8e01c",
+    "dados/RECEITAS_EXPERIMENTAIS_V2.json": "e37e1c8bd42906208a466610f5f8280506c1a557e0f62ebf35ead0a83a734a88",
+    "dados/arrays/didactic_saved_arrays_portable.npz": "7e50e18c99ec9d28f74152792588b5e6549cd0e70456694c5ac5d6a12b8673de",
+    "dados/arrays/fcs_masks_labels_portable.npz": "7edcc334b5ebd89e55e761e36487fa073c430b1c21becbb0767ccdfbbe52d5b1",
+    "dados/arrays/historical_b1b2_portable.npz": "b55bcb56b7bcf68d177370268e3151fea270e0d2a0d4b206d4cfb818bffb904d",
+    "dados/base213/B1_C01_68_preparacao_historica.npz": "33d099514768ce445b95c90008747f03ccbae58b3f9bfff6dfdb70bb29d352fe",
+    "dados/base213/C01_68_referencia.npz": "c1de0cd8e0de96ef5adbcb20fb8e9e97a0b1cc9dd2fcbbff0802f9c8ee5d0407",
+    "dados/base213/ESM1_0064.png": "f92dbe546db496be5595b6c33d4b9a05199603523323633c0435296fa6597414",
+    "dados/base213/ESM1_0065.png": "751fb0581c286bf2abe40cfe057206fa9a03c30ca85fb7291a2dd396a33d302b",
+    "dados/base213/ESM1_0066.png": "e9676fea4a5ac29f37896a8757e7ea8164d0e092d72f8fb680dbc8f73f266896",
+    "dados/base213/ESM1_0067.png": "84de9578f520bb8f1ab6a8890925f43de8128c3f99f9ac4a4a82752148ca5acc",
+    "dados/base213/ESM1_0068.png": "27d7bfe182ce98aca788444935a2f8de4e3ab6ecb1f4b506aa11bbf962797a25",
+    "dados/base213/ESM1_0069.png": "1367b6b6e78e40d10f2c44cf8c637ac95b414820a23ed6bd2b5ea4da55f0e929",
+    "dados/base213/ESM1_0070.png": "7f0aaa28d2e9f7a34f2a3358b1f351e96fdda710fbb2b767503302e2977970df",
+    "dados/base213/ESM4_0040.png": "218a3669556291bb66693d112fef61275b3ebb7dd0319955f35dc8b5d1c4bc16",
+    "dados/base213/ESM4_0065.png": "f3e3c8b5cbefd1924cf5465f952b49940d1cd436f4eee8306384e0f864ef0ec2",
+    "dados/base213/P01_65_referencia.npz": "8faeb8bc0bf832afc0499e130948040272c8a473ade47307df849d836fa5dcff",
+    "dados/base213/editorial_masks.json": "92df1edf30fb9dda0ae7ceb77ac6cb3f10922ca874f28de2287b2352accbe73e",
+    "dados/documentos/HANDOFF_STUDY5_APOS_INSPECAO_DO_ZIP.md": "3f3de3424359e06aabbaf9dbae8f41a18a048d69bdf80d0cb61965947af97206",
+    "dados/documentos/HANDOFF_STUDY5_ATUALIZADO.md": "20af6410f01d6ee4d6a624ec95d883cf0873ec0a4f692809b2c69146eb22c2ac",
+    "dados/execucao213/B1_C01_65.npz": "cf298d90250fadc85f3021bc7b29407296324e261f640c23dace55ae8a7eccc9",
+    "dados/execucao213/B1_C01_68.npz": "bbfdbbd19156dd34ea0174367abde2e5696f5aee22ef6e51bb991b46a0de176b",
+    "dados/execucao213/B1_C01_70.npz": "39aebe1771ba0bd1e73f1632f06dba02d24c718d8540938aa947377549e4ba35",
+    "dados/execucao213/B1_C01_CONCLUIDO.json": "94b739000b2848dc97c110a0c9544ba14bd3bfeb7af8760bc8f68bab932045d0",
+    "dados/execucao213/B1_C01_INICIADO.json": "7a76c8443fc94df2ab513387fa80903e778ebfd65215e2c49dde9dbac900e1ba",
+    "dados/execucao213/C01_68_METRICAS_PARCIAIS.json": "e4945244e414457b35c5e73f0e5b2bd328c9ab74f2e0a174fbe4e3160376f84d",
+    "dados/execucao213/DIFERENCAS_PESOS.json": "b1150a0cac87e56dd31133654b807723e856f446e11fe2ce3deb3ead1289c080",
+    "dados/execucao213/FT_P01_CONCLUIDO.json": "2c3759195d2640363d8a43fe473c08ecca0e508fdc32f820ad88fa6873feb8b1",
+    "dados/execucao213/FT_P01_INICIADO.json": "f8d10082ce1afda0d8b3ee61d4e2bea9d57e37754ac3e1b1a5905f715c5a485e",
+    "dados/execucao213/FT_P01_UPDATES.jsonl": "6b78bd5b8b3991dceb166afcd06d1b24596444afd7dc87de9c7a14af3a8bbffb",
+    "dados/execucao213/FT_P01_antes.npz": "93b189203858acd06aebf4286874ca202cb90305c7602ac79b4e7e75ac6328ab",
+    "dados/execucao213/FT_P01_depois.npz": "4bc8dff09cb3b0e883e76d12a68a8ad9091853dc3aab23fb57cc11bc07d7a6a5",
+    "dados/execucao213/SAM_C01_65.npz": "f2c111de3be303e5377776fde4066cbbfa1190a21571d978380926653f676611",
+    "dados/execucao213/SAM_C01_68.npz": "20d4c87d7882dc494f25fa6a8dfdf5c945418bb7769c49049919c551d02c567d",
+    "dados/execucao213/SAM_C01_70.npz": "786a16a0218442fe92a6e608a56c00258b2699c0073dcff7e5d6c3d21096caa5",
+    "dados/execucao213/SAM_C01_CONCLUIDO.json": "7f96c94c7654599fc38749b9a36e1bb94dd7331ce7ba228c23f6baf06b09c5b7",
+    "dados/execucao213/SAM_C01_INICIADO.json": "3a2d8c2ac94ba9cfd200fc0cef76c11bddb1f5f439df5c374bdc50496b172b31",
+    "dados/figuras_historicas/05_G01_DIAGNOSTICO_ESPACIAL.png": "e8f2389190debb80850fc61eb7ae5159ca234c3635e363c5de45bf64b37c3d3a",
+    "dados/figuras_historicas/A_REJEITADA_B_PROPOSTA_NA_CRIACAO.png": "85129321809aaa9fba8c5f055696cf5b0d46e1f2d258b7a85a9a7511fd7f0d2a",
+    "dados/figuras_historicas/ESM1_68_69_forward_comparacao.png": "9f081848ed318d5bb313250ce6092b0a483c304bc4d4d1234cbbd8f256603dc6",
+    "dados/figuras_historicas/SENSIBILIDADE_noise1_forward.png": "06c8a59714f2bbe0d374c5da8f1212a7ea10f117994e1875e3e8df4c0212f0a6",
+    "dados/figuras_historicas/SUCESSORA_E_ACRESCIMOS.png": "9913c102ff569a4d9ac3e77038d487a8cb5f916b4a0f916a07210e3ef60109a2",
+    "dados/recibos/CONFIGURACAO_FIXA.json": "04ed7bce13844de383b044d84f72ebfcc6eecef8203177a21fe25e8736d7985a",
+    "dados/recibos/CONTADORES_HISTORICOS.json": "76c666cc71dcba2f3089b91808bffe1a2e82b1bef9dd8d1d919b5e9d6dd62f82",
+    "dados/recibos/CURVAS_DIDATICAS_HISTORICAS.json": "50ea3474565b03a14d72a1873ae93a6b039ae58e13a3e2aef0606de4a469e9c5",
+    "dados/recibos/DIDATICO_RECONTAGEM.json": "47a0d566d9d513ca6a61c60cf7e1185fdb8b905b04e639fb0cac7af7ea8771c6",
+    "dados/recibos/EXPOSICAO_214_HISTORICA.json": "3df3249763a55249474b4a8e1104922c75fb41ade860850cc03e6c8bf451af0c",
+    "dados/recibos/FCS_RECONTAGEM.json": "845b8b263f45fecda693638baeaae1bd2686690a595ad83de284dab4a9524f36",
+    "dados/recibos/FONTE_CURRICULAR.json": "5a090cc835f068a23611d2c08c0bc1ee4a132df558f1af5aa3f4b837d49802a6",
+    "dados/recibos/HISTORICO_ARRAY_INDEX.json": "47f19f3db9d8b762694d00781ef7f12d285f4088b792072bf7c2b2b37335b646",
+    "dados/recibos/HISTORICO_B1_B2_RECONTAGEM.json": "97b654b8c0fe7c7ce17e7f9e8222dadd707fae47f5130dab004ad2e0d101e858",
+    "dados/recibos/RECONCILIACAO_63_69.json": "7c12c0e7822b16ff99435ee9124bf595348662d08b51a1419ae8cbb1a3a543c0",
+    "dados/recibos/REQUISITOS_CURRICULARES_LIDOS.txt": "1542d1b4b6efb2c3b1605afaebba3d203d53ed9acdf2f024935750c5d8a9daf2",
+    "dados/recibos/REQUISITO_213_LIDO.txt": "93f71e8e861e4c3867b8f9efb2f58beed6ac6ae8aebefb4546d0dc53f302239d",
+    "dados/recibos/SAM_P01_A1_RECEIPT.json": "b28f0bfd51564502122bf90803de1681aa382619596b1fd7730670528be8df7a",
+    "dados/recibos/SAM_TEMPORAL_CONFIG.json": "bd1740210542c6ea5464aa3a6177a5fd480f20c764c8221895fbcc86cd617d0f",
+    "dados/recibos/SPLITS_AUDITADOS.json": "03d548c3f9031bb15903b160eff96ddc506cffa16dd65b195c7bebc77d977106",
+    "dados/recibos/V1_EXECUCAO_REAL.json": "71e214f2f99c1c680c9f8325a307ccc600c77484e8e6e28539106efe3d3eb927",
+    "dados/referencias/C01_68_U1.npz": "209534b842cd985d314dc00f0128fac048577cfcf66c60c8b4834483efdeccf7",
+    "dados/referencias/C01_68_V2.npz": "4bc45cce22cd1bd527e86596ced6144b77c4090035a82b97cf313850d874afe7",
+    "dados/referencias/G01_40_SUPORTE.npz": "d32fda88c0197dc765bff9a49e8c1d8b46117209641022cd3de92d0e86b8a4fc",
+    "dados/temporal/B_translate_contrast_64_SEA_RAFT_forward.npz": "de709d6b7c73f1d1947d7c492fb3256b591b1f86a5cf7b24d740ec16822fc015",
+    "dados/temporal/B_translate_contrast_64_TVL1_forward.npz": "d91be3e9dad0a19fd83efe23b5af303f8c20428b9ac800bd5feeb97ba8299e2f",
+    "dados/temporal/B_translate_contrast_64_inputs.npz": "7f9c5cde511f89c8729f9f976d0d1873a1769bd82b697e96ff7d6f457f443923",
+    "dados/temporal/DECISAO_C_PILOTO.json": "896cf1dc6d9254a21da74e61638c9aa4733247d3426e5e23ed7a6c286be21502",
+    "dados/temporal/ESM1_68_69_SEA_RAFT_backward.npz": "d70cfe3996b4e8bc07f58891c20df6f8e2fa64c9d554993f4e4ae4d2f05005ce",
+    "dados/temporal/ESM1_68_69_SEA_RAFT_forward.npz": "3cf6962089594af8e5a6e7394a71fc1130829ddda687f1ad00c913bd5be3e9bf",
+    "dados/temporal/ESM1_68_69_TVL1_backward.npz": "220419d7d740699d007510409f8fa74df72d5c5e2e94f06d899abc188d285dbd",
+    "dados/temporal/ESM1_68_69_TVL1_forward.npz": "7777e7bb8b0d2bd1026bd341cf6d46722a5033ced024ea603edd1585bc56b011",
+    "dados/temporal/ESTADO_VIGENTE.json": "92148bb7fee82cad0c2b4be1819e2c588a1cada3bb3a72a66c36038e4b9b80d2",
+    "dados/temporal/INTERVALOS_PUBLICADOS.json": "5dc6e1bbfcdf2509e9ed2f895e1ccafd7d363802a53c28e77051937c231d864a",
+    "dados/temporal/LOCALIZACAO_B_HISTORICA.json": "3f3e65bdde43172d76c6a6e6861bfdf8f2bcae113abfb2fbd34b16a5be89d3c6",
+    "dados/temporal/PILOTO_CONFIGURACAO_FIXADA.json": "2800c4de26f945dde86a3d3cafee0fea265a07085a87c64df0b7cbdf3c5ae4f9",
+    "dados/temporal/PRIMARIOS_METRICAS.json": "9d4a8cfe7c7a46bf86c410a12a00feede0525b1a95bb40e5075d48ea9e28ed7d",
+    "dados/temporal/RESPOSTA_HUMANA_FINAL.json": "4740ece1b2da43664b5d862cf524de443fe098747b9e167ac337b46517be3e36",
+    "dados/temporal/SENSIBILIDADE_METRICAS.json": "a9f6bb013c290220c4abf3e532c12ef3390a6003ac1a5d60d977213fff26c77f",
+    "dados/temporal/T67_ENCERRADO.json": "6fc05f985b7d12dc45583cb3c98317986af43dcc4e57814395cb10dbcb28071a",
+    "codigo_historico/PAPEIS_FCS.json": "b5b2afa01f19405f3c5074584f4ccb899f0d7f238b199bbb7c7481b76b14ea37",
+    "codigo_historico/REGISTRO_C01_68.json": "9cd29a4b36c65e733f0a80e3422b8d469f578416a22528d070c9a4d4d7b16e76",
+    "codigo_historico/RESULTADOS_FCS.json": "75a4216e8a2e7f193ea9e541ed6a5cbac4c9b19a063ebdd19cda503e269d9d3e",
+    "codigo_historico/SAM_COMMIT.json": "66edf47f9314506f4dca463ee63af5c95d7d6869d7e2ba8aad31dbc762bebbf1",
+    "codigo_historico/SAM_ORIGEM.json": "1034cf0d5fb479f11ba2518e3ae9edead5d845179b965d6ff19eb91ea20ad040",
+    "codigo_historico/aula_v1.py": "c1719deab71412b0ff03b0ece2faa24275a1eb0d2ccdce744739b99b76f02536",
+    "codigo_historico/core.py": "f191616d4a0748be80633854b80ff06713e6793170cedd6fe6b81546bf25d369",
+    "codigo_historico/flow_geometry_apenas_leitura.py": "df8f0b4f85d057a0bbed1180cd8ffd0528470e1afdb3ffae36c7d20e489da67c",
+    "codigo_historico/nominal.py": "f3e31013e20d896225c89c6313bf9982c390cc6383c190abd04ddf5bcf53cb64",
+    "codigo_historico/sam_temporal_adapter.py": "8e8e67ffe087e9a9426fd48a7ff5ce1dd39d02bdfa694e14804cad7a19fc83ce",
+    "codigo_historico/segmentation.py": "60aec5d4d00e64b4a881158fea88d2dad074b4fe4848dc866ca1b94dcf1e2049",
+    "codigo_historico/shared.py": "7c61c7bb202e21993a4064bf41875e64e1aa9849158ce852911eb45411da7121",
+    "apoio/apresentacao.py": "8d56576760a3756e638e30e3b28e836c98ba5af1aaca9bd15fc28e687456285a",
+    "apoio/dominio.py": "d4fd6f590753e102d2150e1006a325b0234987250108a63e16ce41214a92c6b4",
+    "auditoria/fcs/CURVAS_DIDATICAS_HISTORICAS.json": "50ea3474565b03a14d72a1873ae93a6b039ae58e13a3e2aef0606de4a469e9c5",
+    "auditoria/fcs/CURVAS_REAIS.json": "ca8e08ac0341d8a37aa8c01c7b37b6572bf94a9c07a7ecbe7faa51a608a7df82",
+    "auditoria/fcs/DIDATICO_RECONTAGEM.json": "47a0d566d9d513ca6a61c60cf7e1185fdb8b905b04e639fb0cac7af7ea8771c6",
+    "auditoria/fcs/FCS_RECONTAGEM.json": "845b8b263f45fecda693638baeaae1bd2686690a595ad83de284dab4a9524f36",
+    "auditoria/fcs/FONTES_INSPECIONADAS.json": "b8811f3a730757c8bb6d428ce20f5501e01a3815e599c95dd475654593549976",
+    "auditoria/fcs/HISTORICO_ARRAY_INDEX.json": "47f19f3db9d8b762694d00781ef7f12d285f4088b792072bf7c2b2b37335b646",
+    "auditoria/fcs/HISTORICO_B1_B2_RECONTAGEM.json": "97b654b8c0fe7c7ce17e7f9e8222dadd707fae47f5130dab004ad2e0d101e858",
+    "auditoria/fcs/RELATORIO_AUDITORIA_FCS.txt": "dcc842f68e526d1f92aee239a45dd6d3605e5a194074bd68fec4de2ec8646de0",
+    "auditoria/fcs/SPLITS_AUDITADOS.json": "03d548c3f9031bb15903b160eff96ddc506cffa16dd65b195c7bebc77d977106",
+    "auditoria/fcs/VERIFICACAO_AUDITORIA.json": "97c5b6755385535fd8454e4fbeda03895addf8e900442e183c2228c37947442b",
+    "auditoria/fcs/didactic_saved_arrays_portable.npz": "7e50e18c99ec9d28f74152792588b5e6549cd0e70456694c5ac5d6a12b8673de",
+    "auditoria/fcs/extrair_historico_portatil.py": "83af062fa4e929788c99b9aed4dbfbec3c9936a128030af5101b503e2c2820ff",
+    "auditoria/fcs/fcs_masks_labels_portable.npz": "7edcc334b5ebd89e55e761e36487fa073c430b1c21becbb0767ccdfbbe52d5b1",
+    "auditoria/fcs/historical_b1b2_portable.npz": "b55bcb56b7bcf68d177370268e3151fea270e0d2a0d4b206d4cfb818bffb904d",
+    "auditoria/fcs/recontar_fcs.py": "74ac44de13281a3452bcdc03de282d26595abe74253221aa226241749529b7e8",
+    "auditoria/io_v2/EXECUCAO_PREPARACAO.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "auditoria/io_v2/EXECUCAO_PREPARACAO.stdout.log": "039a5b0dc671181f78bc9fcafe56bde7f7494af66d758d8b935f79e36d97d084",
+    "auditoria/io_v2/MANIFESTO_AUDITORIA_IO_V2.json": "f64327a4739725fc1bba36a97de1f0ce1b8270e4c2d1ccbec543a7172930640d",
+    "auditoria/io_v2/RECIBO_CONTADORES_OBSERVADOS.json": "0f61f600d37731cc1069b81f1f03ed27a68cca37177a7c6a1d837db270395a89",
+    "auditoria/io_v2/RECIBO_EXTRACAO_PREPARACAO.json": "8477171f7f09bae7514c894d46ceb07c194a84b71402d9996245ea1725a488c9",
+    "auditoria/io_v2/RELATORIO_IO_OPCIONAL_V2.md": "7547deff74154484567e967257311b025256266ef328eadd009e77b76aabdfcd",
+    "auditoria/io_v2/execucao_preparacao/RECIBO_IO_ESTRITO.json": "7d94d45462476d9b035da03fc43242a9678c0dc678f816e3f020bed0610534d3",
+    "auditoria/io_v2/executar_io_com_guarda.py": "2a4d043e1adf64d772f5bb5a77f39fe6fa234712f1c15e65b113e09e4eb11a0e",
+    "auditoria/io_v2/preparar_validar_pacote_opcional.py": "2817a96892afb0840f176eacaa9b404e9642ac838cd39ac6bb65d91f64a72c77",
+    "auditoria/modelo_io/EVIDENCIAS_MODELO_PERDA.json": "c8c72f87bb67fc00a33e54bc5b1d0f61c97bccca69c9a5e7199dee11ca3a54a5",
+    "auditoria/modelo_io/LEIA_ME_MODELO_IO.md": "ebc1ed8b137dff68182928c77804cc4c5fae4a836fa30e180a47b91512bbfd72",
+    "auditoria/modelo_io/MANIFESTO_MODELO_IO.json": "b039b32cf7a0fa77e3f8358146f09a775b6847c2445cad8815ecd7cbac63a2d4",
+    "auditoria/modelo_io/core_historico.py": "f191616d4a0748be80633854b80ff06713e6793170cedd6fe6b81546bf25d369",
+    "auditoria/modelo_io/extrair_evidencias.py": "0e3f1312cce1c85cc547a380282cc9f663a546bfca935c24852c7f47a31a5794",
+    "auditoria/modelo_io/verificacao_executada/RECIBO_IO_ESTRITO.json": "4426e432b5c60efdae5f6119ef5ecef5ec5c8e2a4dff2ab75fbbdc7ca6c4d245",
+    "auditoria/modelo_io/verificar_io_estrito.py": "04fa78d6b12f9a5d19d2cc7aa6839c0bb26a766cdea65d29b76b2de94ee83ff6",
+    "auditoria/receitas/RECEITAS_EXPERIMENTAIS_V2.csv": "46f4bba8dae98abfd0fa3085a358a36e085f753d3b783ee605852841e3bcfa48",
+    "auditoria/receitas/RECEITAS_EXPERIMENTAIS_V2.json": "e37e1c8bd42906208a466610f5f8280506c1a557e0f62ebf35ead0a83a734a88",
+    "auditoria/receitas/RELATORIO_RECEITAS_V2.md": "1a62c5563a5ae78937d148849701e45d2ba72a0af5ee170216ccc632bcd3069a",
+    "auditoria/receitas/TABELAS_RECEITAS_V2.md": "e43e51127dd241ac2db7c0eb6909b5e77eeeecc1fcc1336cfa09a4b8d935533f",
+    "auditoria/receitas/VALIDACAO_RECEITAS_V2.json": "088ca8d0ff96459771ef862182956ad416c16f8a41b47d5ed1479c6b6f84cc60",
+    "auditoria/receitas/extrair_receitas.py": "0ee2d419bcc4ba3f3699a7614623e163b65366aa43af4d81df22cf4402013bac",
+    "auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/config/GRADE_UPDATES_PLANEJADA.json": "9779f2610b657cb62818c12aaf4226da2675be744eb14d0c4430222c707878f8",
+    "auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/config/MANIFESTO_PAPEIS_ENSAIO.json": "b5b2afa01f19405f3c5074584f4ccb899f0d7f238b199bbb7c7481b76b14ea37",
+    "auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/config/PLANO_EXECUCAO.json": "b893aa8155e84280cab7f30ae0a389bf4200ab38af193524256da4785ed8bb37",
+    "auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/runner/backend.py": "1499a6670880e0fe8c511bb3bf8e497098dc2239420ed3867ddaa753685ff7b2",
+    "auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/runner/contract.py": "01310e43bab70a004256c371ee999c37a6efd776ac2bc2ef5d3aa15fd846ad26",
+    "auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/runner/numeric.py": "97941bd07e73bdb790d957c84e69d46323b611266145a63a5a4201f75104599b",
+    "auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/runner/source_snapshot.py": "da22f7821f59f4ffb44f7542db2d726f19b4255cc0edeeb064a293a0a609f17f",
+    "auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/resultados_nativos/B1_C/EVENTOS.jsonl": "5aa897747e63ff05dbea9d9f684286d33d3bc06584a69431f21ab78bbda088a6",
+    "auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/resultados_nativos/B1_S/EVENTOS.jsonl": "d04ca5998f87df0bc52e6d82fafec6f02f42201ecad741e05833085b2c9a7e97",
+    "auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/resultados_nativos/B2_C/EVENTOS.jsonl": "43fc0aadf64a87cc2b70a3d15f3347fc4fc5d77f4960b33ee65d4009b69afce8",
+    "auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/resultados_nativos/B2_S/EVENTOS.jsonl": "4741f57005a1faf7d58a16fbba571102c464692eb95d3fcd22cb723357cb67b8",
+    "auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/resultados_nativos/RESULTADOS.json": "75a4216e8a2e7f193ea9e541ed6a5cbac4c9b19a063ebdd19cda503e269d9d3e",
+    "auditoria/receitas/fontes/TRILHA3_213_SELECAO_MODELOS_STUDY5_20261122_124417/registros/CONFIGURACAO_FIXA.json": "04ed7bce13844de383b044d84f72ebfcc6eecef8203177a21fe25e8736d7985a",
+    "auditoria/receitas/fontes/TRILHA3_213_SELECAO_MODELOS_STUDY5_20261122_124417/registros/aula_EXECUTADA_ORIGINAL.py": "50baf0901a59525c41973fb045d66d55770f52968e7191cceaa1974dda8216b8",
+    "auditoria/receitas/fontes/TRILHA3_213_SELECAO_MODELOS_STUDY5_20261122_124417/resultados/FT_P01_CONCLUIDO.json": "2c3759195d2640363d8a43fe473c08ecca0e508fdc32f820ad88fa6873feb8b1",
+    "auditoria/receitas/fontes/TRILHA3_214_EXPERIMENTACAO_STUDY5_20261202_103507/auditoria/fcs/FONTES_INSPECIONADAS.json": "b8811f3a730757c8bb6d428ce20f5501e01a3815e599c95dd475654593549976",
+    "auditoria/receitas/fontes/TRILHA3_214_EXPERIMENTACAO_STUDY5_20261202_103507/auditoria/fcs/SPLITS_AUDITADOS.json": "03d548c3f9031bb15903b160eff96ddc506cffa16dd65b195c7bebc77d977106",
+    "auditoria/receitas/fontes/TRILHA3_214_EXPERIMENTACAO_STUDY5_20261202_103507/auditoria/modelo_io/EVIDENCIAS_MODELO_PERDA.json": "c8c72f87bb67fc00a33e54bc5b1d0f61c97bccca69c9a5e7199dee11ca3a54a5",
+    "auditoria/receitas/fontes/experimento_integrado/coerencia_treino_inferencia/src/shared.py": "7c61c7bb202e21993a4064bf41875e64e1aa9849158ce852911eb45411da7121",
+    "auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/CONTRATO_CIENTIFICO_V2.json": "fe63e089acbbc0d4cebdc085d565c23ff0998af27f241b603792d411e23b0434",
+    "auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/receipt.json": "c45e8e00ba0f8f05fe3d123f7483336e6113bde188e9736739dec46aad085a12",
+    "auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/receipt.json": "24e83303f72cc6a6a231639224d042f2a4aa636a6d2e7f879158edc6aa7e79ec",
+    "auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/BANCO_COMPARAVEL.json": "0662626bcb4e3bad2c7030c242ece521a43ace362ea3a2083eb97ff198a75cf8",
+    "auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/ENTRADAS.json": "a8baa04aa334ccb9136a52b095d6947fd8f522be296b8a8bc05ca7241ce9e7c2",
+    "auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/revisao_escopo_segmentacao_v1/execucao_b1b2_v1/RESULTADOS.json": "937acd3491595062bf83564305fde6a9710cff983a96547416f8b57322bf322a",
+    "auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/src/core.py": "f191616d4a0748be80633854b80ff06713e6793170cedd6fe6b81546bf25d369",
+    "auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/src/nominal.py": "f3e31013e20d896225c89c6313bf9982c390cc6383c190abd04ddf5bcf53cb64",
+    "auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/src/segmentation.py": "60aec5d4d00e64b4a881158fea88d2dad074b4fe4848dc866ca1b94dcf1e2049",
+    "auditoria/temporal/AUDITORIA_TEMPORAL.json": "19e37f65eba5cae92bf1bd7e066e1f99f8600542ab91afd1a4a6503c32dce75a",
+    "auditoria/temporal/PACOTE_MINIMO_TEMPORAL.json": "1e0921efd65cd51c83325c039c8965987b7deca5c327d4d18f203a1b35e7ba3c",
+    "auditoria/temporal/RELATORIO_TEMPORAL.md": "95361e9862279c7042e630de1fe3de867cdf7274535f53f3b7c902fc20decb5c",
+    "auditoria/temporal/auditar_temporal.py": "dad3a041e0b70dcd8495b739a5f1c8b02a417a7975c0e467c2c0a9a822183158",
+    "registros/OPERACOES_PREPARACAO_V2.json": "c04a570121627a0b6d0c378154fd6f8d03b60f25923ce7430fa4aff3734e94b5"
+  },
+  "recalculated_products_identical_in_same_local_environment": [
+    "NOMINAL_RECONTADO.json",
+    "METRICAS_NOMINAIS_DETALHADAS_V2.json",
+    "EXEMPLO_PERDA_V2.json",
+    "FCS_RECONTADO.json",
+    "FCS_POR_BRACO_PRODUTO_V2.json",
+    "DIDATICO_RECONTADO.json",
+    "C01_REAVALIACAO_V2_POSTERIOR.json",
+    "EPE_CONTROLE_RECONTADO.json",
+    "FLUXO_REAL_DIAGNOSTICO_RECONTADO.json",
+    "INTERVALOS_REPRODUZIDOS.json"
+  ],
+  "clean_installation": false,
+  "fresh_Jupyter_kernels": true,
+  "reused_distributions_read_only": true,
+  "remote_Colab_verified": false,
+  "cross_platform_bitwise_equivalence_claimed": false
+}

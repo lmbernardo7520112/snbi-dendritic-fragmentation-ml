@@ -1,0 +1,314 @@
+[
+  {
+    "index": 0,
+    "id": "abertura",
+    "type": "markdown",
+    "first_line": "# Study5 · Experimentação: Parte 1 · v2"
+  },
+  {
+    "index": 1,
+    "id": "preparar",
+    "type": "code",
+    "first_line": "from pathlib import Path"
+  },
+  {
+    "index": 2,
+    "id": "A-perguntas",
+    "type": "markdown",
+    "first_line": "## A · Uma imagem, perguntas diferentes · 4 min"
+  },
+  {
+    "index": 3,
+    "id": "A-panorama",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 4,
+    "id": "B-carga",
+    "type": "markdown",
+    "first_line": "## B · Ler antes de medir · 3 min"
+  },
+  {
+    "index": 5,
+    "id": "B-codigo",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 6,
+    "id": "B-g01",
+    "type": "markdown",
+    "first_line": "### G01/40 · padding e censura"
+  },
+  {
+    "index": 7,
+    "id": "B-validade",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 8,
+    "id": "C-referencias",
+    "type": "markdown",
+    "first_line": "## C · Rótulo humano e suporte desconhecido · 3 min"
+  },
+  {
+    "index": 9,
+    "id": "C-uniao",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 10,
+    "id": "C-p01",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 11,
+    "id": "D-modelos",
+    "type": "markdown",
+    "first_line": "## D · O que a rede recebe e devolve? · 4 min"
+  },
+  {
+    "index": 12,
+    "id": "D-canais",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 13,
+    "id": "D-arquitetura",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 14,
+    "id": "D-saidas",
+    "type": "markdown",
+    "first_line": "### Logits, raw, selected e SAM"
+  },
+  {
+    "index": 15,
+    "id": "D-comparar",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 16,
+    "id": "D-sam-protocolos",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 17,
+    "id": "R-receitas",
+    "type": "markdown",
+    "first_line": "## Receitas experimentais consolidadas · 2 min"
+  },
+  {
+    "index": 18,
+    "id": "R-tabelas",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 19,
+    "id": "E-perda",
+    "type": "markdown",
+    "first_line": "## E · Qual erro foi minimizado? · 4 min"
+  },
+  {
+    "index": 20,
+    "id": "E-exemplo",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 21,
+    "id": "F-divisao",
+    "type": "markdown",
+    "first_line": "## F · O que foi treino, seleção e avaliação? · 4 min"
+  },
+  {
+    "index": 22,
+    "id": "F-papeis",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 23,
+    "id": "F-curvas",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 24,
+    "id": "G-experimentos",
+    "type": "markdown",
+    "first_line": "## G · Três experiências, três alcances · 6 min"
+  },
+  {
+    "index": 25,
+    "id": "G-nominal",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 26,
+    "id": "G-contagens-explicar",
+    "type": "markdown",
+    "first_line": "### Da máscara à métrica: qual é o denominador?"
+  },
+  {
+    "index": 27,
+    "id": "G-contagemvisual",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 28,
+    "id": "G-substituicoes",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 29,
+    "id": "G-fcs",
+    "type": "markdown",
+    "first_line": "### 2. Ensaio controlado F/C/S"
+  },
+  {
+    "index": 30,
+    "id": "G-fcs-recontagem",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 31,
+    "id": "G-fcs-visual",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 32,
+    "id": "G-didatico",
+    "type": "markdown",
+    "first_line": "### 3. Fine-tuning didático original · dez atualizações"
+  },
+  {
+    "index": 33,
+    "id": "G-didatico-resultados",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 34,
+    "id": "H-metricas",
+    "type": "markdown",
+    "first_line": "## H · Métricas: o denominador é parte do resultado · 3 min"
+  },
+  {
+    "index": 35,
+    "id": "H-versoes",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 36,
+    "id": "I-io",
+    "type": "markdown",
+    "first_line": "## I · Salvar e recarregar: o que foi verificado? · 2 min"
+  },
+  {
+    "index": 37,
+    "id": "I-recibo",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 38,
+    "id": "I-opcional",
+    "type": "code",
+    "first_line": "ap.badge('DEMONSTRAÇÃO OPCIONAL')"
+  },
+  {
+    "index": 39,
+    "id": "J-temporal",
+    "type": "markdown",
+    "first_line": "## J · A pergunta temporal e o desfecho atual · 5 min"
+  },
+  {
+    "index": 40,
+    "id": "J-sequencia",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 41,
+    "id": "J-limites-visuais",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 42,
+    "id": "J-piloto",
+    "type": "markdown",
+    "first_line": "### Piloto TV-L1 / SEA-RAFT: controles não são verdade nas imagens reais"
+  },
+  {
+    "index": 43,
+    "id": "J-controles",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 44,
+    "id": "J-fluxos-preservados",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 45,
+    "id": "J-intervalos",
+    "type": "markdown",
+    "first_line": "### Limites humanos, sem centros inventados"
+  },
+  {
+    "index": 46,
+    "id": "J-aritmetica",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 47,
+    "id": "K-conclusao",
+    "type": "markdown",
+    "first_line": "## K · Conclusão e alcance curricular · 2 min"
+  },
+  {
+    "index": 48,
+    "id": "K-matriz-titulo",
+    "type": "markdown",
+    "first_line": "### Matriz compacta: o que é evidência de quê?"
+  },
+  {
+    "index": 49,
+    "id": "K-matriz-compacta",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 50,
+    "id": "K-contadores",
+    "type": "code",
+    "first_line": "ap.badge('RECÁLCULO NESTA EXECUÇÃO')"
+  },
+  {
+    "index": 51,
+    "id": "apendices",
+    "type": "markdown",
+    "first_line": "## Apêndices · roteiro e aprofundamentos"
+  }
+]

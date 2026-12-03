@@ -1,0 +1,66 @@
+Executed 1 preparar
+Executed 3 A-panorama
+Executed 5 B-codigo
+Executed 7 B-validade
+Executed 9 C-uniao
+Executed 10 C-p01
+Executed 12 D-canais
+Executed 13 D-arquitetura
+Executed 15 D-comparar
+Executed 16 D-sam-protocolos
+Executed 18 R-tabelas
+Executed 20 E-exemplo
+Executed 22 F-papeis
+Executed 23 F-curvas
+Executed 25 G-nominal
+Executed 27 G-contagemvisual
+Executed 28 G-substituicoes
+Executed 30 G-fcs-recontagem
+Executed 31 G-fcs-visual
+Executed 33 G-didatico-resultados
+Executed 35 H-versoes
+Executed 37 I-recibo
+{
+  "kind": "AUTHORIZED_BOUNDED_STRICT_CHECKPOINT_IO_NO_NEURAL_EXECUTION",
+  "utc": "2026-12-02T19:16:49.721411+00:00",
+  "status": "PASS",
+  "source": "/tmp/study5_214_v2_optional-io_g2sd7rl3/pesos_opcionais/B1_historica.pt",
+  "source_sha256_before": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b",
+  "source_sha256_after": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b",
+  "source_unchanged": true,
+  "architecture_source": "/tmp/study5_214_v2_optional-io_g2sd7rl3/auditoria/modelo_io/core_historico.py",
+  "architecture_sha256": "f191616d4a0748be80633854b80ff06713e6793170cedd6fe6b81546bf25d369",
+  "architecture": "historical core.Model(channels=3), B1",
+  "origin": "SEGMENTATION_SCOPE_1/B1/best.pt; preserved copy B1_historica.pt",
+  "derived_checkpoint": "/tmp/study5_214_v2_optional-io_g2sd7rl3/resultados/io_opcional_3651cce30d61443cb9acd17a81bc51d7/B1_copia_derivada.pt",
+  "derived_sha256": "db0b493a8b78575411001e75e2e14aef80451139928849cc5c543b6758ddd900",
+  "strict_initial_load": true,
+  "strict_reload": true,
+  "safe_deserializer": "torch.load(weights_only=True, map_location=cpu)",
+  "historical_modules_imported": [],
+  "model_definitions_selected_by_ast": [
+    "Block",
+    "Model"
+  ],
+  "tensor_count": 64,
+  "parameter_elements": 537201,
+  "key_names_shapes_dtypes_values_equal": true,
+  "state_dict_metadata_equal": true,
+  "neural_forwards": 0,
+  "backwards": 0,
+  "optimizer_steps": 0,
+  "training_or_inference_executed": false,
+  "limitation": "Tensor equality does not prove output equivalence; no network output was computed.",
+  "python": "3.12.3",
+  "pytorch": "2.7.1+cpu",
+  "device": "cpu"
+}
+Executed 38 I-opcional
+Executed 40 J-sequencia
+Executed 41 J-limites-visuais
+Executed 43 J-controles
+Executed 44 J-fluxos-preservados
+Executed 46 J-aritmetica
+Executed 49 K-matriz-compacta
+Executed 50 K-contadores
+{"status": "PASS", "execution_mode": "optional-io", "fresh_kernel": true, "seconds": 16.688861474998703, "code_cells": 30, "errors": 0, "embedded_figures": 20, "execution_log": [{"cell": 1, "id": "preparar", "execution_count": 1}, {"cell": 3, "id": "A-panorama", "execution_count": 2}, {"cell": 5, "id": "B-codigo", "execution_count": 3}, {"cell": 7, "id": "B-validade", "execution_count": 4}, {"cell": 9, "id": "C-uniao", "execution_count": 5}, {"cell": 10, "id": "C-p01", "execution_count": 6}, {"cell": 12, "id": "D-canais", "execution_count": 7}, {"cell": 13, "id": "D-arquitetura", "execution_count": 8}, {"cell": 15, "id": "D-comparar", "execution_count": 9}, {"cell": 16, "id": "D-sam-protocolos", "execution_count": 10}, {"cell": 18, "id": "R-tabelas", "execution_count": 11}, {"cell": 20, "id": "E-exemplo", "execution_count": 12}, {"cell": 22, "id": "F-papeis", "execution_count": 13}, {"cell": 23, "id": "F-curvas", "execution_count": 14}, {"cell": 25, "id": "G-nominal", "execution_count": 15}, {"cell": 27, "id": "G-contagemvisual", "execution_count": 16}, {"cell": 28, "id": "G-substituicoes", "execution_count": 17}, {"cell": 30, "id": "G-fcs-recontagem", "execution_count": 18}, {"cell": 31, "id": "G-fcs-visual", "execution_count": 19}, {"cell": 33, "id": "G-didatico-resultados", "execution_count": 20}, {"cell": 35, "id": "H-versoes", "execution_count": 21}, {"cell": 37, "id": "I-recibo", "execution_count": 22}, {"cell": 38, "id": "I-opcional", "execution_count": 23}, {"cell": 40, "id": "J-sequencia", "execution_count": 24}, {"cell": 41, "id": "J-limites-visuais", "execution_count": 25}, {"cell": 43, "id": "J-controles", "execution_count": 26}, {"cell": 44, "id": "J-fluxos-preservados", "execution_count": 27}, {"cell": 46, "id": "J-aritmetica", "execution_count": 28}, {"cell": 49, "id": "K-matriz-compacta", "execution_count": 29}, {"cell": 50, "id": "K-contadores", "execution_count": 30}], "local_validation_only": true, "Colab_remote_verified": false}

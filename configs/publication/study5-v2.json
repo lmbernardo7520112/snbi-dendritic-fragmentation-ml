@@ -1,0 +1,2617 @@
+{
+  "schema": "study5.frozen-publication.public-anon1",
+  "prefix": "studies/study5/experimentacao_v2_publica_anon1/",
+  "source_edition": "TRILHA3_214_REVISAO_V2_20261202_155520",
+  "public_edition": "v2-publica-anon1",
+  "origin_package_sha256": "0d96ca4b59200aea725e5fb3e7f1c26ae1b334af3345068550fe703bb1114fb4",
+  "source_package_sha256": "32faf45bcb2a30714df8f1308ed3d3fe33a1bbc5be672bd187584f611d42c2f9",
+  "source_manifest_sha256": "fe83f19aa1f6d0b0370aef7e33ac0d0fda597404a699620270a7325027ab00bb",
+  "files": {
+    "studies/study5/experimentacao_v2_publica_anon1/ID_EDICAO.json": {
+      "sha256": "86799f8cde7259a115f2b758fec69317a5f1611304f0a791ebf568327253f079",
+      "bytes": 295,
+      "git_blob_sha1": "30be3f34fe2bf23a48dd5bb86a62be12303b82c6"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/LEIA_ME_PUBLICO.md": {
+      "sha256": "eb9e50ec3aadb4b99760318ecbe035a6953032a1192f9fe2bf7b8e6d37f325b1",
+      "bytes": 2432,
+      "git_blob_sha1": "125a7cf0db7050386f1c80598f7e947aa00c8ced"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/LEIA_ME_V2.md": {
+      "sha256": "283739ba00348c4317ee38c852320600c07e9bfe85a6a10b501acba25ac0dad6",
+      "bytes": 5608,
+      "git_blob_sha1": "c2dc452267ab7e4827afb80e860f8db050cd9b86"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/MANIFESTO_DADOS.json": {
+      "sha256": "be015a9e145247b9b70721537765db047cea4903b26ab67528b223e839fb8afe",
+      "bytes": 29772,
+      "git_blob_sha1": "3eb091460b5c8efe585139c446903857439a5f56"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/MANIFESTO_DERIVACAO_PUBLICA.json": {
+      "sha256": "cfbca7e2f2640e1ebc2b8bc0aaadde6e73b477033afc6a3d45632ef90152a814",
+      "bytes": 16017,
+      "git_blob_sha1": "88ddae432c4b657377525a49c442035f7336b3e0"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/MANIFESTO_ENTREGA_V2.json": {
+      "sha256": "fe83f19aa1f6d0b0370aef7e33ac0d0fda597404a699620270a7325027ab00bb",
+      "bytes": 45500,
+      "git_blob_sha1": "4bfbeb50821721a6e5b4da4e6bbdc66a7711bc3e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/MANIFESTO_ENTREGA_V2.sha256": {
+      "sha256": "b29388463e77cb594556c963fa6e3b98a8ee64ed3accb58e999c288b67e6e2dc",
+      "bytes": 92,
+      "git_blob_sha1": "4223b14ad95891ea3627afde6d288439e8a9b3ab"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/MANIFESTO_FONTES_V2.json": {
+      "sha256": "ccd7dac6500002921753e6aa3cba1b59ece45b553e40ff342d96dd3e1fcf1953",
+      "bytes": 45177,
+      "git_blob_sha1": "568b351589ed975dd3f0fe18c5dd831c4386b146"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/MANIFESTO_ORIGEM_V2.json": {
+      "sha256": "aa100e41d4f646a62ae0fe926e6cbcee8ae78affb6e7a874fae5df5f999e417b",
+      "bytes": 42701,
+      "git_blob_sha1": "4f399b27998b376aa3dbaadd14b0d7c942f90f0a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/MATRIZ_ATENDIMENTO_214_V2.csv": {
+      "sha256": "73717019e688b2b370b1eb53382abd1f8a9d2f7b1635ed91a0110ea07ec753a4",
+      "bytes": 2034,
+      "git_blob_sha1": "bfed2fb8301cece0d9afb57774ca0f7555f0726d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/MATRIZ_ATENDIMENTO_214_V2.md": {
+      "sha256": "93251c302d8118167b0295fd54eaad407c051390aa22fded5a577691411cf239",
+      "bytes": 2661,
+      "git_blob_sha1": "19ad8737a790c677c0179dcfc7d14cd786cfcdb8"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/MISSAO_REVISAO_V2.txt": {
+      "sha256": "02287264c46f47347b26447cc6cfa331e2b77fa253f25f1576a58ec2497af54e",
+      "bytes": 22458,
+      "git_blob_sha1": "c2fdbd437ac52cfc1f6ba2c22a17ed99e13a9db2"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/PLANO_V2.md": {
+      "sha256": "b16857f7c8da3d97afd67914722c9f06724b608d463638f8d4a4962446c8afce",
+      "bytes": 1708,
+      "git_blob_sha1": "04e418d15173473b4a449cf67e780712df75641d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/PROGRESSO_V2.md": {
+      "sha256": "afad8a803ba87b30ede5b358347315e73c31ded815b04286890281dbc74dba0f",
+      "bytes": 978,
+      "git_blob_sha1": "54301638a72f864a1e2e9deea0ec516275c2641e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/RECEITAS_EXPERIMENTAIS_V2.csv": {
+      "sha256": "46f4bba8dae98abfd0fa3085a358a36e085f753d3b783ee605852841e3bcfa48",
+      "bytes": 156784,
+      "git_blob_sha1": "26e6c22b0c4359dc16ca21d1306e821a00625a9b"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/RECEITAS_EXPERIMENTAIS_V2.json": {
+      "sha256": "f46aeb2cfeea0574b33f592712e9b81e49f6311243413a7e125eb706dc30a6a7",
+      "bytes": 225689,
+      "git_blob_sha1": "8fbafd0ff3b53050a6b3346220031e2b24eab55e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/RELATORIO_REVISAO_V2.md": {
+      "sha256": "20d7055237d0e3eba696466d13926b52f2d4f2822f102060520c89b99f8717be",
+      "bytes": 5764,
+      "git_blob_sha1": "6a33208dec9fc65e3fc8ceef8efc1d244c56a135"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/ROTEIRO_APRESENTACAO_V2.md": {
+      "sha256": "371fbb5df1df698c5e98110604df4da053e5952fd52d4b33b14acd1d24207498",
+      "bytes": 2086,
+      "git_blob_sha1": "7d278018a4faa9cff0986e06c3c3286b47514722"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/Study5_Experimentacao_Trilha3_2_1_4_v2.ipynb": {
+      "sha256": "1851e6e7f043b197b3f280d5785865945538ba8773a557c95d1c5def0a9866de",
+      "bytes": 5555743,
+      "git_blob_sha1": "c1ff9712dc714a29861f49d062265f363b067a83"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/apoio/apresentacao.py": {
+      "sha256": "8d56576760a3756e638e30e3b28e836c98ba5af1aaca9bd15fc28e687456285a",
+      "bytes": 8802,
+      "git_blob_sha1": "9974f5a41a849209a4cfb20f862e0b405a68e67e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/apoio/dominio.py": {
+      "sha256": "d4fd6f590753e102d2150e1006a325b0234987250108a63e16ce41214a92c6b4",
+      "bytes": 8632,
+      "git_blob_sha1": "f0913c730881a5db4192ac1eb239b348df8139ee"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/CURVAS_DIDATICAS_HISTORICAS.json": {
+      "sha256": "50ea3474565b03a14d72a1873ae93a6b039ae58e13a3e2aef0606de4a469e9c5",
+      "bytes": 13325,
+      "git_blob_sha1": "2d0864bdd156d61a4912d044ad0276cde0ef25b5"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/CURVAS_REAIS.json": {
+      "sha256": "ca8e08ac0341d8a37aa8c01c7b37b6572bf94a9c07a7ecbe7faa51a608a7df82",
+      "bytes": 204046,
+      "git_blob_sha1": "e61f98970ca855db3dcd86f7a473927dc0c95e5b"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/DIDATICO_RECONTAGEM.json": {
+      "sha256": "47a0d566d9d513ca6a61c60cf7e1185fdb8b905b04e639fb0cac7af7ea8771c6",
+      "bytes": 2394,
+      "git_blob_sha1": "138e09dfced0d91fedb29a96352ce5144541d8fa"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/FCS_RECONTAGEM.json": {
+      "sha256": "845b8b263f45fecda693638baeaae1bd2686690a595ad83de284dab4a9524f36",
+      "bytes": 46200,
+      "git_blob_sha1": "3a6436e5b77c1bfa64501af6e677cd46dde10f51"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/FONTES_INSPECIONADAS.json": {
+      "sha256": "b8811f3a730757c8bb6d428ce20f5501e01a3815e599c95dd475654593549976",
+      "bytes": 19560,
+      "git_blob_sha1": "126852132dd835ce7e52ac082cfcc1a4410bde1d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/HISTORICO_ARRAY_INDEX.json": {
+      "sha256": "47f19f3db9d8b762694d00781ef7f12d285f4088b792072bf7c2b2b37335b646",
+      "bytes": 59664,
+      "git_blob_sha1": "a1b70d327b0dacbc6cc3b961d2a317e20d93195d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/HISTORICO_B1_B2_RECONTAGEM.json": {
+      "sha256": "97b654b8c0fe7c7ce17e7f9e8222dadd707fae47f5130dab004ad2e0d101e858",
+      "bytes": 19433,
+      "git_blob_sha1": "5f64d110d9ec9eb5843a021accd840d0fcb71fb6"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/RELATORIO_AUDITORIA_FCS.txt": {
+      "sha256": "dcc842f68e526d1f92aee239a45dd6d3605e5a194074bd68fec4de2ec8646de0",
+      "bytes": 12463,
+      "git_blob_sha1": "711335fff7bcb66c0c48301f5d3396a2023a2e0a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/SPLITS_AUDITADOS.json": {
+      "sha256": "03d548c3f9031bb15903b160eff96ddc506cffa16dd65b195c7bebc77d977106",
+      "bytes": 7610,
+      "git_blob_sha1": "8f292fa51e6894c1bfb59bc6d238061b8daf6572"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/VERIFICACAO_AUDITORIA.json": {
+      "sha256": "97c5b6755385535fd8454e4fbeda03895addf8e900442e183c2228c37947442b",
+      "bytes": 1298,
+      "git_blob_sha1": "30c1ccc8f9829d27e2ee75df273ba089283c0f0b"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/didactic_saved_arrays_portable.npz": {
+      "sha256": "7e50e18c99ec9d28f74152792588b5e6549cd0e70456694c5ac5d6a12b8673de",
+      "bytes": 1741045,
+      "git_blob_sha1": "c5f2300624fa297603c3a401e4c4e2f456f3b009"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/extrair_historico_portatil.py": {
+      "sha256": "83af062fa4e929788c99b9aed4dbfbec3c9936a128030af5101b503e2c2820ff",
+      "bytes": 5315,
+      "git_blob_sha1": "eebd118f2069887a9f10cb804dbfb039552ac1fd"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/fcs_masks_labels_portable.npz": {
+      "sha256": "7edcc334b5ebd89e55e761e36487fa073c430b1c21becbb0767ccdfbbe52d5b1",
+      "bytes": 134840,
+      "git_blob_sha1": "021376382a853afd98e2e4f60b33132d74ab9873"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/historical_b1b2_portable.npz": {
+      "sha256": "b55bcb56b7bcf68d177370268e3151fea270e0d2a0d4b206d4cfb818bffb904d",
+      "bytes": 1206666,
+      "git_blob_sha1": "7bebbb4d188d94cddafe7e06389e04b60c6f38bb"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/recontar_fcs.py": {
+      "sha256": "74ac44de13281a3452bcdc03de282d26595abe74253221aa226241749529b7e8",
+      "bytes": 15696,
+      "git_blob_sha1": "e88cdcc3bc90cf5246063524f02a72424c0688db"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/io_v2/EXECUCAO_PREPARACAO.stderr.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/io_v2/EXECUCAO_PREPARACAO.stdout.log": {
+      "sha256": "df3e022d836c96ae53e74a7c9e1a6873d72fc7758d70639ae8f18c9a38179703",
+      "bytes": 1596,
+      "git_blob_sha1": "81edba988de91325b0639cf47f1f68d42581c192"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/io_v2/MANIFESTO_AUDITORIA_IO_V2.json": {
+      "sha256": "f64327a4739725fc1bba36a97de1f0ce1b8270e4c2d1ccbec543a7172930640d",
+      "bytes": 2353,
+      "git_blob_sha1": "c501e7f0c96d94ecad3df365b0bb09ac6c3eede7"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/io_v2/RECIBO_CONTADORES_OBSERVADOS.json": {
+      "sha256": "2a8991e09f79206fe82f23ed72c7e54ab3b10c4b1154ab72130747dc222c90e2",
+      "bytes": 804,
+      "git_blob_sha1": "91cb05dcff8cc2f0ee30c02ad10d80bde102109e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/io_v2/RECIBO_EXTRACAO_PREPARACAO.json": {
+      "sha256": "73e5c22edfbd35785d935417c076b34b833570d7e2269a061a743db14bc25e4f",
+      "bytes": 3401,
+      "git_blob_sha1": "4ad3d47f49b2788f668286107641e06ad222d5d1"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/io_v2/RELATORIO_IO_OPCIONAL_V2.md": {
+      "sha256": "7547deff74154484567e967257311b025256266ef328eadd009e77b76aabdfcd",
+      "bytes": 5145,
+      "git_blob_sha1": "f25ca6fedfb478382c5cddcc6cd8b63eedc0b80a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/io_v2/execucao_preparacao/RECIBO_IO_ESTRITO.json": {
+      "sha256": "3fda0b4bc357c90188290311310ba6764d79870358484cbea5d50cbe2d9b286d",
+      "bytes": 14627,
+      "git_blob_sha1": "e898f77e82d13685f76d508ccf1e6ccbd44357aa"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/io_v2/executar_io_com_guarda.py": {
+      "sha256": "2a4d043e1adf64d772f5bb5a77f39fe6fa234712f1c15e65b113e09e4eb11a0e",
+      "bytes": 4389,
+      "git_blob_sha1": "53d64082b415a4986bca4bb41d4bb8e385f4cd33"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/io_v2/preparar_validar_pacote_opcional.py": {
+      "sha256": "2817a96892afb0840f176eacaa9b404e9642ac838cd39ac6bb65d91f64a72c77",
+      "bytes": 10939,
+      "git_blob_sha1": "7eaf1591124f7243e8349ca2ad669bf45b7990d2"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/modelo_io/EVIDENCIAS_MODELO_PERDA.json": {
+      "sha256": "c8c72f87bb67fc00a33e54bc5b1d0f61c97bccca69c9a5e7199dee11ca3a54a5",
+      "bytes": 36964,
+      "git_blob_sha1": "d01eb91684ab241980df13a2c04f113e2fd06b6a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/modelo_io/LEIA_ME_MODELO_IO.md": {
+      "sha256": "ebc1ed8b137dff68182928c77804cc4c5fae4a836fa30e180a47b91512bbfd72",
+      "bytes": 10272,
+      "git_blob_sha1": "f327cf1118030f4252792353d25df0ea2eda0fb2"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/modelo_io/MANIFESTO_MODELO_IO.json": {
+      "sha256": "b039b32cf7a0fa77e3f8358146f09a775b6847c2445cad8815ecd7cbac63a2d4",
+      "bytes": 1194,
+      "git_blob_sha1": "36e5e91d98a3235ab091ebdf6d14b355917a91d1"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/modelo_io/core_historico.py": {
+      "sha256": "f191616d4a0748be80633854b80ff06713e6793170cedd6fe6b81546bf25d369",
+      "bytes": 4415,
+      "git_blob_sha1": "a27917cc86a5dd9a39c9a836c06ca1cda930cb83"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/modelo_io/extrair_evidencias.py": {
+      "sha256": "0e3f1312cce1c85cc547a380282cc9f663a546bfca935c24852c7f47a31a5794",
+      "bytes": 6941,
+      "git_blob_sha1": "b2c38bd992763286dd7a449eff9f3f8665de326b"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/modelo_io/verificacao_executada/RECIBO_IO_ESTRITO.json": {
+      "sha256": "60dab2e401f85a85f85eb56ba01d24804241c09a6520a6a166b8f6cdea5f6dc3",
+      "bytes": 14551,
+      "git_blob_sha1": "7980dd0c5ac41bf8111e6f568b0485e3c197ac92"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/modelo_io/verificar_io_estrito.py": {
+      "sha256": "04fa78d6b12f9a5d19d2cc7aa6839c0bb26a766cdea65d29b76b2de94ee83ff6",
+      "bytes": 7431,
+      "git_blob_sha1": "475f95e8e7bc188de562947ed0c75693f89304ca"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/RECEITAS_EXPERIMENTAIS_V2.csv": {
+      "sha256": "46f4bba8dae98abfd0fa3085a358a36e085f753d3b783ee605852841e3bcfa48",
+      "bytes": 156784,
+      "git_blob_sha1": "26e6c22b0c4359dc16ca21d1306e821a00625a9b"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/RECEITAS_EXPERIMENTAIS_V2.json": {
+      "sha256": "e37e1c8bd42906208a466610f5f8280506c1a557e0f62ebf35ead0a83a734a88",
+      "bytes": 225496,
+      "git_blob_sha1": "9f23860ddc0117dccbff06173dd24f16cbcd5046"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/RELATORIO_RECEITAS_V2.md": {
+      "sha256": "1a62c5563a5ae78937d148849701e45d2ba72a0af5ee170216ccc632bcd3069a",
+      "bytes": 3062,
+      "git_blob_sha1": "9a4de840087c87a0fae82afe8424bb659b4188cc"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/TABELAS_RECEITAS_V2.md": {
+      "sha256": "e43e51127dd241ac2db7c0eb6909b5e77eeeecc1fcc1336cfa09a4b8d935533f",
+      "bytes": 2741,
+      "git_blob_sha1": "6fca35acba4c882f55c685c7502b961c6d301060"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/VALIDACAO_RECEITAS_V2.json": {
+      "sha256": "088ca8d0ff96459771ef862182956ad416c16f8a41b47d5ed1479c6b6f84cc60",
+      "bytes": 416,
+      "git_blob_sha1": "30e40d2f367518d61a472026cd2a8c5c8339a592"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/extrair_receitas.py": {
+      "sha256": "0ee2d419bcc4ba3f3699a7614623e163b65366aa43af4d81df22cf4402013bac",
+      "bytes": 30353,
+      "git_blob_sha1": "3a5b4ab091587840580e5c41558123262983ef9a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/config/GRADE_UPDATES_PLANEJADA.json": {
+      "sha256": "9779f2610b657cb62818c12aaf4226da2675be744eb14d0c4430222c707878f8",
+      "bytes": 20081,
+      "git_blob_sha1": "b4ceb1010809642e1e5085090a7dee5130a31bac"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/config/MANIFESTO_PAPEIS_ENSAIO.json": {
+      "sha256": "b5b2afa01f19405f3c5074584f4ccb899f0d7f238b199bbb7c7481b76b14ea37",
+      "bytes": 33252,
+      "git_blob_sha1": "8e8972dccd3404b3e741e74eb870092a6170fc2c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/config/PLANO_EXECUCAO.json": {
+      "sha256": "b893aa8155e84280cab7f30ae0a389bf4200ab38af193524256da4785ed8bb37",
+      "bytes": 1762,
+      "git_blob_sha1": "ea0245a0ad85cf13ac7b771e1603db12a35e71a5"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/runner/backend.py": {
+      "sha256": "1499a6670880e0fe8c511bb3bf8e497098dc2239420ed3867ddaa753685ff7b2",
+      "bytes": 8210,
+      "git_blob_sha1": "7013329bd2b9322a29fe4ce7db47992379f0e567"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/runner/contract.py": {
+      "sha256": "01310e43bab70a004256c371ee999c37a6efd776ac2bc2ef5d3aa15fd846ad26",
+      "bytes": 7480,
+      "git_blob_sha1": "ca3a506144eeec4d985017e60bb01e75c3a0dae4"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/runner/numeric.py": {
+      "sha256": "97941bd07e73bdb790d957c84e69d46323b611266145a63a5a4201f75104599b",
+      "bytes": 4002,
+      "git_blob_sha1": "06b1db18ada5f6ac577be88307354589921df847"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/runner/source_snapshot.py": {
+      "sha256": "da22f7821f59f4ffb44f7542db2d726f19b4255cc0edeeb064a293a0a609f17f",
+      "bytes": 4502,
+      "git_blob_sha1": "6380787e157c9127e3ac96d1fd70e3e2799e9329"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/resultados_nativos/B1_C/EVENTOS.jsonl": {
+      "sha256": "5aa897747e63ff05dbea9d9f684286d33d3bc06584a69431f21ab78bbda088a6",
+      "bytes": 33741,
+      "git_blob_sha1": "756a6cd721732e369d3125a89b251a84a22de430"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/resultados_nativos/B1_S/EVENTOS.jsonl": {
+      "sha256": "d04ca5998f87df0bc52e6d82fafec6f02f42201ecad741e05833085b2c9a7e97",
+      "bytes": 32735,
+      "git_blob_sha1": "876d8ccb96decea060c4765932c2fc88a83d43f5"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/resultados_nativos/B2_C/EVENTOS.jsonl": {
+      "sha256": "43fc0aadf64a87cc2b70a3d15f3347fc4fc5d77f4960b33ee65d4009b69afce8",
+      "bytes": 33911,
+      "git_blob_sha1": "fbe2a1ebbc08555d93717e79fc507fc5a3a13cc6"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/resultados_nativos/B2_S/EVENTOS.jsonl": {
+      "sha256": "4741f57005a1faf7d58a16fbba571102c464692eb95d3fcd22cb723357cb67b8",
+      "bytes": 32966,
+      "git_blob_sha1": "90128636cb96d709d855c028a626a4f46cb2c2b0"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/resultados_nativos/RESULTADOS.json": {
+      "sha256": "75a4216e8a2e7f193ea9e541ed6a5cbac4c9b19a063ebdd19cda503e269d9d3e",
+      "bytes": 38093,
+      "git_blob_sha1": "486e7c51ddba5888648b00c8ed4dbfc5726692bb"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/TRILHA3_213_SELECAO_MODELOS_STUDY5_20261122_124417/registros/CONFIGURACAO_FIXA.json": {
+      "sha256": "04ed7bce13844de383b044d84f72ebfcc6eecef8203177a21fe25e8736d7985a",
+      "bytes": 11064,
+      "git_blob_sha1": "0aaa81d30a05edb3ab0a8f81be01c45b58a3e19f"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/TRILHA3_213_SELECAO_MODELOS_STUDY5_20261122_124417/registros/aula_EXECUTADA_ORIGINAL.py": {
+      "sha256": "50baf0901a59525c41973fb045d66d55770f52968e7191cceaa1974dda8216b8",
+      "bytes": 25751,
+      "git_blob_sha1": "467abcffcc397c3e4bd1ab595bed5b0dd1c45e3b"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/TRILHA3_213_SELECAO_MODELOS_STUDY5_20261122_124417/resultados/FT_P01_CONCLUIDO.json": {
+      "sha256": "2c3759195d2640363d8a43fe473c08ecca0e508fdc32f820ad88fa6873feb8b1",
+      "bytes": 23156,
+      "git_blob_sha1": "f30d057ad2f8de9384a0831437026aaa8f568539"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/TRILHA3_214_EXPERIMENTACAO_STUDY5_20261202_103507/auditoria/fcs/FONTES_INSPECIONADAS.json": {
+      "sha256": "b8811f3a730757c8bb6d428ce20f5501e01a3815e599c95dd475654593549976",
+      "bytes": 19560,
+      "git_blob_sha1": "126852132dd835ce7e52ac082cfcc1a4410bde1d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/TRILHA3_214_EXPERIMENTACAO_STUDY5_20261202_103507/auditoria/fcs/SPLITS_AUDITADOS.json": {
+      "sha256": "03d548c3f9031bb15903b160eff96ddc506cffa16dd65b195c7bebc77d977106",
+      "bytes": 7610,
+      "git_blob_sha1": "8f292fa51e6894c1bfb59bc6d238061b8daf6572"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/TRILHA3_214_EXPERIMENTACAO_STUDY5_20261202_103507/auditoria/modelo_io/EVIDENCIAS_MODELO_PERDA.json": {
+      "sha256": "c8c72f87bb67fc00a33e54bc5b1d0f61c97bccca69c9a5e7199dee11ca3a54a5",
+      "bytes": 36964,
+      "git_blob_sha1": "d01eb91684ab241980df13a2c04f113e2fd06b6a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/experimento_integrado/coerencia_treino_inferencia/src/shared.py": {
+      "sha256": "7c61c7bb202e21993a4064bf41875e64e1aa9849158ce852911eb45411da7121",
+      "bytes": 5726,
+      "git_blob_sha1": "03a04234028632704bc1a5eef1f05436478b723c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/CONTRATO_CIENTIFICO_V2.json": {
+      "sha256": "fe63e089acbbc0d4cebdc085d565c23ff0998af27f241b603792d411e23b0434",
+      "bytes": 5030,
+      "git_blob_sha1": "d8c179c4f011daabae9a997556ed5f684b603f1b"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/receipt.json": {
+      "sha256": "c45e8e00ba0f8f05fe3d123f7483336e6113bde188e9736739dec46aad085a12",
+      "bytes": 3907,
+      "git_blob_sha1": "ebe6f814d1cbd4c59d18cb182c38849418c02eb2"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/receipt.json": {
+      "sha256": "24e83303f72cc6a6a231639224d042f2a4aa636a6d2e7f879158edc6aa7e79ec",
+      "bytes": 9326,
+      "git_blob_sha1": "e12b7cdd02b86d5e6eff405e473c23139a23e01a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/BANCO_COMPARAVEL.json": {
+      "sha256": "0662626bcb4e3bad2c7030c242ece521a43ace362ea3a2083eb97ff198a75cf8",
+      "bytes": 46983,
+      "git_blob_sha1": "253eb76437c1d753ddded39247c8b15431e29fa0"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/ENTRADAS.json": {
+      "sha256": "a8baa04aa334ccb9136a52b095d6947fd8f522be296b8a8bc05ca7241ce9e7c2",
+      "bytes": 342975,
+      "git_blob_sha1": "3d7cdc9d885a64f72887e436ef348a2b6cb617f9"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/revisao_escopo_segmentacao_v1/execucao_b1b2_v1/RESULTADOS.json": {
+      "sha256": "8fcb1ac492ff37de6ab41f7cec79134a4f16dc46b5e8d4ecca321d31fba1dd06",
+      "bytes": 164756,
+      "git_blob_sha1": "be768225dd87bf140816defada59f4175b1f7a6f"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/src/core.py": {
+      "sha256": "f191616d4a0748be80633854b80ff06713e6793170cedd6fe6b81546bf25d369",
+      "bytes": 4415,
+      "git_blob_sha1": "a27917cc86a5dd9a39c9a836c06ca1cda930cb83"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/src/nominal.py": {
+      "sha256": "f3e31013e20d896225c89c6313bf9982c390cc6383c190abd04ddf5bcf53cb64",
+      "bytes": 14136,
+      "git_blob_sha1": "7c5bfd26407efdc18985b33e67af2200346b809d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/src/segmentation.py": {
+      "sha256": "60aec5d4d00e64b4a881158fea88d2dad074b4fe4848dc866ca1b94dcf1e2049",
+      "bytes": 18745,
+      "git_blob_sha1": "3f876a3988c772e8d17f9149c210becd018a279b"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/temporal/AUDITORIA_TEMPORAL.json": {
+      "sha256": "19e37f65eba5cae92bf1bd7e066e1f99f8600542ab91afd1a4a6503c32dce75a",
+      "bytes": 64739,
+      "git_blob_sha1": "0e82dff5e1d6944f6601d955673615d4610ac58e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/temporal/PACOTE_MINIMO_TEMPORAL.json": {
+      "sha256": "1e0921efd65cd51c83325c039c8965987b7deca5c327d4d18f203a1b35e7ba3c",
+      "bytes": 8202,
+      "git_blob_sha1": "621579b7c28d3320d14082ab0e2c23d1494e8e3d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/temporal/RELATORIO_TEMPORAL.md": {
+      "sha256": "95361e9862279c7042e630de1fe3de867cdf7274535f53f3b7c902fc20decb5c",
+      "bytes": 7092,
+      "git_blob_sha1": "147b0d46448500308de2b307961c853b01959231"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/temporal/auditar_temporal.py": {
+      "sha256": "dad3a041e0b70dcd8495b739a5f1c8b02a417a7975c0e467c2c0a9a822183158",
+      "bytes": 13572,
+      "git_blob_sha1": "a1851628d78dbc40c0759c2dc2d0efc36875f0e9"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/codigo_historico/PAPEIS_FCS.json": {
+      "sha256": "b5b2afa01f19405f3c5074584f4ccb899f0d7f238b199bbb7c7481b76b14ea37",
+      "bytes": 33252,
+      "git_blob_sha1": "8e8972dccd3404b3e741e74eb870092a6170fc2c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/codigo_historico/REGISTRO_C01_68.json": {
+      "sha256": "9cd29a4b36c65e733f0a80e3422b8d469f578416a22528d070c9a4d4d7b16e76",
+      "bytes": 4287,
+      "git_blob_sha1": "1bd3a9c92ee30b2d6318a0b581de44f841a8c8a8"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/codigo_historico/RESULTADOS_FCS.json": {
+      "sha256": "75a4216e8a2e7f193ea9e541ed6a5cbac4c9b19a063ebdd19cda503e269d9d3e",
+      "bytes": 38093,
+      "git_blob_sha1": "486e7c51ddba5888648b00c8ed4dbfc5726692bb"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/codigo_historico/SAM_COMMIT.json": {
+      "sha256": "66edf47f9314506f4dca463ee63af5c95d7d6869d7e2ba8aad31dbc762bebbf1",
+      "bytes": 168,
+      "git_blob_sha1": "591c9c1c60ed81b7ab889a9c8f3bd13c5404760f"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/codigo_historico/SAM_ORIGEM.json": {
+      "sha256": "1034cf0d5fb479f11ba2518e3ae9edead5d845179b965d6ff19eb91ea20ad040",
+      "bytes": 310,
+      "git_blob_sha1": "ef779301b8a5acfa44c018729456ea04c7a5ef3c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/codigo_historico/aula_v1.py": {
+      "sha256": "c1719deab71412b0ff03b0ece2faa24275a1eb0d2ccdce744739b99b76f02536",
+      "bytes": 27069,
+      "git_blob_sha1": "7d320074e42de2a99178b78b414791ced578dc0c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/codigo_historico/core.py": {
+      "sha256": "f191616d4a0748be80633854b80ff06713e6793170cedd6fe6b81546bf25d369",
+      "bytes": 4415,
+      "git_blob_sha1": "a27917cc86a5dd9a39c9a836c06ca1cda930cb83"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/codigo_historico/flow_geometry_apenas_leitura.py": {
+      "sha256": "df8f0b4f85d057a0bbed1180cd8ffd0528470e1afdb3ffae36c7d20e489da67c",
+      "bytes": 2486,
+      "git_blob_sha1": "192d2d45bf2f485c49a2ea5893e2870ffb0482df"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/codigo_historico/nominal.py": {
+      "sha256": "f3e31013e20d896225c89c6313bf9982c390cc6383c190abd04ddf5bcf53cb64",
+      "bytes": 14136,
+      "git_blob_sha1": "7c5bfd26407efdc18985b33e67af2200346b809d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/codigo_historico/sam_temporal_adapter.py": {
+      "sha256": "8e8e67ffe087e9a9426fd48a7ff5ce1dd39d02bdfa694e14804cad7a19fc83ce",
+      "bytes": 6790,
+      "git_blob_sha1": "56c213f572ac38dd09f95dbeda5540decc2bd26a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/codigo_historico/segmentation.py": {
+      "sha256": "60aec5d4d00e64b4a881158fea88d2dad074b4fe4848dc866ca1b94dcf1e2049",
+      "bytes": 18745,
+      "git_blob_sha1": "3f876a3988c772e8d17f9149c210becd018a279b"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/codigo_historico/shared.py": {
+      "sha256": "7c61c7bb202e21993a4064bf41875e64e1aa9849158ce852911eb45411da7121",
+      "bytes": 5726,
+      "git_blob_sha1": "03a04234028632704bc1a5eef1f05436478b723c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/construir_notebook_v2.py": {
+      "sha256": "65b60d2758191d4e93622d6859abd548bcae4835a5e43c3b6ee6ab706f8d720c",
+      "bytes": 55245,
+      "git_blob_sha1": "05b61f5fec52a21555ad967ec32ba32640251ed9"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/INTERPRETACOES_FIGURAS_V2.json": {
+      "sha256": "4de0dc41ec1a2c722fff97f2134cf8a4a54ae093b90144bbbaf47a39a64cc5f4",
+      "bytes": 8401,
+      "git_blob_sha1": "973754583784ae6838685cd8f863035dbe81e449"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/MATRIZ_COMPACTA_V2.json": {
+      "sha256": "03fd863bb20bf9bdc9129748dade9af433968c8e079e4c06fdbe513378a8e01c",
+      "bytes": 2081,
+      "git_blob_sha1": "9c1e6caf61f9c181ef51d22088bc9c39455ccf73"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/RECEITAS_EXPERIMENTAIS_V2.json": {
+      "sha256": "f46aeb2cfeea0574b33f592712e9b81e49f6311243413a7e125eb706dc30a6a7",
+      "bytes": 225689,
+      "git_blob_sha1": "8fbafd0ff3b53050a6b3346220031e2b24eab55e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/arrays/didactic_saved_arrays_portable.npz": {
+      "sha256": "7e50e18c99ec9d28f74152792588b5e6549cd0e70456694c5ac5d6a12b8673de",
+      "bytes": 1741045,
+      "git_blob_sha1": "c5f2300624fa297603c3a401e4c4e2f456f3b009"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/arrays/fcs_masks_labels_portable.npz": {
+      "sha256": "7edcc334b5ebd89e55e761e36487fa073c430b1c21becbb0767ccdfbbe52d5b1",
+      "bytes": 134840,
+      "git_blob_sha1": "021376382a853afd98e2e4f60b33132d74ab9873"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/arrays/historical_b1b2_portable.npz": {
+      "sha256": "b55bcb56b7bcf68d177370268e3151fea270e0d2a0d4b206d4cfb818bffb904d",
+      "bytes": 1206666,
+      "git_blob_sha1": "7bebbb4d188d94cddafe7e06389e04b60c6f38bb"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/B1_C01_68_preparacao_historica.npz": {
+      "sha256": "33d099514768ce445b95c90008747f03ccbae58b3f9bfff6dfdb70bb29d352fe",
+      "bytes": 207157,
+      "git_blob_sha1": "18768ed94d4ae0dab1e5d278244516b18416b251"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/C01_68_referencia.npz": {
+      "sha256": "c1de0cd8e0de96ef5adbcb20fb8e9e97a0b1cc9dd2fcbbff0802f9c8ee5d0407",
+      "bytes": 8026,
+      "git_blob_sha1": "dd1389a972106a4f75181638ff0bde3c5ab491a6"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/ESM1_0064.png": {
+      "sha256": "f92dbe546db496be5595b6c33d4b9a05199603523323633c0435296fa6597414",
+      "bytes": 822264,
+      "git_blob_sha1": "e8e0d13227d166807f0611cca0a56e04a44ecbd2"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/ESM1_0065.png": {
+      "sha256": "751fb0581c286bf2abe40cfe057206fa9a03c30ca85fb7291a2dd396a33d302b",
+      "bytes": 821743,
+      "git_blob_sha1": "10c4c8b24d0430914e4024d55c300c99f1d547a5"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/ESM1_0066.png": {
+      "sha256": "e9676fea4a5ac29f37896a8757e7ea8164d0e092d72f8fb680dbc8f73f266896",
+      "bytes": 821663,
+      "git_blob_sha1": "5f706379c581685ebdd6286a9bb561c2452a97cb"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/ESM1_0067.png": {
+      "sha256": "84de9578f520bb8f1ab6a8890925f43de8128c3f99f9ac4a4a82752148ca5acc",
+      "bytes": 821943,
+      "git_blob_sha1": "fa44a838f8570dd6e872841532fe309d1fd54409"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/ESM1_0068.png": {
+      "sha256": "27d7bfe182ce98aca788444935a2f8de4e3ab6ecb1f4b506aa11bbf962797a25",
+      "bytes": 822858,
+      "git_blob_sha1": "c723bfea35390a9f30423dd9f85e678319d8fdee"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/ESM1_0069.png": {
+      "sha256": "1367b6b6e78e40d10f2c44cf8c637ac95b414820a23ed6bd2b5ea4da55f0e929",
+      "bytes": 822106,
+      "git_blob_sha1": "a2fff61ac6f2f8d4efb168b8c652df3f592b8c11"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/ESM1_0070.png": {
+      "sha256": "7f0aaa28d2e9f7a34f2a3358b1f351e96fdda710fbb2b767503302e2977970df",
+      "bytes": 823778,
+      "git_blob_sha1": "1231f830f8051d0d1eb06b0aa5f8454b0250dd54"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/ESM4_0040.png": {
+      "sha256": "218a3669556291bb66693d112fef61275b3ebb7dd0319955f35dc8b5d1c4bc16",
+      "bytes": 400699,
+      "git_blob_sha1": "54ffd3f7ba4b78ca930dce88331d4114c3464d80"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/ESM4_0065.png": {
+      "sha256": "f3e3c8b5cbefd1924cf5465f952b49940d1cd436f4eee8306384e0f864ef0ec2",
+      "bytes": 645367,
+      "git_blob_sha1": "de9c9355d1f2e361c8a3e64e39a5b8dbc7a5731b"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/P01_65_referencia.npz": {
+      "sha256": "8faeb8bc0bf832afc0499e130948040272c8a473ade47307df849d836fa5dcff",
+      "bytes": 7817,
+      "git_blob_sha1": "44c8898c77c8b444ac5c9048b6437d4c8f726196"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/editorial_masks.json": {
+      "sha256": "92df1edf30fb9dda0ae7ceb77ac6cb3f10922ca874f28de2287b2352accbe73e",
+      "bytes": 3262,
+      "git_blob_sha1": "958cb78e8520a939a3e8e67127c8bb5e5a4d6c54"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/documentos/HANDOFF_STUDY5_APOS_INSPECAO_DO_ZIP.md": {
+      "sha256": "3f3de3424359e06aabbaf9dbae8f41a18a048d69bdf80d0cb61965947af97206",
+      "bytes": 25133,
+      "git_blob_sha1": "4c1d15d9aad9a91fb0d5b90ca0c2ba96791ed8d7"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/documentos/HANDOFF_STUDY5_ATUALIZADO.md": {
+      "sha256": "a8c51c8beeddeaebc3c7dfff47df7e0a068f45d111afe25e60cca65aac14fc54",
+      "bytes": 34120,
+      "git_blob_sha1": "4cbad0bb6306e72b5dae75b602549d59598d25d3"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/B1_C01_65.npz": {
+      "sha256": "cf298d90250fadc85f3021bc7b29407296324e261f640c23dace55ae8a7eccc9",
+      "bytes": 850997,
+      "git_blob_sha1": "bde596eb9059cf9c83566fa0fa34b4a982cc6038"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/B1_C01_68.npz": {
+      "sha256": "bbfdbbd19156dd34ea0174367abde2e5696f5aee22ef6e51bb991b46a0de176b",
+      "bytes": 851080,
+      "git_blob_sha1": "b2e6bab943fde451106d0caabb439f1f39d03f62"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/B1_C01_70.npz": {
+      "sha256": "39aebe1771ba0bd1e73f1632f06dba02d24c718d8540938aa947377549e4ba35",
+      "bytes": 851104,
+      "git_blob_sha1": "5bf614289286175520d614d2e666b80cf3e53ba2"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/B1_C01_CONCLUIDO.json": {
+      "sha256": "94b739000b2848dc97c110a0c9544ba14bd3bfeb7af8760bc8f68bab932045d0",
+      "bytes": 2996,
+      "git_blob_sha1": "aceab9f7d125141d129159d4d1f6c3d8a7212fe0"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/B1_C01_INICIADO.json": {
+      "sha256": "7a76c8443fc94df2ab513387fa80903e778ebfd65215e2c49dde9dbac900e1ba",
+      "bytes": 670,
+      "git_blob_sha1": "cb4f146d1bdac8a24e67789dc4c4e5b97e447b13"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/C01_68_METRICAS_PARCIAIS.json": {
+      "sha256": "e4945244e414457b35c5e73f0e5b2bd328c9ab74f2e0a174fbe4e3160376f84d",
+      "bytes": 659,
+      "git_blob_sha1": "ca4ea91d65bd8bcf006799f152fbf4f74a5a2eee"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/DIFERENCAS_PESOS.json": {
+      "sha256": "b1150a0cac87e56dd31133654b807723e856f446e11fe2ce3deb3ead1289c080",
+      "bytes": 9571,
+      "git_blob_sha1": "b9924cb047a3fabbb029c71182e4925cf061c919"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/FT_P01_CONCLUIDO.json": {
+      "sha256": "2c3759195d2640363d8a43fe473c08ecca0e508fdc32f820ad88fa6873feb8b1",
+      "bytes": 23156,
+      "git_blob_sha1": "f30d057ad2f8de9384a0831437026aaa8f568539"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/FT_P01_INICIADO.json": {
+      "sha256": "f8d10082ce1afda0d8b3ee61d4e2bea9d57e37754ac3e1b1a5905f715c5a485e",
+      "bytes": 670,
+      "git_blob_sha1": "9d3c2e215a952cc5de73dfdae15284aa0d776899"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/FT_P01_UPDATES.jsonl": {
+      "sha256": "6b78bd5b8b3991dceb166afcd06d1b24596444afd7dc87de9c7a14af3a8bbffb",
+      "bytes": 1450,
+      "git_blob_sha1": "b0445168f49c986c4ce9b45044916ca48c5bb033"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/FT_P01_antes.npz": {
+      "sha256": "93b189203858acd06aebf4286874ca202cb90305c7602ac79b4e7e75ac6328ab",
+      "bytes": 853186,
+      "git_blob_sha1": "85c16dbf292cd1eab8a0886c847e24757704298c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/FT_P01_depois.npz": {
+      "sha256": "4bc8dff09cb3b0e883e76d12a68a8ad9091853dc3aab23fb57cc11bc07d7a6a5",
+      "bytes": 872993,
+      "git_blob_sha1": "ed618065d370a618b4902cf798bac1e8c58e4bd3"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/SAM_C01_65.npz": {
+      "sha256": "f2c111de3be303e5377776fde4066cbbfa1190a21571d978380926653f676611",
+      "bytes": 4644240,
+      "git_blob_sha1": "cc2446606e7366a840921425094275bf450c042f"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/SAM_C01_68.npz": {
+      "sha256": "20d4c87d7882dc494f25fa6a8dfdf5c945418bb7769c49049919c551d02c567d",
+      "bytes": 4421226,
+      "git_blob_sha1": "c7a94b2841bafac56c03ecc32ba2f17ca6991781"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/SAM_C01_70.npz": {
+      "sha256": "786a16a0218442fe92a6e608a56c00258b2699c0073dcff7e5d6c3d21096caa5",
+      "bytes": 4712502,
+      "git_blob_sha1": "acb2d113fe569fe8e1d46313e2dd35f4bd26b097"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/SAM_C01_CONCLUIDO.json": {
+      "sha256": "7f96c94c7654599fc38749b9a36e1bb94dd7331ce7ba228c23f6baf06b09c5b7",
+      "bytes": 2694,
+      "git_blob_sha1": "cc570bc94f52ef563ae2af08f3aceb4fa6306747"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/SAM_C01_INICIADO.json": {
+      "sha256": "3a2d8c2ac94ba9cfd200fc0cef76c11bddb1f5f439df5c374bdc50496b172b31",
+      "bytes": 670,
+      "git_blob_sha1": "5c9fe67df1c598a859f6b7e1391b841b817b68a0"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/figuras_historicas/05_G01_DIAGNOSTICO_ESPACIAL.png": {
+      "sha256": "e8f2389190debb80850fc61eb7ae5159ca234c3635e363c5de45bf64b37c3d3a",
+      "bytes": 310867,
+      "git_blob_sha1": "2e2ddc5fbd2c3af5d0c1a2b8f56444c58256ff2b"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/figuras_historicas/A_REJEITADA_B_PROPOSTA_NA_CRIACAO.png": {
+      "sha256": "85129321809aaa9fba8c5f055696cf5b0d46e1f2d258b7a85a9a7511fd7f0d2a",
+      "bytes": 191003,
+      "git_blob_sha1": "5c1979671d721d152a5533322a3cf247311894a5"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/figuras_historicas/ESM1_68_69_forward_comparacao.png": {
+      "sha256": "9f081848ed318d5bb313250ce6092b0a483c304bc4d4d1234cbbd8f256603dc6",
+      "bytes": 739850,
+      "git_blob_sha1": "e9a1ac84a1830043f31e4d5adaba1f06da70d13d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/figuras_historicas/SENSIBILIDADE_noise1_forward.png": {
+      "sha256": "06c8a59714f2bbe0d374c5da8f1212a7ea10f117994e1875e3e8df4c0212f0a6",
+      "bytes": 656213,
+      "git_blob_sha1": "220c35d31a2a14f5632820cb3d691c068a74154b"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/figuras_historicas/SUCESSORA_E_ACRESCIMOS.png": {
+      "sha256": "9913c102ff569a4d9ac3e77038d487a8cb5f916b4a0f916a07210e3ef60109a2",
+      "bytes": 95999,
+      "git_blob_sha1": "859f86b0d1ac8e85d5993a783de6264ca330a0ea"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/CONFIGURACAO_FIXA.json": {
+      "sha256": "04ed7bce13844de383b044d84f72ebfcc6eecef8203177a21fe25e8736d7985a",
+      "bytes": 11064,
+      "git_blob_sha1": "0aaa81d30a05edb3ab0a8f81be01c45b58a3e19f"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/CONTADORES_HISTORICOS.json": {
+      "sha256": "76c666cc71dcba2f3089b91808bffe1a2e82b1bef9dd8d1d919b5e9d6dd62f82",
+      "bytes": 947,
+      "git_blob_sha1": "f40c2ebb5d2f5dc75523bb7b9fd592b774ce1c2c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/CURVAS_DIDATICAS_HISTORICAS.json": {
+      "sha256": "50ea3474565b03a14d72a1873ae93a6b039ae58e13a3e2aef0606de4a469e9c5",
+      "bytes": 13325,
+      "git_blob_sha1": "2d0864bdd156d61a4912d044ad0276cde0ef25b5"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/DIDATICO_RECONTAGEM.json": {
+      "sha256": "47a0d566d9d513ca6a61c60cf7e1185fdb8b905b04e639fb0cac7af7ea8771c6",
+      "bytes": 2394,
+      "git_blob_sha1": "138e09dfced0d91fedb29a96352ce5144541d8fa"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/EXPOSICAO_214_HISTORICA.json": {
+      "sha256": "3df3249763a55249474b4a8e1104922c75fb41ade860850cc03e6c8bf451af0c",
+      "bytes": 12959,
+      "git_blob_sha1": "35749358f6fd45260dd37483cdd910887968f15f"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/FCS_RECONTAGEM.json": {
+      "sha256": "845b8b263f45fecda693638baeaae1bd2686690a595ad83de284dab4a9524f36",
+      "bytes": 46200,
+      "git_blob_sha1": "3a6436e5b77c1bfa64501af6e677cd46dde10f51"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/FONTE_CURRICULAR.json": {
+      "sha256": "9b12540a3dcb8ffca554ee41568428585c777e68ff3827eef6b9b4172be739e2",
+      "bytes": 212,
+      "git_blob_sha1": "1b2924ae363aeb37b6a83e79ad5f1335786603c6"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/HISTORICO_ARRAY_INDEX.json": {
+      "sha256": "47f19f3db9d8b762694d00781ef7f12d285f4088b792072bf7c2b2b37335b646",
+      "bytes": 59664,
+      "git_blob_sha1": "a1b70d327b0dacbc6cc3b961d2a317e20d93195d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/HISTORICO_B1_B2_RECONTAGEM.json": {
+      "sha256": "97b654b8c0fe7c7ce17e7f9e8222dadd707fae47f5130dab004ad2e0d101e858",
+      "bytes": 19433,
+      "git_blob_sha1": "5f64d110d9ec9eb5843a021accd840d0fcb71fb6"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/RECONCILIACAO_63_69.json": {
+      "sha256": "b844b88448d4e863e50639390fde11f6b86f887ec06bc12dac9f68c55cea8db7",
+      "bytes": 1832,
+      "git_blob_sha1": "84c87381233a116a8eb46166917e425a62c51fb2"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/REQUISITOS_CURRICULARES_LIDOS.txt": {
+      "sha256": "1542d1b4b6efb2c3b1605afaebba3d203d53ed9acdf2f024935750c5d8a9daf2",
+      "bytes": 1034,
+      "git_blob_sha1": "f960236d6a6026e97a053768e0cf994bc2db9669"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/REQUISITO_213_LIDO.txt": {
+      "sha256": "93f71e8e861e4c3867b8f9efb2f58beed6ac6ae8aebefb4546d0dc53f302239d",
+      "bytes": 564,
+      "git_blob_sha1": "55f658c1bd7beb91fbf1748e519deb1ac5e4a731"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/SAM_P01_A1_RECEIPT.json": {
+      "sha256": "b28f0bfd51564502122bf90803de1681aa382619596b1fd7730670528be8df7a",
+      "bytes": 11002,
+      "git_blob_sha1": "beefd0ff04504595baa7d493e6e1e19d146f9fae"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/SAM_TEMPORAL_CONFIG.json": {
+      "sha256": "bd1740210542c6ea5464aa3a6177a5fd480f20c764c8221895fbcc86cd617d0f",
+      "bytes": 529,
+      "git_blob_sha1": "031f8a175c59d23221d53f52b357427d6f0afdac"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/SPLITS_AUDITADOS.json": {
+      "sha256": "03d548c3f9031bb15903b160eff96ddc506cffa16dd65b195c7bebc77d977106",
+      "bytes": 7610,
+      "git_blob_sha1": "8f292fa51e6894c1bfb59bc6d238061b8daf6572"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/V1_EXECUCAO_REAL.json": {
+      "sha256": "71e214f2f99c1c680c9f8325a307ccc600c77484e8e6e28539106efe3d3eb927",
+      "bytes": 1205,
+      "git_blob_sha1": "f71900c401c61b602883e69e8f4c76f6497a2324"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/referencias/C01_68_U1.npz": {
+      "sha256": "209534b842cd985d314dc00f0128fac048577cfcf66c60c8b4834483efdeccf7",
+      "bytes": 1730,
+      "git_blob_sha1": "a966a512022c7ba2e6b1d47cfe5f098955fd3f3a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/referencias/C01_68_V2.npz": {
+      "sha256": "4bc45cce22cd1bd527e86596ced6144b77c4090035a82b97cf313850d874afe7",
+      "bytes": 7852,
+      "git_blob_sha1": "b0423961dd2fe8454d7c85257764e9f9c2ca31c5"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/referencias/G01_40_SUPORTE.npz": {
+      "sha256": "d32fda88c0197dc765bff9a49e8c1d8b46117209641022cd3de92d0e86b8a4fc",
+      "bytes": 936,
+      "git_blob_sha1": "1de35abfac56fdfe8cec54cce04c7d5119e2ff3e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/B_translate_contrast_64_SEA_RAFT_forward.npz": {
+      "sha256": "de709d6b7c73f1d1947d7c492fb3256b591b1f86a5cf7b24d740ec16822fc015",
+      "bytes": 879221,
+      "git_blob_sha1": "b6d990432724ccf4e056e39ec47bd30b4e0439cb"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/B_translate_contrast_64_TVL1_forward.npz": {
+      "sha256": "d91be3e9dad0a19fd83efe23b5af303f8c20428b9ac800bd5feeb97ba8299e2f",
+      "bytes": 410687,
+      "git_blob_sha1": "5304632986b4184c4a17e96ea0edc9128dd2be61"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/B_translate_contrast_64_inputs.npz": {
+      "sha256": "7f9c5cde511f89c8729f9f976d0d1873a1769bd82b697e96ff7d6f457f443923",
+      "bytes": 142503,
+      "git_blob_sha1": "a7535149e4bfe8fab4e4e620ece44bbcc5152110"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/DECISAO_C_PILOTO.json": {
+      "sha256": "896cf1dc6d9254a21da74e61638c9aa4733247d3426e5e23ed7a6c286be21502",
+      "bytes": 965,
+      "git_blob_sha1": "e12fa3ba7a6b26f6a75c3b06a50cb27ad7133e43"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/ESM1_68_69_SEA_RAFT_backward.npz": {
+      "sha256": "d70cfe3996b4e8bc07f58891c20df6f8e2fa64c9d554993f4e4ae4d2f05005ce",
+      "bytes": 5752462,
+      "git_blob_sha1": "618169e77796425ecd9ff062265ae1e4ed428051"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/ESM1_68_69_SEA_RAFT_forward.npz": {
+      "sha256": "3cf6962089594af8e5a6e7394a71fc1130829ddda687f1ad00c913bd5be3e9bf",
+      "bytes": 5721380,
+      "git_blob_sha1": "817073b5f3f3bf4f11b34d0232fbc0c99df49e78"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/ESM1_68_69_TVL1_backward.npz": {
+      "sha256": "220419d7d740699d007510409f8fa74df72d5c5e2e94f06d899abc188d285dbd",
+      "bytes": 2745357,
+      "git_blob_sha1": "7462a2aa8cd0e18ca6bf5daa7bbb374394768dee"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/ESM1_68_69_TVL1_forward.npz": {
+      "sha256": "7777e7bb8b0d2bd1026bd341cf6d46722a5033ced024ea603edd1585bc56b011",
+      "bytes": 2745146,
+      "git_blob_sha1": "cb31cfcc5cdec0a35d1661374041cf23a77a2faf"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/ESTADO_VIGENTE.json": {
+      "sha256": "92148bb7fee82cad0c2b4be1819e2c588a1cada3bb3a72a66c36038e4b9b80d2",
+      "bytes": 1987,
+      "git_blob_sha1": "85835afdb05c99642c3932f7fc4b542c57f71322"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/INTERVALOS_PUBLICADOS.json": {
+      "sha256": "5dc6e1bbfcdf2509e9ed2f895e1ccafd7d363802a53c28e77051937c231d864a",
+      "bytes": 8732,
+      "git_blob_sha1": "ad97ae64ccf79e49e8f415104f14f5daca7e4a11"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/LOCALIZACAO_B_HISTORICA.json": {
+      "sha256": "3f3e65bdde43172d76c6a6e6861bfdf8f2bcae113abfb2fbd34b16a5be89d3c6",
+      "bytes": 2405,
+      "git_blob_sha1": "597c16bb4861997b9437dce9e9aba07ed81a69a4"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/PILOTO_CONFIGURACAO_FIXADA.json": {
+      "sha256": "2800c4de26f945dde86a3d3cafee0fea265a07085a87c64df0b7cbdf3c5ae4f9",
+      "bytes": 2449,
+      "git_blob_sha1": "758268be3c1c9db19b8646b5e0bed0819c47a974"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/PRIMARIOS_METRICAS.json": {
+      "sha256": "9d4a8cfe7c7a46bf86c410a12a00feede0525b1a95bb40e5075d48ea9e28ed7d",
+      "bytes": 18442,
+      "git_blob_sha1": "8f1e596e834b63f3562c109aaac24c299f34ba2d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/RESPOSTA_HUMANA_FINAL.json": {
+      "sha256": "4740ece1b2da43664b5d862cf524de443fe098747b9e167ac337b46517be3e36",
+      "bytes": 32051,
+      "git_blob_sha1": "744b8653333e2a3dbf9d87e150570da2faaec48f"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/SENSIBILIDADE_METRICAS.json": {
+      "sha256": "a9f6bb013c290220c4abf3e532c12ef3390a6003ac1a5d60d977213fff26c77f",
+      "bytes": 6255,
+      "git_blob_sha1": "37a6565383bf2bafa9cb7cc6fbf778fb58091118"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/T67_ENCERRADO.json": {
+      "sha256": "6fc05f985b7d12dc45583cb3c98317986af43dcc4e57814395cb10dbcb28071a",
+      "bytes": 1355,
+      "git_blob_sha1": "b1c5d22a76583554bbee508e15492c54ab9137dd"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/documentar_v2.py": {
+      "sha256": "9ddbe9317d490722409f4d4a6ef4d7b5f82754eedbcf7835ef17f52b782498fa",
+      "bytes": 11010,
+      "git_blob_sha1": "d9c9ce019187df772c658148bce4db696477385a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/empacotar_v2.py": {
+      "sha256": "f02f494b7961ad575dca4feaebd822c077e030cdea2d2ef7038bef472b577bf8",
+      "bytes": 2204,
+      "git_blob_sha1": "e502634f093af4b2d6653338b21e7e8fdeda449e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/executar_notebook_v2.py": {
+      "sha256": "5f28ab063ed11ee4e7f3b79b1449c1acc0893db5e17df9363eeb7151402f49c4",
+      "bytes": 2328,
+      "git_blob_sha1": "f5d13f582a78211c99acc260c66426ad6aa67827"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/01_panorama.png": {
+      "sha256": "a6a65a7ff8c71117e82cf21f0e306db23c2fa42e68e94f20394e02e6719aa845",
+      "bytes": 290246,
+      "git_blob_sha1": "a259d82a48766e2070b78203e4ad94645a516710"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/02_carga_diferenca.png": {
+      "sha256": "0f4ca7032cde79d0d55ee90742bcd65b2a95eade93b42f607fd45dc2feb5266f",
+      "bytes": 271322,
+      "git_blob_sha1": "793b0019f9bf5eba2c97b25cf06f82d54cb3cb86"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/03_g01_validade.png": {
+      "sha256": "4a17b4e59fc251d1d713b6f3b9d7344e7f16520e990728e8017857da4a5bb35c",
+      "bytes": 268128,
+      "git_blob_sha1": "d1499ed6d9ce35d17b0aca7fecac14266ae18afa"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/04_referencias_c01.png": {
+      "sha256": "02a1bcd94c4264e6a213bfdbfbb9811eb48f835665e282f916140e810f8ddd84",
+      "bytes": 110599,
+      "git_blob_sha1": "fb52c12346c56eb000d106ce9008270c90b0b03f"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/05_referencia_p01.png": {
+      "sha256": "39ad647c54cb5bae1287c0066dd79b417167d118f02def41c073e12c37580e1b",
+      "bytes": 106096,
+      "git_blob_sha1": "a8fae795af64883772ebbabd0cba22ae35c2497e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/06_canais_reais.png": {
+      "sha256": "e56b6ae70e1fdff2bcd1d6e6e0cd2485948531fcb6229924132c1f810b52eb00",
+      "bytes": 461370,
+      "git_blob_sha1": "3d9dcb3872a3469cb52d3b943b88f44c6579f74c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/07_arquitetura.png": {
+      "sha256": "5e138bb9fe53fdaa5aec3d8cc2bd9d20ce97d98c6073b20255a25d9ccf389ada",
+      "bytes": 60553,
+      "git_blob_sha1": "a2959b1a52bf7c110115bfdeb326723b9005d8b6"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/08_raw_selected_sam.png": {
+      "sha256": "a378c7caaa04fc17920af55295d33864aa6bd36e2dfdee76bf64f5f9614082f6",
+      "bytes": 127653,
+      "git_blob_sha1": "919536ba97299fe44606a66d42b9153ce325d488"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/09_papeis.png": {
+      "sha256": "8dadd584a34c565a9f83ba53034798d01d3734e519f4e23b462e037ba915a2c1",
+      "bytes": 42839,
+      "git_blob_sha1": "b4ba0954c28df965976ef6bd6289fd2b436cb6c6"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/10_curvas_reais.png": {
+      "sha256": "c69b1d9a6dd0332c1ea32589687dcd23cbffef33c660969dca3aa1454ff53ab8",
+      "bytes": 115515,
+      "git_blob_sha1": "fa74970f2e7dca5dec9f8a5b78f8373c33124a80"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/11_fcs_ganho_falha.png": {
+      "sha256": "1c360d6f2a0d5eaa640d6cb37b1c3240a37b734972c2ad57fb8c6f6e3e43d47e",
+      "bytes": 49170,
+      "git_blob_sha1": "bbf64ba4c2f3d0a89945bd996e85d6a22c128eb4"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/12_fcs_imagem_dificil.png": {
+      "sha256": "adf35aa252c317a351913b57a949daea1886fd651ebbad46f1886a0cb9cf0f17",
+      "bytes": 92851,
+      "git_blob_sha1": "c4e7e87670b6abcfc75ffd9e95d40af888e4eeb9"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/13_ajuste_didatico.png": {
+      "sha256": "76efeb6602fa55749db8399167f74c006ce512e4b499428afdcc0dc951c1bc10",
+      "bytes": 134132,
+      "git_blob_sha1": "3f656f985b10db100a82ff7a9bfabfd9595cfb1d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/14_sequencia_c01.png": {
+      "sha256": "4ae7e7e04ed62c71c67b10c461f4bc7d18760481ae226818041827069c5411f8",
+      "bytes": 412310,
+      "git_blob_sha1": "b966444cdbc88ca4155df72e92569d2ff3fe7221"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/15_controle_artificial.png": {
+      "sha256": "80c3b5abb58d3bc576ab0a8204df82e75df7fde80bcffdfac08783ad3d4c41d6",
+      "bytes": 114925,
+      "git_blob_sha1": "f5c28c69ee760c3876f07ab27839d8f0c13de770"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/16_intervalos_escala_comum.png": {
+      "sha256": "7a948967249ba13486f06de5d18064716b97ab8d5923527973d508d54fde7a6f",
+      "bytes": 34238,
+      "git_blob_sha1": "370ab10e8fc03afab96969e0661ddba67e954145"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/17_limites_humanos_ja_aceitos.png": {
+      "sha256": "dbda4b0de5cecd6a38dd098994e9afa2cea47d7462ff55d579485349ebef5001",
+      "bytes": 192429,
+      "git_blob_sha1": "8456aadf05996abb62a2c4b71803d1013fd4223a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/18_contagens_suporte_nominal.png": {
+      "sha256": "c8d061cc3c0153b2453ba64f5feb623ffc9778011366bef268649a402b9a3418",
+      "bytes": 196009,
+      "git_blob_sha1": "8d87a28a0e6550ca880ab6578f6ae0aed9d89b7d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/AMBIENTE_VALIDACAO_V2.json": {
+      "sha256": "976fab88538e92aeb83cbe7e41d7295eeb28321a67c68d0b2e171add16edd234",
+      "bytes": 324,
+      "git_blob_sha1": "5612f04e43fa33631140b993fb0399555b2bf2a3"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/CONTRATOS_V2_GREEN.txt": {
+      "sha256": "541bae3a80ede345df336fe2c3ccc17c9351e5372b98be2e193cf901597b17a9",
+      "bytes": 1128,
+      "git_blob_sha1": "2be94e72b8794d6f4ee1ff6782c2bfc62f4ba87a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/CONTRATOS_V2_RED.txt": {
+      "sha256": "d7d5593303191fd542d87f03bebe52942cacf73a56e8ed95a8aaa3d324ccfc13",
+      "bytes": 5440,
+      "git_blob_sha1": "005d5754441e2678c11685c99bb47b7c4e857945"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/DEPENDENCIAS_V2.json": {
+      "sha256": "d749ea4be64edd68c4bb4ead84d73fdf5718b25cea4b4cc25ef2f931a7cef9dd",
+      "bytes": 359,
+      "git_blob_sha1": "3a6b51439ae1c8ff86359158178f44c9e06def2d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/DOMINIO_LEGADO_V2.txt": {
+      "sha256": "d479b769550638a467f062181b6f3b18d063cbe5a8c0257e17c9c989391d7e60",
+      "bytes": 1793,
+      "git_blob_sha1": "504a13162caa3eaf5ec3ba8e2091d54842b38a22"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/EXECUCAO_NOTEBOOK_V2.json": {
+      "sha256": "33922cd9fdaf114011c12481b389636185a719e0917edd313f11f0e2ed6235a0",
+      "bytes": 2845,
+      "git_blob_sha1": "b9dd848d20b65f1016518cd9ab3561f37dd89de7"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/EXECUCAO_PADRAO_V2.log": {
+      "sha256": "21753a732b4444ada6d9ca1971ed4eac965a8fc997801493adc791ced0034c6e",
+      "bytes": 2709,
+      "git_blob_sha1": "0555f57b732eb4ff27203aeeddc5f2a3a38667fa"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/EXTRACAO_COM_GUARDA_ATIVA_V2.json": {
+      "sha256": "60a7a7695c4d45f25a652196e6673dec2b350b5873344bd8abbe1c8c7482d100",
+      "bytes": 529,
+      "git_blob_sha1": "bb885b858c0fa0d7802930176aac84e5b2e84800"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/GIT_V2.json": {
+      "sha256": "36d4a7b2845b10e6b64e94046dcfc7a3d0909db94fd5720b46f3339dcfdab6fd",
+      "bytes": 171,
+      "git_blob_sha1": "a574caa911a5c5b8f157816dba8e99f666311c91"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/INSPECAO_TABELAS_CHROME_V2.log": {
+      "sha256": "0362c40a678b74f9411a511e5d86e075e574ff7a5f23e8f0507e95c626f19cc3",
+      "bytes": 142,
+      "git_blob_sha1": "308d755dcbb9eae6583f581b765a33132703843a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/INSPECAO_TABELAS_DOM_V2.html": {
+      "sha256": "7d25a53687ced51b88f99c205e8e16769afdc55c0789a4627fef67ae015ad18f",
+      "bytes": 20722,
+      "git_blob_sha1": "749db7008b2fee125d57eb43274d4e0747630ac5"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/INSPECAO_TABELAS_V2.html": {
+      "sha256": "8205531f994e5d6c255403ed7385801b5137b7d35121d69d53cfc6f78f208c37",
+      "bytes": 20672,
+      "git_blob_sha1": "d0e8f560b22c6635901cbe1f7f06e41ebc518fbf"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/INSPECAO_TABELAS_V2.png": {
+      "sha256": "549f5e8e90c596348cbad3f588cb6bdb7502bdae2972d484583810800183c87f",
+      "bytes": 309888,
+      "git_blob_sha1": "fc7a4c01b83bd58f2ab67243b7e3959ec128eeb1"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/INSPECAO_VISUAL_V2.json": {
+      "sha256": "d3e82fb7966db6fe778cf3fccc58b9682d289253c20a2a8888743e1af9aa46d8",
+      "bytes": 591,
+      "git_blob_sha1": "afc98a16b79d1b6ab540c1ba084c23770e0d5c3c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/IO_OPCIONAL_VALIDADO_NO_NOTEBOOK_V2.json": {
+      "sha256": "adae494acf0aac499620522865ada3e3ccd961deef821097617306a37f37fa9f",
+      "bytes": 14698,
+      "git_blob_sha1": "a74bee01c6c268559d68cacbf31fba309b748586"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/LOCALIZACAO_SECOES_V2.json": {
+      "sha256": "36cd269dbf467bf51a0e36d87803f5b8a481156ccd3bfd3f51c08c67d8f6f5a1",
+      "bytes": 581,
+      "git_blob_sha1": "571041aea961a5f7564eee0350b187bc10e7d669"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/MAPA_CELULAS_V2.json": {
+      "sha256": "c6e723c43f94ec62213ca188db732eaabca1a7039a5d95f5d63667e4677a4a7f",
+      "bytes": 7067,
+      "git_blob_sha1": "f764dd99a1ee26084abc8ddc6b4aa0e8f7ca63fe"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/OPERACOES_PREPARACAO_V2.json": {
+      "sha256": "c04a570121627a0b6d0c378154fd6f8d03b60f25923ce7430fa4aff3734e94b5",
+      "bytes": 577,
+      "git_blob_sha1": "f434b77af1d50517002fdd7b7e25a208a4d8a20c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/OPERACOES_VALIDACAO_V2.json": {
+      "sha256": "d9d864de724f3d42cda5b5adce214a9c17d9252b1ecf38fec2eb2b50d14ba179",
+      "bytes": 687,
+      "git_blob_sha1": "5f2adc076f422da6d575eac2451d662c41bb0a41"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/PAYLOAD_TESTE_V2.json": {
+      "sha256": "fc35d8b1e87058748e4024fb932f734a4f80cfad1622bec46beab3e15bd2a33b",
+      "bytes": 21988,
+      "git_blob_sha1": "1b6be0595720673464f31b4e24e489a1ee8fe6ef"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/PORTABILIDADE_IO_V2.log": {
+      "sha256": "6f4e287df2ef7e0d152c5492e4f62140a1d81d4d7eabb190eddf460a91f0b3bf",
+      "bytes": 4380,
+      "git_blob_sha1": "746eb73b362df24644c045a72fdd51a018442d44"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/PORTABILIDADE_PADRAO_V2.log": {
+      "sha256": "cbb14220c14c8eadc02fb58063c12d220b133e5caa29fe661329f63150e69b08",
+      "bytes": 2710,
+      "git_blob_sha1": "61bf8740e9b8456519a928efab1255968ce96e10"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/PORTABILIDADE_V2.json": {
+      "sha256": "f7864f8bf56bdb7b9b81fa534fe1ab72cb833fa00e27450bbd2e36053f8d4c01",
+      "bytes": 32772,
+      "git_blob_sha1": "54b71f9a10ee26027ddd291b1a6094fe75fe6a77"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/PRESERVACAO_FONTES_DEFINIDAS_V2.json": {
+      "sha256": "9f463d48cce20c1c45b6244d7e3a34eb9ff707f8e149704757c1accc83c2671d",
+      "bytes": 462,
+      "git_blob_sha1": "c6af57f0edef245081b489a60691826ca0aac70e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/PRESERVACAO_V1_ANTES.json": {
+      "sha256": "c53ee5eb3e7f8f172480432bf4c212613ea58c6cafac9119d9d46ae28a960aec",
+      "bytes": 31875,
+      "git_blob_sha1": "eaf7a85d05924e286de858d2125a81a52935ebec"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/PRESERVACAO_V1_DEPOIS.json": {
+      "sha256": "6435ef008867610137297ab1ae2fa7399dca6bfe14d6ee09589cd14d364e1aaf",
+      "bytes": 457,
+      "git_blob_sha1": "7f907eee36767f506c1dad5fedc6b110f1b619dd"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/RAIZES_PORTATEIS_V2.json": {
+      "sha256": "c4cbd977f887199c0b84f0bbc24c52dd750043be3b6b6167a7b92a8587d634e1",
+      "bytes": 117,
+      "git_blob_sha1": "0b78af1f712ecbb55a30cb285350df92da96648e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/REVISAO_ADVERSARIAL_V2.md": {
+      "sha256": "87415e8b9714e4a4b010b2cfa7f4e00acd21c264df628870c5e8cd73979cbff6",
+      "bytes": 6040,
+      "git_blob_sha1": "38f5ba3c23eec6fd6a69b6d000757096d3642fc0"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/SUITE_PORTATIL_IO_V2.txt": {
+      "sha256": "e75e7e89106b889381a95cb0fed709d45da129aacd6390ef1d2982ed9b41cb2e",
+      "bytes": 4810,
+      "git_blob_sha1": "8b615ba28701e37bbfcf7a54d2ce8fc4154fbed1"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/SUITE_PORTATIL_PADRAO_V2.txt": {
+      "sha256": "5075a10861b2ca2aa2357b91fdbf8eee583fdaf720946e37d7e7a8c54c298fd1",
+      "bytes": 4810,
+      "git_blob_sha1": "31db9497fdc90774ff101f4a6db7617d016b186d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/SUITE_V2.txt": {
+      "sha256": "fbd397cd603fbf9a59668a2158878e8951cfa670e5d0abc966acdaa04beb29c3",
+      "bytes": 4810,
+      "git_blob_sha1": "5f99b051c5511f61ca6fa1b08f36ba009de882a2"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/V1_EXECUCAO_NOTEBOOK.json": {
+      "sha256": "681d07be19f269ceedc8c7d4aa4ab032f8eb44695cc22250b8d06443040ba4c0",
+      "bytes": 2457,
+      "git_blob_sha1": "3f61d522c23ba4e5afbe5a355d01305159b29aff"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/V1_MANIFESTO_FONTES.json": {
+      "sha256": "6c2bddf2aa3315ad1c4c0bfd0aca40d0d75478edf828865331c124cf839a3163",
+      "bytes": 114488,
+      "git_blob_sha1": "72b5cf687866b1b3741b384007e3ba7b54c68b62"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/V1_MAPA_CELULAS.json": {
+      "sha256": "2ecd709709910ce6a9f5c1263b476d8012d51981238b01c7980eeecb297807c7",
+      "bytes": 7057,
+      "git_blob_sha1": "2ba97157bde050636901aaca334a616a0b1ba6c6"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/V1_OPERACOES_PREPARACAO.json": {
+      "sha256": "3977d37faa5fb567af9c92a319f14a8b8302df5028fb3f533ff7ef332ab55807",
+      "bytes": 824,
+      "git_blob_sha1": "3082a71f9277658e8918f23cb9bc2238b48888a6"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/VERIFICACAO_ENTREGA_V2.json": {
+      "sha256": "3343d06b1f122218ab756bcb25147cfbfc47212360165f84dd83688b87512bdb",
+      "bytes": 671,
+      "git_blob_sha1": "267fe27973096408bfef6208cc97c1e13353ed7e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/requirements_reapresentacao_v2.txt": {
+      "sha256": "4609fcee18cffa692b45d39cac1e1f0b6c70b328d595ba8e5357696d80241827",
+      "bytes": 63,
+      "git_blob_sha1": "f7bfaac45c891d44202bbeef5e2541471c4c41cb"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/requirements_validacao_v2.txt": {
+      "sha256": "9355e9050865297713f51dd3ad835d52a193762a7eb38fbcbde16ede4d49aed2",
+      "bytes": 90,
+      "git_blob_sha1": "7a2ebd39a4e246244f05d672d25afa4b02261c50"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/resultados/reapresentacao/C01_REAVALIACAO_V2_POSTERIOR.json": {
+      "sha256": "23e2514ed9b44ac6e09d4016b608a346b3bd8af471c3f0c262b401902ba84269",
+      "bytes": 1389,
+      "git_blob_sha1": "72a4df9a8d3f4462d50312fa0852824515463402"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/resultados/reapresentacao/DIDATICO_RECONTADO.json": {
+      "sha256": "4b357063390a2c489d3d7e7ca03b7af018e98764f5b37c7dcdeecc84b21862f3",
+      "bytes": 1959,
+      "git_blob_sha1": "b2c1aad7b93061dcc4de666b1905b427e21bf249"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/resultados/reapresentacao/EPE_CONTROLE_RECONTADO.json": {
+      "sha256": "59638360cc71eb5270cd60906d1d4df880c7d805fc32172b5ecb5a2d3665c681",
+      "bytes": 325,
+      "git_blob_sha1": "5a8ce27eceb55d80b4e8ac39090fb48a3f43ddf9"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/resultados/reapresentacao/EXEMPLO_PERDA_V2.json": {
+      "sha256": "cda5110b549d87cb0f17ad626b5ea90e4754a9baba19a24de3bee45e2c4d4846",
+      "bytes": 580,
+      "git_blob_sha1": "7be3e3268dd541cd155642bebc7a072059ca3507"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/resultados/reapresentacao/FCS_POR_BRACO_PRODUTO_V2.json": {
+      "sha256": "7ad39133e71da782a2416a997c7e0da34ea9c7a35218033fd141c91b34f53640",
+      "bytes": 2518,
+      "git_blob_sha1": "2a8f6cba92e267ce0a4c77505cc7d7755beb4e52"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/resultados/reapresentacao/FCS_RECONTADO.json": {
+      "sha256": "f142a0f73ca0b2d3c98f6a668d697695141c23bdc2bc757911f8411f7325e307",
+      "bytes": 40605,
+      "git_blob_sha1": "1dca851bd8f15608a5f31d522d6a1c5569d6d60c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/resultados/reapresentacao/FLUXO_REAL_DIAGNOSTICO_RECONTADO.json": {
+      "sha256": "544396991fc5fefc885fb1af2caffc25012c10ac8642e2b7dccaac2f52dfb9d4",
+      "bytes": 1740,
+      "git_blob_sha1": "66f3c8e5df778a1879ca8016d1dab28cd0c6cefa"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/resultados/reapresentacao/INTERVALOS_REPRODUZIDOS.json": {
+      "sha256": "51a78d3257a54ee762a795e11cefa0420b17eb72140e12dcd3e77ebe3266d7c0",
+      "bytes": 281,
+      "git_blob_sha1": "c0081e4bc7adff02a982124aa675db7110543e58"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/resultados/reapresentacao/METRICAS_NOMINAIS_DETALHADAS_V2.json": {
+      "sha256": "37e52c11e6b5f241592b1efd2ae129fbe794e92774b8576b1eef7645d54ad06a",
+      "bytes": 4490,
+      "git_blob_sha1": "f3a3523e95b1a40f02d0ef53fafa3bcd8f4bf6fd"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/resultados/reapresentacao/NOMINAL_RECONTADO.json": {
+      "sha256": "746a2f0fe821475683a5f178945645dcba4e08aa8e23227c13a0a833e6825c2f",
+      "bytes": 23998,
+      "git_blob_sha1": "2905eb35b3c5df907083b7283efc14f886bcee98"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/resultados/reapresentacao/RECIBO_SESSAO_ATUAL.json": {
+      "sha256": "7a20539222f0d25afae555656cda7b11a9a22a835af85ca607538fcbdf454812",
+      "bytes": 3269,
+      "git_blob_sha1": "bc2fe103e3a45b381ec1ed2eacadf465acbb9593"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/revisao_didatica_v2.py": {
+      "sha256": "fba366089b2e7385216f23843f914a1a8bba849a6dd894ff0f0aab6d78973a57",
+      "bytes": 28760,
+      "git_blob_sha1": "f5a39c75f02b383ad5379c10bd4fa2939b48db2a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/tests/test_contrato_fcs.py": {
+      "sha256": "d727e802c1d2c11eea444702d8df225cf4cc9e13c122cdc94832575b3b94d1da",
+      "bytes": 1680,
+      "git_blob_sha1": "a809aaec9f57ec82501960f05c652a1b4ae10d82"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/tests/test_contratos_v2.py": {
+      "sha256": "a197650c1ea90a33307a3527b8de01907a945d62aa3f6b642042d419bde36ef6",
+      "bytes": 4396,
+      "git_blob_sha1": "065aaea1edca23e8f47f30c342f1c47af73bc51c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/tests/test_dominio.py": {
+      "sha256": "273d380941f876ff80b277742d19fbc037ce4046e4e8bb83d400ab009e57a83d",
+      "bytes": 4394,
+      "git_blob_sha1": "6db720068750419be31c8fd1ad740a37e98252a3"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/tests/test_reapresentacao.py": {
+      "sha256": "8d1bfd75d56c055d48ae63d9500f307b1819dc64caa8768babec614a9340094b",
+      "bytes": 6666,
+      "git_blob_sha1": "2f8af5593c071a850f9a804963b8253fce2b8178"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/verificar_entrega_v2.py": {
+      "sha256": "fe87c9134eb55277051c9c8ddbc24178b32a0446c0eb5c0931bfbdddbf471952",
+      "bytes": 5644,
+      "git_blob_sha1": "35cfe6d0d56a7613d1526bf163a7126694c371d5"
+    }
+  },
+  "git_text_files": {
+    "studies/study5/experimentacao_v2_publica_anon1/ID_EDICAO.json": {
+      "sha256": "86799f8cde7259a115f2b758fec69317a5f1611304f0a791ebf568327253f079",
+      "bytes": 295,
+      "git_blob_sha1": "30be3f34fe2bf23a48dd5bb86a62be12303b82c6"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/LEIA_ME_PUBLICO.md": {
+      "sha256": "eb9e50ec3aadb4b99760318ecbe035a6953032a1192f9fe2bf7b8e6d37f325b1",
+      "bytes": 2432,
+      "git_blob_sha1": "125a7cf0db7050386f1c80598f7e947aa00c8ced"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/LEIA_ME_V2.md": {
+      "sha256": "283739ba00348c4317ee38c852320600c07e9bfe85a6a10b501acba25ac0dad6",
+      "bytes": 5608,
+      "git_blob_sha1": "c2dc452267ab7e4827afb80e860f8db050cd9b86"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/MANIFESTO_DADOS.json": {
+      "sha256": "be015a9e145247b9b70721537765db047cea4903b26ab67528b223e839fb8afe",
+      "bytes": 29772,
+      "git_blob_sha1": "3eb091460b5c8efe585139c446903857439a5f56"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/MANIFESTO_DERIVACAO_PUBLICA.json": {
+      "sha256": "cfbca7e2f2640e1ebc2b8bc0aaadde6e73b477033afc6a3d45632ef90152a814",
+      "bytes": 16017,
+      "git_blob_sha1": "88ddae432c4b657377525a49c442035f7336b3e0"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/MANIFESTO_ENTREGA_V2.json": {
+      "sha256": "fe83f19aa1f6d0b0370aef7e33ac0d0fda597404a699620270a7325027ab00bb",
+      "bytes": 45500,
+      "git_blob_sha1": "4bfbeb50821721a6e5b4da4e6bbdc66a7711bc3e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/MANIFESTO_ENTREGA_V2.sha256": {
+      "sha256": "b29388463e77cb594556c963fa6e3b98a8ee64ed3accb58e999c288b67e6e2dc",
+      "bytes": 92,
+      "git_blob_sha1": "4223b14ad95891ea3627afde6d288439e8a9b3ab"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/MANIFESTO_FONTES_V2.json": {
+      "sha256": "ccd7dac6500002921753e6aa3cba1b59ece45b553e40ff342d96dd3e1fcf1953",
+      "bytes": 45177,
+      "git_blob_sha1": "568b351589ed975dd3f0fe18c5dd831c4386b146"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/MANIFESTO_ORIGEM_V2.json": {
+      "sha256": "aa100e41d4f646a62ae0fe926e6cbcee8ae78affb6e7a874fae5df5f999e417b",
+      "bytes": 42701,
+      "git_blob_sha1": "4f399b27998b376aa3dbaadd14b0d7c942f90f0a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/MATRIZ_ATENDIMENTO_214_V2.csv": {
+      "sha256": "73717019e688b2b370b1eb53382abd1f8a9d2f7b1635ed91a0110ea07ec753a4",
+      "bytes": 2034,
+      "git_blob_sha1": "bfed2fb8301cece0d9afb57774ca0f7555f0726d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/MATRIZ_ATENDIMENTO_214_V2.md": {
+      "sha256": "93251c302d8118167b0295fd54eaad407c051390aa22fded5a577691411cf239",
+      "bytes": 2661,
+      "git_blob_sha1": "19ad8737a790c677c0179dcfc7d14cd786cfcdb8"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/MISSAO_REVISAO_V2.txt": {
+      "sha256": "02287264c46f47347b26447cc6cfa331e2b77fa253f25f1576a58ec2497af54e",
+      "bytes": 22458,
+      "git_blob_sha1": "c2fdbd437ac52cfc1f6ba2c22a17ed99e13a9db2"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/PLANO_V2.md": {
+      "sha256": "b16857f7c8da3d97afd67914722c9f06724b608d463638f8d4a4962446c8afce",
+      "bytes": 1708,
+      "git_blob_sha1": "04e418d15173473b4a449cf67e780712df75641d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/PROGRESSO_V2.md": {
+      "sha256": "afad8a803ba87b30ede5b358347315e73c31ded815b04286890281dbc74dba0f",
+      "bytes": 978,
+      "git_blob_sha1": "54301638a72f864a1e2e9deea0ec516275c2641e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/RECEITAS_EXPERIMENTAIS_V2.csv": {
+      "sha256": "46f4bba8dae98abfd0fa3085a358a36e085f753d3b783ee605852841e3bcfa48",
+      "bytes": 156784,
+      "git_blob_sha1": "26e6c22b0c4359dc16ca21d1306e821a00625a9b"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/RECEITAS_EXPERIMENTAIS_V2.json": {
+      "sha256": "f46aeb2cfeea0574b33f592712e9b81e49f6311243413a7e125eb706dc30a6a7",
+      "bytes": 225689,
+      "git_blob_sha1": "8fbafd0ff3b53050a6b3346220031e2b24eab55e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/RELATORIO_REVISAO_V2.md": {
+      "sha256": "20d7055237d0e3eba696466d13926b52f2d4f2822f102060520c89b99f8717be",
+      "bytes": 5764,
+      "git_blob_sha1": "6a33208dec9fc65e3fc8ceef8efc1d244c56a135"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/ROTEIRO_APRESENTACAO_V2.md": {
+      "sha256": "371fbb5df1df698c5e98110604df4da053e5952fd52d4b33b14acd1d24207498",
+      "bytes": 2086,
+      "git_blob_sha1": "7d278018a4faa9cff0986e06c3c3286b47514722"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/apoio/apresentacao.py": {
+      "sha256": "8d56576760a3756e638e30e3b28e836c98ba5af1aaca9bd15fc28e687456285a",
+      "bytes": 8802,
+      "git_blob_sha1": "9974f5a41a849209a4cfb20f862e0b405a68e67e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/apoio/dominio.py": {
+      "sha256": "d4fd6f590753e102d2150e1006a325b0234987250108a63e16ce41214a92c6b4",
+      "bytes": 8632,
+      "git_blob_sha1": "f0913c730881a5db4192ac1eb239b348df8139ee"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/CURVAS_DIDATICAS_HISTORICAS.json": {
+      "sha256": "50ea3474565b03a14d72a1873ae93a6b039ae58e13a3e2aef0606de4a469e9c5",
+      "bytes": 13325,
+      "git_blob_sha1": "2d0864bdd156d61a4912d044ad0276cde0ef25b5"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/CURVAS_REAIS.json": {
+      "sha256": "ca8e08ac0341d8a37aa8c01c7b37b6572bf94a9c07a7ecbe7faa51a608a7df82",
+      "bytes": 204046,
+      "git_blob_sha1": "e61f98970ca855db3dcd86f7a473927dc0c95e5b"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/DIDATICO_RECONTAGEM.json": {
+      "sha256": "47a0d566d9d513ca6a61c60cf7e1185fdb8b905b04e639fb0cac7af7ea8771c6",
+      "bytes": 2394,
+      "git_blob_sha1": "138e09dfced0d91fedb29a96352ce5144541d8fa"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/FCS_RECONTAGEM.json": {
+      "sha256": "845b8b263f45fecda693638baeaae1bd2686690a595ad83de284dab4a9524f36",
+      "bytes": 46200,
+      "git_blob_sha1": "3a6436e5b77c1bfa64501af6e677cd46dde10f51"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/FONTES_INSPECIONADAS.json": {
+      "sha256": "b8811f3a730757c8bb6d428ce20f5501e01a3815e599c95dd475654593549976",
+      "bytes": 19560,
+      "git_blob_sha1": "126852132dd835ce7e52ac082cfcc1a4410bde1d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/HISTORICO_ARRAY_INDEX.json": {
+      "sha256": "47f19f3db9d8b762694d00781ef7f12d285f4088b792072bf7c2b2b37335b646",
+      "bytes": 59664,
+      "git_blob_sha1": "a1b70d327b0dacbc6cc3b961d2a317e20d93195d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/HISTORICO_B1_B2_RECONTAGEM.json": {
+      "sha256": "97b654b8c0fe7c7ce17e7f9e8222dadd707fae47f5130dab004ad2e0d101e858",
+      "bytes": 19433,
+      "git_blob_sha1": "5f64d110d9ec9eb5843a021accd840d0fcb71fb6"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/RELATORIO_AUDITORIA_FCS.txt": {
+      "sha256": "dcc842f68e526d1f92aee239a45dd6d3605e5a194074bd68fec4de2ec8646de0",
+      "bytes": 12463,
+      "git_blob_sha1": "711335fff7bcb66c0c48301f5d3396a2023a2e0a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/SPLITS_AUDITADOS.json": {
+      "sha256": "03d548c3f9031bb15903b160eff96ddc506cffa16dd65b195c7bebc77d977106",
+      "bytes": 7610,
+      "git_blob_sha1": "8f292fa51e6894c1bfb59bc6d238061b8daf6572"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/VERIFICACAO_AUDITORIA.json": {
+      "sha256": "97c5b6755385535fd8454e4fbeda03895addf8e900442e183c2228c37947442b",
+      "bytes": 1298,
+      "git_blob_sha1": "30c1ccc8f9829d27e2ee75df273ba089283c0f0b"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/extrair_historico_portatil.py": {
+      "sha256": "83af062fa4e929788c99b9aed4dbfbec3c9936a128030af5101b503e2c2820ff",
+      "bytes": 5315,
+      "git_blob_sha1": "eebd118f2069887a9f10cb804dbfb039552ac1fd"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/recontar_fcs.py": {
+      "sha256": "74ac44de13281a3452bcdc03de282d26595abe74253221aa226241749529b7e8",
+      "bytes": 15696,
+      "git_blob_sha1": "e88cdcc3bc90cf5246063524f02a72424c0688db"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/io_v2/EXECUCAO_PREPARACAO.stderr.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/io_v2/EXECUCAO_PREPARACAO.stdout.log": {
+      "sha256": "df3e022d836c96ae53e74a7c9e1a6873d72fc7758d70639ae8f18c9a38179703",
+      "bytes": 1596,
+      "git_blob_sha1": "81edba988de91325b0639cf47f1f68d42581c192"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/io_v2/MANIFESTO_AUDITORIA_IO_V2.json": {
+      "sha256": "f64327a4739725fc1bba36a97de1f0ce1b8270e4c2d1ccbec543a7172930640d",
+      "bytes": 2353,
+      "git_blob_sha1": "c501e7f0c96d94ecad3df365b0bb09ac6c3eede7"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/io_v2/RECIBO_CONTADORES_OBSERVADOS.json": {
+      "sha256": "2a8991e09f79206fe82f23ed72c7e54ab3b10c4b1154ab72130747dc222c90e2",
+      "bytes": 804,
+      "git_blob_sha1": "91cb05dcff8cc2f0ee30c02ad10d80bde102109e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/io_v2/RECIBO_EXTRACAO_PREPARACAO.json": {
+      "sha256": "73e5c22edfbd35785d935417c076b34b833570d7e2269a061a743db14bc25e4f",
+      "bytes": 3401,
+      "git_blob_sha1": "4ad3d47f49b2788f668286107641e06ad222d5d1"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/io_v2/RELATORIO_IO_OPCIONAL_V2.md": {
+      "sha256": "7547deff74154484567e967257311b025256266ef328eadd009e77b76aabdfcd",
+      "bytes": 5145,
+      "git_blob_sha1": "f25ca6fedfb478382c5cddcc6cd8b63eedc0b80a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/io_v2/execucao_preparacao/RECIBO_IO_ESTRITO.json": {
+      "sha256": "3fda0b4bc357c90188290311310ba6764d79870358484cbea5d50cbe2d9b286d",
+      "bytes": 14627,
+      "git_blob_sha1": "e898f77e82d13685f76d508ccf1e6ccbd44357aa"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/io_v2/executar_io_com_guarda.py": {
+      "sha256": "2a4d043e1adf64d772f5bb5a77f39fe6fa234712f1c15e65b113e09e4eb11a0e",
+      "bytes": 4389,
+      "git_blob_sha1": "53d64082b415a4986bca4bb41d4bb8e385f4cd33"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/io_v2/preparar_validar_pacote_opcional.py": {
+      "sha256": "2817a96892afb0840f176eacaa9b404e9642ac838cd39ac6bb65d91f64a72c77",
+      "bytes": 10939,
+      "git_blob_sha1": "7eaf1591124f7243e8349ca2ad669bf45b7990d2"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/modelo_io/EVIDENCIAS_MODELO_PERDA.json": {
+      "sha256": "c8c72f87bb67fc00a33e54bc5b1d0f61c97bccca69c9a5e7199dee11ca3a54a5",
+      "bytes": 36964,
+      "git_blob_sha1": "d01eb91684ab241980df13a2c04f113e2fd06b6a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/modelo_io/LEIA_ME_MODELO_IO.md": {
+      "sha256": "ebc1ed8b137dff68182928c77804cc4c5fae4a836fa30e180a47b91512bbfd72",
+      "bytes": 10272,
+      "git_blob_sha1": "f327cf1118030f4252792353d25df0ea2eda0fb2"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/modelo_io/MANIFESTO_MODELO_IO.json": {
+      "sha256": "b039b32cf7a0fa77e3f8358146f09a775b6847c2445cad8815ecd7cbac63a2d4",
+      "bytes": 1194,
+      "git_blob_sha1": "36e5e91d98a3235ab091ebdf6d14b355917a91d1"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/modelo_io/core_historico.py": {
+      "sha256": "f191616d4a0748be80633854b80ff06713e6793170cedd6fe6b81546bf25d369",
+      "bytes": 4415,
+      "git_blob_sha1": "a27917cc86a5dd9a39c9a836c06ca1cda930cb83"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/modelo_io/extrair_evidencias.py": {
+      "sha256": "0e3f1312cce1c85cc547a380282cc9f663a546bfca935c24852c7f47a31a5794",
+      "bytes": 6941,
+      "git_blob_sha1": "b2c38bd992763286dd7a449eff9f3f8665de326b"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/modelo_io/verificacao_executada/RECIBO_IO_ESTRITO.json": {
+      "sha256": "60dab2e401f85a85f85eb56ba01d24804241c09a6520a6a166b8f6cdea5f6dc3",
+      "bytes": 14551,
+      "git_blob_sha1": "7980dd0c5ac41bf8111e6f568b0485e3c197ac92"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/modelo_io/verificar_io_estrito.py": {
+      "sha256": "04fa78d6b12f9a5d19d2cc7aa6839c0bb26a766cdea65d29b76b2de94ee83ff6",
+      "bytes": 7431,
+      "git_blob_sha1": "475f95e8e7bc188de562947ed0c75693f89304ca"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/RECEITAS_EXPERIMENTAIS_V2.csv": {
+      "sha256": "46f4bba8dae98abfd0fa3085a358a36e085f753d3b783ee605852841e3bcfa48",
+      "bytes": 156784,
+      "git_blob_sha1": "26e6c22b0c4359dc16ca21d1306e821a00625a9b"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/RECEITAS_EXPERIMENTAIS_V2.json": {
+      "sha256": "e37e1c8bd42906208a466610f5f8280506c1a557e0f62ebf35ead0a83a734a88",
+      "bytes": 225496,
+      "git_blob_sha1": "9f23860ddc0117dccbff06173dd24f16cbcd5046"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/RELATORIO_RECEITAS_V2.md": {
+      "sha256": "1a62c5563a5ae78937d148849701e45d2ba72a0af5ee170216ccc632bcd3069a",
+      "bytes": 3062,
+      "git_blob_sha1": "9a4de840087c87a0fae82afe8424bb659b4188cc"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/TABELAS_RECEITAS_V2.md": {
+      "sha256": "e43e51127dd241ac2db7c0eb6909b5e77eeeecc1fcc1336cfa09a4b8d935533f",
+      "bytes": 2741,
+      "git_blob_sha1": "6fca35acba4c882f55c685c7502b961c6d301060"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/VALIDACAO_RECEITAS_V2.json": {
+      "sha256": "088ca8d0ff96459771ef862182956ad416c16f8a41b47d5ed1479c6b6f84cc60",
+      "bytes": 416,
+      "git_blob_sha1": "30e40d2f367518d61a472026cd2a8c5c8339a592"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/extrair_receitas.py": {
+      "sha256": "0ee2d419bcc4ba3f3699a7614623e163b65366aa43af4d81df22cf4402013bac",
+      "bytes": 30353,
+      "git_blob_sha1": "3a5b4ab091587840580e5c41558123262983ef9a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/config/GRADE_UPDATES_PLANEJADA.json": {
+      "sha256": "9779f2610b657cb62818c12aaf4226da2675be744eb14d0c4430222c707878f8",
+      "bytes": 20081,
+      "git_blob_sha1": "b4ceb1010809642e1e5085090a7dee5130a31bac"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/config/MANIFESTO_PAPEIS_ENSAIO.json": {
+      "sha256": "b5b2afa01f19405f3c5074584f4ccb899f0d7f238b199bbb7c7481b76b14ea37",
+      "bytes": 33252,
+      "git_blob_sha1": "8e8972dccd3404b3e741e74eb870092a6170fc2c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/config/PLANO_EXECUCAO.json": {
+      "sha256": "b893aa8155e84280cab7f30ae0a389bf4200ab38af193524256da4785ed8bb37",
+      "bytes": 1762,
+      "git_blob_sha1": "ea0245a0ad85cf13ac7b771e1603db12a35e71a5"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/runner/backend.py": {
+      "sha256": "1499a6670880e0fe8c511bb3bf8e497098dc2239420ed3867ddaa753685ff7b2",
+      "bytes": 8210,
+      "git_blob_sha1": "7013329bd2b9322a29fe4ce7db47992379f0e567"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/runner/contract.py": {
+      "sha256": "01310e43bab70a004256c371ee999c37a6efd776ac2bc2ef5d3aa15fd846ad26",
+      "bytes": 7480,
+      "git_blob_sha1": "ca3a506144eeec4d985017e60bb01e75c3a0dae4"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/runner/numeric.py": {
+      "sha256": "97941bd07e73bdb790d957c84e69d46323b611266145a63a5a4201f75104599b",
+      "bytes": 4002,
+      "git_blob_sha1": "06b1db18ada5f6ac577be88307354589921df847"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/runner/source_snapshot.py": {
+      "sha256": "da22f7821f59f4ffb44f7542db2d726f19b4255cc0edeeb064a293a0a609f17f",
+      "bytes": 4502,
+      "git_blob_sha1": "6380787e157c9127e3ac96d1fd70e3e2799e9329"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/resultados_nativos/B1_C/EVENTOS.jsonl": {
+      "sha256": "5aa897747e63ff05dbea9d9f684286d33d3bc06584a69431f21ab78bbda088a6",
+      "bytes": 33741,
+      "git_blob_sha1": "756a6cd721732e369d3125a89b251a84a22de430"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/resultados_nativos/B1_S/EVENTOS.jsonl": {
+      "sha256": "d04ca5998f87df0bc52e6d82fafec6f02f42201ecad741e05833085b2c9a7e97",
+      "bytes": 32735,
+      "git_blob_sha1": "876d8ccb96decea060c4765932c2fc88a83d43f5"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/resultados_nativos/B2_C/EVENTOS.jsonl": {
+      "sha256": "43fc0aadf64a87cc2b70a3d15f3347fc4fc5d77f4960b33ee65d4009b69afce8",
+      "bytes": 33911,
+      "git_blob_sha1": "fbe2a1ebbc08555d93717e79fc507fc5a3a13cc6"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/resultados_nativos/B2_S/EVENTOS.jsonl": {
+      "sha256": "4741f57005a1faf7d58a16fbba571102c464692eb95d3fcd22cb723357cb67b8",
+      "bytes": 32966,
+      "git_blob_sha1": "90128636cb96d709d855c028a626a4f46cb2c2b0"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/resultados_nativos/RESULTADOS.json": {
+      "sha256": "75a4216e8a2e7f193ea9e541ed6a5cbac4c9b19a063ebdd19cda503e269d9d3e",
+      "bytes": 38093,
+      "git_blob_sha1": "486e7c51ddba5888648b00c8ed4dbfc5726692bb"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/TRILHA3_213_SELECAO_MODELOS_STUDY5_20261122_124417/registros/CONFIGURACAO_FIXA.json": {
+      "sha256": "04ed7bce13844de383b044d84f72ebfcc6eecef8203177a21fe25e8736d7985a",
+      "bytes": 11064,
+      "git_blob_sha1": "0aaa81d30a05edb3ab0a8f81be01c45b58a3e19f"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/TRILHA3_213_SELECAO_MODELOS_STUDY5_20261122_124417/registros/aula_EXECUTADA_ORIGINAL.py": {
+      "sha256": "50baf0901a59525c41973fb045d66d55770f52968e7191cceaa1974dda8216b8",
+      "bytes": 25751,
+      "git_blob_sha1": "467abcffcc397c3e4bd1ab595bed5b0dd1c45e3b"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/TRILHA3_213_SELECAO_MODELOS_STUDY5_20261122_124417/resultados/FT_P01_CONCLUIDO.json": {
+      "sha256": "2c3759195d2640363d8a43fe473c08ecca0e508fdc32f820ad88fa6873feb8b1",
+      "bytes": 23156,
+      "git_blob_sha1": "f30d057ad2f8de9384a0831437026aaa8f568539"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/TRILHA3_214_EXPERIMENTACAO_STUDY5_20261202_103507/auditoria/fcs/FONTES_INSPECIONADAS.json": {
+      "sha256": "b8811f3a730757c8bb6d428ce20f5501e01a3815e599c95dd475654593549976",
+      "bytes": 19560,
+      "git_blob_sha1": "126852132dd835ce7e52ac082cfcc1a4410bde1d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/TRILHA3_214_EXPERIMENTACAO_STUDY5_20261202_103507/auditoria/fcs/SPLITS_AUDITADOS.json": {
+      "sha256": "03d548c3f9031bb15903b160eff96ddc506cffa16dd65b195c7bebc77d977106",
+      "bytes": 7610,
+      "git_blob_sha1": "8f292fa51e6894c1bfb59bc6d238061b8daf6572"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/TRILHA3_214_EXPERIMENTACAO_STUDY5_20261202_103507/auditoria/modelo_io/EVIDENCIAS_MODELO_PERDA.json": {
+      "sha256": "c8c72f87bb67fc00a33e54bc5b1d0f61c97bccca69c9a5e7199dee11ca3a54a5",
+      "bytes": 36964,
+      "git_blob_sha1": "d01eb91684ab241980df13a2c04f113e2fd06b6a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/experimento_integrado/coerencia_treino_inferencia/src/shared.py": {
+      "sha256": "7c61c7bb202e21993a4064bf41875e64e1aa9849158ce852911eb45411da7121",
+      "bytes": 5726,
+      "git_blob_sha1": "03a04234028632704bc1a5eef1f05436478b723c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/CONTRATO_CIENTIFICO_V2.json": {
+      "sha256": "fe63e089acbbc0d4cebdc085d565c23ff0998af27f241b603792d411e23b0434",
+      "bytes": 5030,
+      "git_blob_sha1": "d8c179c4f011daabae9a997556ed5f684b603f1b"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/receipt.json": {
+      "sha256": "c45e8e00ba0f8f05fe3d123f7483336e6113bde188e9736739dec46aad085a12",
+      "bytes": 3907,
+      "git_blob_sha1": "ebe6f814d1cbd4c59d18cb182c38849418c02eb2"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/receipt.json": {
+      "sha256": "24e83303f72cc6a6a231639224d042f2a4aa636a6d2e7f879158edc6aa7e79ec",
+      "bytes": 9326,
+      "git_blob_sha1": "e12b7cdd02b86d5e6eff405e473c23139a23e01a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/BANCO_COMPARAVEL.json": {
+      "sha256": "0662626bcb4e3bad2c7030c242ece521a43ace362ea3a2083eb97ff198a75cf8",
+      "bytes": 46983,
+      "git_blob_sha1": "253eb76437c1d753ddded39247c8b15431e29fa0"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/ENTRADAS.json": {
+      "sha256": "a8baa04aa334ccb9136a52b095d6947fd8f522be296b8a8bc05ca7241ce9e7c2",
+      "bytes": 342975,
+      "git_blob_sha1": "3d7cdc9d885a64f72887e436ef348a2b6cb617f9"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/revisao_escopo_segmentacao_v1/execucao_b1b2_v1/RESULTADOS.json": {
+      "sha256": "8fcb1ac492ff37de6ab41f7cec79134a4f16dc46b5e8d4ecca321d31fba1dd06",
+      "bytes": 164756,
+      "git_blob_sha1": "be768225dd87bf140816defada59f4175b1f7a6f"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/src/core.py": {
+      "sha256": "f191616d4a0748be80633854b80ff06713e6793170cedd6fe6b81546bf25d369",
+      "bytes": 4415,
+      "git_blob_sha1": "a27917cc86a5dd9a39c9a836c06ca1cda930cb83"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/src/nominal.py": {
+      "sha256": "f3e31013e20d896225c89c6313bf9982c390cc6383c190abd04ddf5bcf53cb64",
+      "bytes": 14136,
+      "git_blob_sha1": "7c5bfd26407efdc18985b33e67af2200346b809d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/receitas/fontes/experimento_integrado/fechamento_cientifico_v2/src/segmentation.py": {
+      "sha256": "60aec5d4d00e64b4a881158fea88d2dad074b4fe4848dc866ca1b94dcf1e2049",
+      "bytes": 18745,
+      "git_blob_sha1": "3f876a3988c772e8d17f9149c210becd018a279b"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/temporal/AUDITORIA_TEMPORAL.json": {
+      "sha256": "19e37f65eba5cae92bf1bd7e066e1f99f8600542ab91afd1a4a6503c32dce75a",
+      "bytes": 64739,
+      "git_blob_sha1": "0e82dff5e1d6944f6601d955673615d4610ac58e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/temporal/PACOTE_MINIMO_TEMPORAL.json": {
+      "sha256": "1e0921efd65cd51c83325c039c8965987b7deca5c327d4d18f203a1b35e7ba3c",
+      "bytes": 8202,
+      "git_blob_sha1": "621579b7c28d3320d14082ab0e2c23d1494e8e3d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/temporal/RELATORIO_TEMPORAL.md": {
+      "sha256": "95361e9862279c7042e630de1fe3de867cdf7274535f53f3b7c902fc20decb5c",
+      "bytes": 7092,
+      "git_blob_sha1": "147b0d46448500308de2b307961c853b01959231"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/temporal/auditar_temporal.py": {
+      "sha256": "dad3a041e0b70dcd8495b739a5f1c8b02a417a7975c0e467c2c0a9a822183158",
+      "bytes": 13572,
+      "git_blob_sha1": "a1851628d78dbc40c0759c2dc2d0efc36875f0e9"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/codigo_historico/PAPEIS_FCS.json": {
+      "sha256": "b5b2afa01f19405f3c5074584f4ccb899f0d7f238b199bbb7c7481b76b14ea37",
+      "bytes": 33252,
+      "git_blob_sha1": "8e8972dccd3404b3e741e74eb870092a6170fc2c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/codigo_historico/REGISTRO_C01_68.json": {
+      "sha256": "9cd29a4b36c65e733f0a80e3422b8d469f578416a22528d070c9a4d4d7b16e76",
+      "bytes": 4287,
+      "git_blob_sha1": "1bd3a9c92ee30b2d6318a0b581de44f841a8c8a8"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/codigo_historico/RESULTADOS_FCS.json": {
+      "sha256": "75a4216e8a2e7f193ea9e541ed6a5cbac4c9b19a063ebdd19cda503e269d9d3e",
+      "bytes": 38093,
+      "git_blob_sha1": "486e7c51ddba5888648b00c8ed4dbfc5726692bb"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/codigo_historico/SAM_COMMIT.json": {
+      "sha256": "66edf47f9314506f4dca463ee63af5c95d7d6869d7e2ba8aad31dbc762bebbf1",
+      "bytes": 168,
+      "git_blob_sha1": "591c9c1c60ed81b7ab889a9c8f3bd13c5404760f"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/codigo_historico/SAM_ORIGEM.json": {
+      "sha256": "1034cf0d5fb479f11ba2518e3ae9edead5d845179b965d6ff19eb91ea20ad040",
+      "bytes": 310,
+      "git_blob_sha1": "ef779301b8a5acfa44c018729456ea04c7a5ef3c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/codigo_historico/aula_v1.py": {
+      "sha256": "c1719deab71412b0ff03b0ece2faa24275a1eb0d2ccdce744739b99b76f02536",
+      "bytes": 27069,
+      "git_blob_sha1": "7d320074e42de2a99178b78b414791ced578dc0c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/codigo_historico/core.py": {
+      "sha256": "f191616d4a0748be80633854b80ff06713e6793170cedd6fe6b81546bf25d369",
+      "bytes": 4415,
+      "git_blob_sha1": "a27917cc86a5dd9a39c9a836c06ca1cda930cb83"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/codigo_historico/flow_geometry_apenas_leitura.py": {
+      "sha256": "df8f0b4f85d057a0bbed1180cd8ffd0528470e1afdb3ffae36c7d20e489da67c",
+      "bytes": 2486,
+      "git_blob_sha1": "192d2d45bf2f485c49a2ea5893e2870ffb0482df"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/codigo_historico/nominal.py": {
+      "sha256": "f3e31013e20d896225c89c6313bf9982c390cc6383c190abd04ddf5bcf53cb64",
+      "bytes": 14136,
+      "git_blob_sha1": "7c5bfd26407efdc18985b33e67af2200346b809d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/codigo_historico/sam_temporal_adapter.py": {
+      "sha256": "8e8e67ffe087e9a9426fd48a7ff5ce1dd39d02bdfa694e14804cad7a19fc83ce",
+      "bytes": 6790,
+      "git_blob_sha1": "56c213f572ac38dd09f95dbeda5540decc2bd26a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/codigo_historico/segmentation.py": {
+      "sha256": "60aec5d4d00e64b4a881158fea88d2dad074b4fe4848dc866ca1b94dcf1e2049",
+      "bytes": 18745,
+      "git_blob_sha1": "3f876a3988c772e8d17f9149c210becd018a279b"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/codigo_historico/shared.py": {
+      "sha256": "7c61c7bb202e21993a4064bf41875e64e1aa9849158ce852911eb45411da7121",
+      "bytes": 5726,
+      "git_blob_sha1": "03a04234028632704bc1a5eef1f05436478b723c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/construir_notebook_v2.py": {
+      "sha256": "65b60d2758191d4e93622d6859abd548bcae4835a5e43c3b6ee6ab706f8d720c",
+      "bytes": 55245,
+      "git_blob_sha1": "05b61f5fec52a21555ad967ec32ba32640251ed9"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/INTERPRETACOES_FIGURAS_V2.json": {
+      "sha256": "4de0dc41ec1a2c722fff97f2134cf8a4a54ae093b90144bbbaf47a39a64cc5f4",
+      "bytes": 8401,
+      "git_blob_sha1": "973754583784ae6838685cd8f863035dbe81e449"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/MATRIZ_COMPACTA_V2.json": {
+      "sha256": "03fd863bb20bf9bdc9129748dade9af433968c8e079e4c06fdbe513378a8e01c",
+      "bytes": 2081,
+      "git_blob_sha1": "9c1e6caf61f9c181ef51d22088bc9c39455ccf73"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/RECEITAS_EXPERIMENTAIS_V2.json": {
+      "sha256": "f46aeb2cfeea0574b33f592712e9b81e49f6311243413a7e125eb706dc30a6a7",
+      "bytes": 225689,
+      "git_blob_sha1": "8fbafd0ff3b53050a6b3346220031e2b24eab55e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/editorial_masks.json": {
+      "sha256": "92df1edf30fb9dda0ae7ceb77ac6cb3f10922ca874f28de2287b2352accbe73e",
+      "bytes": 3262,
+      "git_blob_sha1": "958cb78e8520a939a3e8e67127c8bb5e5a4d6c54"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/documentos/HANDOFF_STUDY5_APOS_INSPECAO_DO_ZIP.md": {
+      "sha256": "3f3de3424359e06aabbaf9dbae8f41a18a048d69bdf80d0cb61965947af97206",
+      "bytes": 25133,
+      "git_blob_sha1": "4c1d15d9aad9a91fb0d5b90ca0c2ba96791ed8d7"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/documentos/HANDOFF_STUDY5_ATUALIZADO.md": {
+      "sha256": "a8c51c8beeddeaebc3c7dfff47df7e0a068f45d111afe25e60cca65aac14fc54",
+      "bytes": 34120,
+      "git_blob_sha1": "4cbad0bb6306e72b5dae75b602549d59598d25d3"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/B1_C01_CONCLUIDO.json": {
+      "sha256": "94b739000b2848dc97c110a0c9544ba14bd3bfeb7af8760bc8f68bab932045d0",
+      "bytes": 2996,
+      "git_blob_sha1": "aceab9f7d125141d129159d4d1f6c3d8a7212fe0"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/B1_C01_INICIADO.json": {
+      "sha256": "7a76c8443fc94df2ab513387fa80903e778ebfd65215e2c49dde9dbac900e1ba",
+      "bytes": 670,
+      "git_blob_sha1": "cb4f146d1bdac8a24e67789dc4c4e5b97e447b13"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/C01_68_METRICAS_PARCIAIS.json": {
+      "sha256": "e4945244e414457b35c5e73f0e5b2bd328c9ab74f2e0a174fbe4e3160376f84d",
+      "bytes": 659,
+      "git_blob_sha1": "ca4ea91d65bd8bcf006799f152fbf4f74a5a2eee"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/DIFERENCAS_PESOS.json": {
+      "sha256": "b1150a0cac87e56dd31133654b807723e856f446e11fe2ce3deb3ead1289c080",
+      "bytes": 9571,
+      "git_blob_sha1": "b9924cb047a3fabbb029c71182e4925cf061c919"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/FT_P01_CONCLUIDO.json": {
+      "sha256": "2c3759195d2640363d8a43fe473c08ecca0e508fdc32f820ad88fa6873feb8b1",
+      "bytes": 23156,
+      "git_blob_sha1": "f30d057ad2f8de9384a0831437026aaa8f568539"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/FT_P01_INICIADO.json": {
+      "sha256": "f8d10082ce1afda0d8b3ee61d4e2bea9d57e37754ac3e1b1a5905f715c5a485e",
+      "bytes": 670,
+      "git_blob_sha1": "9d3c2e215a952cc5de73dfdae15284aa0d776899"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/FT_P01_UPDATES.jsonl": {
+      "sha256": "6b78bd5b8b3991dceb166afcd06d1b24596444afd7dc87de9c7a14af3a8bbffb",
+      "bytes": 1450,
+      "git_blob_sha1": "b0445168f49c986c4ce9b45044916ca48c5bb033"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/SAM_C01_CONCLUIDO.json": {
+      "sha256": "7f96c94c7654599fc38749b9a36e1bb94dd7331ce7ba228c23f6baf06b09c5b7",
+      "bytes": 2694,
+      "git_blob_sha1": "cc570bc94f52ef563ae2af08f3aceb4fa6306747"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/SAM_C01_INICIADO.json": {
+      "sha256": "3a2d8c2ac94ba9cfd200fc0cef76c11bddb1f5f439df5c374bdc50496b172b31",
+      "bytes": 670,
+      "git_blob_sha1": "5c9fe67df1c598a859f6b7e1391b841b817b68a0"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/CONFIGURACAO_FIXA.json": {
+      "sha256": "04ed7bce13844de383b044d84f72ebfcc6eecef8203177a21fe25e8736d7985a",
+      "bytes": 11064,
+      "git_blob_sha1": "0aaa81d30a05edb3ab0a8f81be01c45b58a3e19f"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/CONTADORES_HISTORICOS.json": {
+      "sha256": "76c666cc71dcba2f3089b91808bffe1a2e82b1bef9dd8d1d919b5e9d6dd62f82",
+      "bytes": 947,
+      "git_blob_sha1": "f40c2ebb5d2f5dc75523bb7b9fd592b774ce1c2c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/CURVAS_DIDATICAS_HISTORICAS.json": {
+      "sha256": "50ea3474565b03a14d72a1873ae93a6b039ae58e13a3e2aef0606de4a469e9c5",
+      "bytes": 13325,
+      "git_blob_sha1": "2d0864bdd156d61a4912d044ad0276cde0ef25b5"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/DIDATICO_RECONTAGEM.json": {
+      "sha256": "47a0d566d9d513ca6a61c60cf7e1185fdb8b905b04e639fb0cac7af7ea8771c6",
+      "bytes": 2394,
+      "git_blob_sha1": "138e09dfced0d91fedb29a96352ce5144541d8fa"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/EXPOSICAO_214_HISTORICA.json": {
+      "sha256": "3df3249763a55249474b4a8e1104922c75fb41ade860850cc03e6c8bf451af0c",
+      "bytes": 12959,
+      "git_blob_sha1": "35749358f6fd45260dd37483cdd910887968f15f"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/FCS_RECONTAGEM.json": {
+      "sha256": "845b8b263f45fecda693638baeaae1bd2686690a595ad83de284dab4a9524f36",
+      "bytes": 46200,
+      "git_blob_sha1": "3a6436e5b77c1bfa64501af6e677cd46dde10f51"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/FONTE_CURRICULAR.json": {
+      "sha256": "9b12540a3dcb8ffca554ee41568428585c777e68ff3827eef6b9b4172be739e2",
+      "bytes": 212,
+      "git_blob_sha1": "1b2924ae363aeb37b6a83e79ad5f1335786603c6"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/HISTORICO_ARRAY_INDEX.json": {
+      "sha256": "47f19f3db9d8b762694d00781ef7f12d285f4088b792072bf7c2b2b37335b646",
+      "bytes": 59664,
+      "git_blob_sha1": "a1b70d327b0dacbc6cc3b961d2a317e20d93195d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/HISTORICO_B1_B2_RECONTAGEM.json": {
+      "sha256": "97b654b8c0fe7c7ce17e7f9e8222dadd707fae47f5130dab004ad2e0d101e858",
+      "bytes": 19433,
+      "git_blob_sha1": "5f64d110d9ec9eb5843a021accd840d0fcb71fb6"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/RECONCILIACAO_63_69.json": {
+      "sha256": "b844b88448d4e863e50639390fde11f6b86f887ec06bc12dac9f68c55cea8db7",
+      "bytes": 1832,
+      "git_blob_sha1": "84c87381233a116a8eb46166917e425a62c51fb2"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/REQUISITOS_CURRICULARES_LIDOS.txt": {
+      "sha256": "1542d1b4b6efb2c3b1605afaebba3d203d53ed9acdf2f024935750c5d8a9daf2",
+      "bytes": 1034,
+      "git_blob_sha1": "f960236d6a6026e97a053768e0cf994bc2db9669"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/REQUISITO_213_LIDO.txt": {
+      "sha256": "93f71e8e861e4c3867b8f9efb2f58beed6ac6ae8aebefb4546d0dc53f302239d",
+      "bytes": 564,
+      "git_blob_sha1": "55f658c1bd7beb91fbf1748e519deb1ac5e4a731"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/SAM_P01_A1_RECEIPT.json": {
+      "sha256": "b28f0bfd51564502122bf90803de1681aa382619596b1fd7730670528be8df7a",
+      "bytes": 11002,
+      "git_blob_sha1": "beefd0ff04504595baa7d493e6e1e19d146f9fae"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/SAM_TEMPORAL_CONFIG.json": {
+      "sha256": "bd1740210542c6ea5464aa3a6177a5fd480f20c764c8221895fbcc86cd617d0f",
+      "bytes": 529,
+      "git_blob_sha1": "031f8a175c59d23221d53f52b357427d6f0afdac"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/SPLITS_AUDITADOS.json": {
+      "sha256": "03d548c3f9031bb15903b160eff96ddc506cffa16dd65b195c7bebc77d977106",
+      "bytes": 7610,
+      "git_blob_sha1": "8f292fa51e6894c1bfb59bc6d238061b8daf6572"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/recibos/V1_EXECUCAO_REAL.json": {
+      "sha256": "71e214f2f99c1c680c9f8325a307ccc600c77484e8e6e28539106efe3d3eb927",
+      "bytes": 1205,
+      "git_blob_sha1": "f71900c401c61b602883e69e8f4c76f6497a2324"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/DECISAO_C_PILOTO.json": {
+      "sha256": "896cf1dc6d9254a21da74e61638c9aa4733247d3426e5e23ed7a6c286be21502",
+      "bytes": 965,
+      "git_blob_sha1": "e12fa3ba7a6b26f6a75c3b06a50cb27ad7133e43"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/ESTADO_VIGENTE.json": {
+      "sha256": "92148bb7fee82cad0c2b4be1819e2c588a1cada3bb3a72a66c36038e4b9b80d2",
+      "bytes": 1987,
+      "git_blob_sha1": "85835afdb05c99642c3932f7fc4b542c57f71322"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/INTERVALOS_PUBLICADOS.json": {
+      "sha256": "5dc6e1bbfcdf2509e9ed2f895e1ccafd7d363802a53c28e77051937c231d864a",
+      "bytes": 8732,
+      "git_blob_sha1": "ad97ae64ccf79e49e8f415104f14f5daca7e4a11"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/LOCALIZACAO_B_HISTORICA.json": {
+      "sha256": "3f3e65bdde43172d76c6a6e6861bfdf8f2bcae113abfb2fbd34b16a5be89d3c6",
+      "bytes": 2405,
+      "git_blob_sha1": "597c16bb4861997b9437dce9e9aba07ed81a69a4"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/PILOTO_CONFIGURACAO_FIXADA.json": {
+      "sha256": "2800c4de26f945dde86a3d3cafee0fea265a07085a87c64df0b7cbdf3c5ae4f9",
+      "bytes": 2449,
+      "git_blob_sha1": "758268be3c1c9db19b8646b5e0bed0819c47a974"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/PRIMARIOS_METRICAS.json": {
+      "sha256": "9d4a8cfe7c7a46bf86c410a12a00feede0525b1a95bb40e5075d48ea9e28ed7d",
+      "bytes": 18442,
+      "git_blob_sha1": "8f1e596e834b63f3562c109aaac24c299f34ba2d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/RESPOSTA_HUMANA_FINAL.json": {
+      "sha256": "4740ece1b2da43664b5d862cf524de443fe098747b9e167ac337b46517be3e36",
+      "bytes": 32051,
+      "git_blob_sha1": "744b8653333e2a3dbf9d87e150570da2faaec48f"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/SENSIBILIDADE_METRICAS.json": {
+      "sha256": "a9f6bb013c290220c4abf3e532c12ef3390a6003ac1a5d60d977213fff26c77f",
+      "bytes": 6255,
+      "git_blob_sha1": "37a6565383bf2bafa9cb7cc6fbf778fb58091118"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/T67_ENCERRADO.json": {
+      "sha256": "6fc05f985b7d12dc45583cb3c98317986af43dcc4e57814395cb10dbcb28071a",
+      "bytes": 1355,
+      "git_blob_sha1": "b1c5d22a76583554bbee508e15492c54ab9137dd"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/documentar_v2.py": {
+      "sha256": "9ddbe9317d490722409f4d4a6ef4d7b5f82754eedbcf7835ef17f52b782498fa",
+      "bytes": 11010,
+      "git_blob_sha1": "d9c9ce019187df772c658148bce4db696477385a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/empacotar_v2.py": {
+      "sha256": "f02f494b7961ad575dca4feaebd822c077e030cdea2d2ef7038bef472b577bf8",
+      "bytes": 2204,
+      "git_blob_sha1": "e502634f093af4b2d6653338b21e7e8fdeda449e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/executar_notebook_v2.py": {
+      "sha256": "5f28ab063ed11ee4e7f3b79b1449c1acc0893db5e17df9363eeb7151402f49c4",
+      "bytes": 2328,
+      "git_blob_sha1": "f5d13f582a78211c99acc260c66426ad6aa67827"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/AMBIENTE_VALIDACAO_V2.json": {
+      "sha256": "976fab88538e92aeb83cbe7e41d7295eeb28321a67c68d0b2e171add16edd234",
+      "bytes": 324,
+      "git_blob_sha1": "5612f04e43fa33631140b993fb0399555b2bf2a3"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/CONTRATOS_V2_GREEN.txt": {
+      "sha256": "541bae3a80ede345df336fe2c3ccc17c9351e5372b98be2e193cf901597b17a9",
+      "bytes": 1128,
+      "git_blob_sha1": "2be94e72b8794d6f4ee1ff6782c2bfc62f4ba87a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/CONTRATOS_V2_RED.txt": {
+      "sha256": "d7d5593303191fd542d87f03bebe52942cacf73a56e8ed95a8aaa3d324ccfc13",
+      "bytes": 5440,
+      "git_blob_sha1": "005d5754441e2678c11685c99bb47b7c4e857945"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/DEPENDENCIAS_V2.json": {
+      "sha256": "d749ea4be64edd68c4bb4ead84d73fdf5718b25cea4b4cc25ef2f931a7cef9dd",
+      "bytes": 359,
+      "git_blob_sha1": "3a6b51439ae1c8ff86359158178f44c9e06def2d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/DOMINIO_LEGADO_V2.txt": {
+      "sha256": "d479b769550638a467f062181b6f3b18d063cbe5a8c0257e17c9c989391d7e60",
+      "bytes": 1793,
+      "git_blob_sha1": "504a13162caa3eaf5ec3ba8e2091d54842b38a22"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/EXECUCAO_NOTEBOOK_V2.json": {
+      "sha256": "33922cd9fdaf114011c12481b389636185a719e0917edd313f11f0e2ed6235a0",
+      "bytes": 2845,
+      "git_blob_sha1": "b9dd848d20b65f1016518cd9ab3561f37dd89de7"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/EXECUCAO_PADRAO_V2.log": {
+      "sha256": "21753a732b4444ada6d9ca1971ed4eac965a8fc997801493adc791ced0034c6e",
+      "bytes": 2709,
+      "git_blob_sha1": "0555f57b732eb4ff27203aeeddc5f2a3a38667fa"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/EXTRACAO_COM_GUARDA_ATIVA_V2.json": {
+      "sha256": "60a7a7695c4d45f25a652196e6673dec2b350b5873344bd8abbe1c8c7482d100",
+      "bytes": 529,
+      "git_blob_sha1": "bb885b858c0fa0d7802930176aac84e5b2e84800"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/GIT_V2.json": {
+      "sha256": "36d4a7b2845b10e6b64e94046dcfc7a3d0909db94fd5720b46f3339dcfdab6fd",
+      "bytes": 171,
+      "git_blob_sha1": "a574caa911a5c5b8f157816dba8e99f666311c91"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/INSPECAO_TABELAS_CHROME_V2.log": {
+      "sha256": "0362c40a678b74f9411a511e5d86e075e574ff7a5f23e8f0507e95c626f19cc3",
+      "bytes": 142,
+      "git_blob_sha1": "308d755dcbb9eae6583f581b765a33132703843a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/INSPECAO_TABELAS_DOM_V2.html": {
+      "sha256": "7d25a53687ced51b88f99c205e8e16769afdc55c0789a4627fef67ae015ad18f",
+      "bytes": 20722,
+      "git_blob_sha1": "749db7008b2fee125d57eb43274d4e0747630ac5"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/INSPECAO_TABELAS_V2.html": {
+      "sha256": "8205531f994e5d6c255403ed7385801b5137b7d35121d69d53cfc6f78f208c37",
+      "bytes": 20672,
+      "git_blob_sha1": "d0e8f560b22c6635901cbe1f7f06e41ebc518fbf"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/INSPECAO_VISUAL_V2.json": {
+      "sha256": "d3e82fb7966db6fe778cf3fccc58b9682d289253c20a2a8888743e1af9aa46d8",
+      "bytes": 591,
+      "git_blob_sha1": "afc98a16b79d1b6ab540c1ba084c23770e0d5c3c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/IO_OPCIONAL_VALIDADO_NO_NOTEBOOK_V2.json": {
+      "sha256": "adae494acf0aac499620522865ada3e3ccd961deef821097617306a37f37fa9f",
+      "bytes": 14698,
+      "git_blob_sha1": "a74bee01c6c268559d68cacbf31fba309b748586"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/LOCALIZACAO_SECOES_V2.json": {
+      "sha256": "36cd269dbf467bf51a0e36d87803f5b8a481156ccd3bfd3f51c08c67d8f6f5a1",
+      "bytes": 581,
+      "git_blob_sha1": "571041aea961a5f7564eee0350b187bc10e7d669"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/MAPA_CELULAS_V2.json": {
+      "sha256": "c6e723c43f94ec62213ca188db732eaabca1a7039a5d95f5d63667e4677a4a7f",
+      "bytes": 7067,
+      "git_blob_sha1": "f764dd99a1ee26084abc8ddc6b4aa0e8f7ca63fe"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/OPERACOES_PREPARACAO_V2.json": {
+      "sha256": "c04a570121627a0b6d0c378154fd6f8d03b60f25923ce7430fa4aff3734e94b5",
+      "bytes": 577,
+      "git_blob_sha1": "f434b77af1d50517002fdd7b7e25a208a4d8a20c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/OPERACOES_VALIDACAO_V2.json": {
+      "sha256": "d9d864de724f3d42cda5b5adce214a9c17d9252b1ecf38fec2eb2b50d14ba179",
+      "bytes": 687,
+      "git_blob_sha1": "5f2adc076f422da6d575eac2451d662c41bb0a41"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/PAYLOAD_TESTE_V2.json": {
+      "sha256": "fc35d8b1e87058748e4024fb932f734a4f80cfad1622bec46beab3e15bd2a33b",
+      "bytes": 21988,
+      "git_blob_sha1": "1b6be0595720673464f31b4e24e489a1ee8fe6ef"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/PORTABILIDADE_IO_V2.log": {
+      "sha256": "6f4e287df2ef7e0d152c5492e4f62140a1d81d4d7eabb190eddf460a91f0b3bf",
+      "bytes": 4380,
+      "git_blob_sha1": "746eb73b362df24644c045a72fdd51a018442d44"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/PORTABILIDADE_PADRAO_V2.log": {
+      "sha256": "cbb14220c14c8eadc02fb58063c12d220b133e5caa29fe661329f63150e69b08",
+      "bytes": 2710,
+      "git_blob_sha1": "61bf8740e9b8456519a928efab1255968ce96e10"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/PORTABILIDADE_V2.json": {
+      "sha256": "f7864f8bf56bdb7b9b81fa534fe1ab72cb833fa00e27450bbd2e36053f8d4c01",
+      "bytes": 32772,
+      "git_blob_sha1": "54b71f9a10ee26027ddd291b1a6094fe75fe6a77"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/PRESERVACAO_FONTES_DEFINIDAS_V2.json": {
+      "sha256": "9f463d48cce20c1c45b6244d7e3a34eb9ff707f8e149704757c1accc83c2671d",
+      "bytes": 462,
+      "git_blob_sha1": "c6af57f0edef245081b489a60691826ca0aac70e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/PRESERVACAO_V1_ANTES.json": {
+      "sha256": "c53ee5eb3e7f8f172480432bf4c212613ea58c6cafac9119d9d46ae28a960aec",
+      "bytes": 31875,
+      "git_blob_sha1": "eaf7a85d05924e286de858d2125a81a52935ebec"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/PRESERVACAO_V1_DEPOIS.json": {
+      "sha256": "6435ef008867610137297ab1ae2fa7399dca6bfe14d6ee09589cd14d364e1aaf",
+      "bytes": 457,
+      "git_blob_sha1": "7f907eee36767f506c1dad5fedc6b110f1b619dd"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/RAIZES_PORTATEIS_V2.json": {
+      "sha256": "c4cbd977f887199c0b84f0bbc24c52dd750043be3b6b6167a7b92a8587d634e1",
+      "bytes": 117,
+      "git_blob_sha1": "0b78af1f712ecbb55a30cb285350df92da96648e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/REVISAO_ADVERSARIAL_V2.md": {
+      "sha256": "87415e8b9714e4a4b010b2cfa7f4e00acd21c264df628870c5e8cd73979cbff6",
+      "bytes": 6040,
+      "git_blob_sha1": "38f5ba3c23eec6fd6a69b6d000757096d3642fc0"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/SUITE_PORTATIL_IO_V2.txt": {
+      "sha256": "e75e7e89106b889381a95cb0fed709d45da129aacd6390ef1d2982ed9b41cb2e",
+      "bytes": 4810,
+      "git_blob_sha1": "8b615ba28701e37bbfcf7a54d2ce8fc4154fbed1"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/SUITE_PORTATIL_PADRAO_V2.txt": {
+      "sha256": "5075a10861b2ca2aa2357b91fdbf8eee583fdaf720946e37d7e7a8c54c298fd1",
+      "bytes": 4810,
+      "git_blob_sha1": "31db9497fdc90774ff101f4a6db7617d016b186d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/SUITE_V2.txt": {
+      "sha256": "fbd397cd603fbf9a59668a2158878e8951cfa670e5d0abc966acdaa04beb29c3",
+      "bytes": 4810,
+      "git_blob_sha1": "5f99b051c5511f61ca6fa1b08f36ba009de882a2"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/V1_EXECUCAO_NOTEBOOK.json": {
+      "sha256": "681d07be19f269ceedc8c7d4aa4ab032f8eb44695cc22250b8d06443040ba4c0",
+      "bytes": 2457,
+      "git_blob_sha1": "3f61d522c23ba4e5afbe5a355d01305159b29aff"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/V1_MANIFESTO_FONTES.json": {
+      "sha256": "6c2bddf2aa3315ad1c4c0bfd0aca40d0d75478edf828865331c124cf839a3163",
+      "bytes": 114488,
+      "git_blob_sha1": "72b5cf687866b1b3741b384007e3ba7b54c68b62"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/V1_MAPA_CELULAS.json": {
+      "sha256": "2ecd709709910ce6a9f5c1263b476d8012d51981238b01c7980eeecb297807c7",
+      "bytes": 7057,
+      "git_blob_sha1": "2ba97157bde050636901aaca334a616a0b1ba6c6"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/V1_OPERACOES_PREPARACAO.json": {
+      "sha256": "3977d37faa5fb567af9c92a319f14a8b8302df5028fb3f533ff7ef332ab55807",
+      "bytes": 824,
+      "git_blob_sha1": "3082a71f9277658e8918f23cb9bc2238b48888a6"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/VERIFICACAO_ENTREGA_V2.json": {
+      "sha256": "3343d06b1f122218ab756bcb25147cfbfc47212360165f84dd83688b87512bdb",
+      "bytes": 671,
+      "git_blob_sha1": "267fe27973096408bfef6208cc97c1e13353ed7e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/requirements_reapresentacao_v2.txt": {
+      "sha256": "4609fcee18cffa692b45d39cac1e1f0b6c70b328d595ba8e5357696d80241827",
+      "bytes": 63,
+      "git_blob_sha1": "f7bfaac45c891d44202bbeef5e2541471c4c41cb"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/requirements_validacao_v2.txt": {
+      "sha256": "9355e9050865297713f51dd3ad835d52a193762a7eb38fbcbde16ede4d49aed2",
+      "bytes": 90,
+      "git_blob_sha1": "7a2ebd39a4e246244f05d672d25afa4b02261c50"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/resultados/reapresentacao/C01_REAVALIACAO_V2_POSTERIOR.json": {
+      "sha256": "23e2514ed9b44ac6e09d4016b608a346b3bd8af471c3f0c262b401902ba84269",
+      "bytes": 1389,
+      "git_blob_sha1": "72a4df9a8d3f4462d50312fa0852824515463402"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/resultados/reapresentacao/DIDATICO_RECONTADO.json": {
+      "sha256": "4b357063390a2c489d3d7e7ca03b7af018e98764f5b37c7dcdeecc84b21862f3",
+      "bytes": 1959,
+      "git_blob_sha1": "b2c1aad7b93061dcc4de666b1905b427e21bf249"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/resultados/reapresentacao/EPE_CONTROLE_RECONTADO.json": {
+      "sha256": "59638360cc71eb5270cd60906d1d4df880c7d805fc32172b5ecb5a2d3665c681",
+      "bytes": 325,
+      "git_blob_sha1": "5a8ce27eceb55d80b4e8ac39090fb48a3f43ddf9"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/resultados/reapresentacao/EXEMPLO_PERDA_V2.json": {
+      "sha256": "cda5110b549d87cb0f17ad626b5ea90e4754a9baba19a24de3bee45e2c4d4846",
+      "bytes": 580,
+      "git_blob_sha1": "7be3e3268dd541cd155642bebc7a072059ca3507"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/resultados/reapresentacao/FCS_POR_BRACO_PRODUTO_V2.json": {
+      "sha256": "7ad39133e71da782a2416a997c7e0da34ea9c7a35218033fd141c91b34f53640",
+      "bytes": 2518,
+      "git_blob_sha1": "2a8f6cba92e267ce0a4c77505cc7d7755beb4e52"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/resultados/reapresentacao/FCS_RECONTADO.json": {
+      "sha256": "f142a0f73ca0b2d3c98f6a668d697695141c23bdc2bc757911f8411f7325e307",
+      "bytes": 40605,
+      "git_blob_sha1": "1dca851bd8f15608a5f31d522d6a1c5569d6d60c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/resultados/reapresentacao/FLUXO_REAL_DIAGNOSTICO_RECONTADO.json": {
+      "sha256": "544396991fc5fefc885fb1af2caffc25012c10ac8642e2b7dccaac2f52dfb9d4",
+      "bytes": 1740,
+      "git_blob_sha1": "66f3c8e5df778a1879ca8016d1dab28cd0c6cefa"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/resultados/reapresentacao/INTERVALOS_REPRODUZIDOS.json": {
+      "sha256": "51a78d3257a54ee762a795e11cefa0420b17eb72140e12dcd3e77ebe3266d7c0",
+      "bytes": 281,
+      "git_blob_sha1": "c0081e4bc7adff02a982124aa675db7110543e58"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/resultados/reapresentacao/METRICAS_NOMINAIS_DETALHADAS_V2.json": {
+      "sha256": "37e52c11e6b5f241592b1efd2ae129fbe794e92774b8576b1eef7645d54ad06a",
+      "bytes": 4490,
+      "git_blob_sha1": "f3a3523e95b1a40f02d0ef53fafa3bcd8f4bf6fd"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/resultados/reapresentacao/NOMINAL_RECONTADO.json": {
+      "sha256": "746a2f0fe821475683a5f178945645dcba4e08aa8e23227c13a0a833e6825c2f",
+      "bytes": 23998,
+      "git_blob_sha1": "2905eb35b3c5df907083b7283efc14f886bcee98"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/resultados/reapresentacao/RECIBO_SESSAO_ATUAL.json": {
+      "sha256": "7a20539222f0d25afae555656cda7b11a9a22a835af85ca607538fcbdf454812",
+      "bytes": 3269,
+      "git_blob_sha1": "bc2fe103e3a45b381ec1ed2eacadf465acbb9593"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/revisao_didatica_v2.py": {
+      "sha256": "fba366089b2e7385216f23843f914a1a8bba849a6dd894ff0f0aab6d78973a57",
+      "bytes": 28760,
+      "git_blob_sha1": "f5a39c75f02b383ad5379c10bd4fa2939b48db2a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/tests/test_contrato_fcs.py": {
+      "sha256": "d727e802c1d2c11eea444702d8df225cf4cc9e13c122cdc94832575b3b94d1da",
+      "bytes": 1680,
+      "git_blob_sha1": "a809aaec9f57ec82501960f05c652a1b4ae10d82"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/tests/test_contratos_v2.py": {
+      "sha256": "a197650c1ea90a33307a3527b8de01907a945d62aa3f6b642042d419bde36ef6",
+      "bytes": 4396,
+      "git_blob_sha1": "065aaea1edca23e8f47f30c342f1c47af73bc51c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/tests/test_dominio.py": {
+      "sha256": "273d380941f876ff80b277742d19fbc037ce4046e4e8bb83d400ab009e57a83d",
+      "bytes": 4394,
+      "git_blob_sha1": "6db720068750419be31c8fd1ad740a37e98252a3"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/tests/test_reapresentacao.py": {
+      "sha256": "8d1bfd75d56c055d48ae63d9500f307b1819dc64caa8768babec614a9340094b",
+      "bytes": 6666,
+      "git_blob_sha1": "2f8af5593c071a850f9a804963b8253fce2b8178"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/verificar_entrega_v2.py": {
+      "sha256": "fe87c9134eb55277051c9c8ddbc24178b32a0446c0eb5c0931bfbdddbf471952",
+      "bytes": 5644,
+      "git_blob_sha1": "35cfe6d0d56a7613d1526bf163a7126694c371d5"
+    }
+  },
+  "release_only_files": {
+    "studies/study5/experimentacao_v2_publica_anon1/Study5_Experimentacao_Trilha3_2_1_4_v2.ipynb": {
+      "sha256": "1851e6e7f043b197b3f280d5785865945538ba8773a557c95d1c5def0a9866de",
+      "bytes": 5555743,
+      "git_blob_sha1": "c1ff9712dc714a29861f49d062265f363b067a83"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/didactic_saved_arrays_portable.npz": {
+      "sha256": "7e50e18c99ec9d28f74152792588b5e6549cd0e70456694c5ac5d6a12b8673de",
+      "bytes": 1741045,
+      "git_blob_sha1": "c5f2300624fa297603c3a401e4c4e2f456f3b009"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/fcs_masks_labels_portable.npz": {
+      "sha256": "7edcc334b5ebd89e55e761e36487fa073c430b1c21becbb0767ccdfbbe52d5b1",
+      "bytes": 134840,
+      "git_blob_sha1": "021376382a853afd98e2e4f60b33132d74ab9873"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/auditoria/fcs/historical_b1b2_portable.npz": {
+      "sha256": "b55bcb56b7bcf68d177370268e3151fea270e0d2a0d4b206d4cfb818bffb904d",
+      "bytes": 1206666,
+      "git_blob_sha1": "7bebbb4d188d94cddafe7e06389e04b60c6f38bb"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/arrays/didactic_saved_arrays_portable.npz": {
+      "sha256": "7e50e18c99ec9d28f74152792588b5e6549cd0e70456694c5ac5d6a12b8673de",
+      "bytes": 1741045,
+      "git_blob_sha1": "c5f2300624fa297603c3a401e4c4e2f456f3b009"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/arrays/fcs_masks_labels_portable.npz": {
+      "sha256": "7edcc334b5ebd89e55e761e36487fa073c430b1c21becbb0767ccdfbbe52d5b1",
+      "bytes": 134840,
+      "git_blob_sha1": "021376382a853afd98e2e4f60b33132d74ab9873"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/arrays/historical_b1b2_portable.npz": {
+      "sha256": "b55bcb56b7bcf68d177370268e3151fea270e0d2a0d4b206d4cfb818bffb904d",
+      "bytes": 1206666,
+      "git_blob_sha1": "7bebbb4d188d94cddafe7e06389e04b60c6f38bb"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/B1_C01_68_preparacao_historica.npz": {
+      "sha256": "33d099514768ce445b95c90008747f03ccbae58b3f9bfff6dfdb70bb29d352fe",
+      "bytes": 207157,
+      "git_blob_sha1": "18768ed94d4ae0dab1e5d278244516b18416b251"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/C01_68_referencia.npz": {
+      "sha256": "c1de0cd8e0de96ef5adbcb20fb8e9e97a0b1cc9dd2fcbbff0802f9c8ee5d0407",
+      "bytes": 8026,
+      "git_blob_sha1": "dd1389a972106a4f75181638ff0bde3c5ab491a6"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/ESM1_0064.png": {
+      "sha256": "f92dbe546db496be5595b6c33d4b9a05199603523323633c0435296fa6597414",
+      "bytes": 822264,
+      "git_blob_sha1": "e8e0d13227d166807f0611cca0a56e04a44ecbd2"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/ESM1_0065.png": {
+      "sha256": "751fb0581c286bf2abe40cfe057206fa9a03c30ca85fb7291a2dd396a33d302b",
+      "bytes": 821743,
+      "git_blob_sha1": "10c4c8b24d0430914e4024d55c300c99f1d547a5"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/ESM1_0066.png": {
+      "sha256": "e9676fea4a5ac29f37896a8757e7ea8164d0e092d72f8fb680dbc8f73f266896",
+      "bytes": 821663,
+      "git_blob_sha1": "5f706379c581685ebdd6286a9bb561c2452a97cb"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/ESM1_0067.png": {
+      "sha256": "84de9578f520bb8f1ab6a8890925f43de8128c3f99f9ac4a4a82752148ca5acc",
+      "bytes": 821943,
+      "git_blob_sha1": "fa44a838f8570dd6e872841532fe309d1fd54409"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/ESM1_0068.png": {
+      "sha256": "27d7bfe182ce98aca788444935a2f8de4e3ab6ecb1f4b506aa11bbf962797a25",
+      "bytes": 822858,
+      "git_blob_sha1": "c723bfea35390a9f30423dd9f85e678319d8fdee"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/ESM1_0069.png": {
+      "sha256": "1367b6b6e78e40d10f2c44cf8c637ac95b414820a23ed6bd2b5ea4da55f0e929",
+      "bytes": 822106,
+      "git_blob_sha1": "a2fff61ac6f2f8d4efb168b8c652df3f592b8c11"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/ESM1_0070.png": {
+      "sha256": "7f0aaa28d2e9f7a34f2a3358b1f351e96fdda710fbb2b767503302e2977970df",
+      "bytes": 823778,
+      "git_blob_sha1": "1231f830f8051d0d1eb06b0aa5f8454b0250dd54"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/ESM4_0040.png": {
+      "sha256": "218a3669556291bb66693d112fef61275b3ebb7dd0319955f35dc8b5d1c4bc16",
+      "bytes": 400699,
+      "git_blob_sha1": "54ffd3f7ba4b78ca930dce88331d4114c3464d80"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/ESM4_0065.png": {
+      "sha256": "f3e3c8b5cbefd1924cf5465f952b49940d1cd436f4eee8306384e0f864ef0ec2",
+      "bytes": 645367,
+      "git_blob_sha1": "de9c9355d1f2e361c8a3e64e39a5b8dbc7a5731b"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/base213/P01_65_referencia.npz": {
+      "sha256": "8faeb8bc0bf832afc0499e130948040272c8a473ade47307df849d836fa5dcff",
+      "bytes": 7817,
+      "git_blob_sha1": "44c8898c77c8b444ac5c9048b6437d4c8f726196"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/B1_C01_65.npz": {
+      "sha256": "cf298d90250fadc85f3021bc7b29407296324e261f640c23dace55ae8a7eccc9",
+      "bytes": 850997,
+      "git_blob_sha1": "bde596eb9059cf9c83566fa0fa34b4a982cc6038"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/B1_C01_68.npz": {
+      "sha256": "bbfdbbd19156dd34ea0174367abde2e5696f5aee22ef6e51bb991b46a0de176b",
+      "bytes": 851080,
+      "git_blob_sha1": "b2e6bab943fde451106d0caabb439f1f39d03f62"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/B1_C01_70.npz": {
+      "sha256": "39aebe1771ba0bd1e73f1632f06dba02d24c718d8540938aa947377549e4ba35",
+      "bytes": 851104,
+      "git_blob_sha1": "5bf614289286175520d614d2e666b80cf3e53ba2"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/FT_P01_antes.npz": {
+      "sha256": "93b189203858acd06aebf4286874ca202cb90305c7602ac79b4e7e75ac6328ab",
+      "bytes": 853186,
+      "git_blob_sha1": "85c16dbf292cd1eab8a0886c847e24757704298c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/FT_P01_depois.npz": {
+      "sha256": "4bc8dff09cb3b0e883e76d12a68a8ad9091853dc3aab23fb57cc11bc07d7a6a5",
+      "bytes": 872993,
+      "git_blob_sha1": "ed618065d370a618b4902cf798bac1e8c58e4bd3"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/SAM_C01_65.npz": {
+      "sha256": "f2c111de3be303e5377776fde4066cbbfa1190a21571d978380926653f676611",
+      "bytes": 4644240,
+      "git_blob_sha1": "cc2446606e7366a840921425094275bf450c042f"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/SAM_C01_68.npz": {
+      "sha256": "20d4c87d7882dc494f25fa6a8dfdf5c945418bb7769c49049919c551d02c567d",
+      "bytes": 4421226,
+      "git_blob_sha1": "c7a94b2841bafac56c03ecc32ba2f17ca6991781"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/execucao213/SAM_C01_70.npz": {
+      "sha256": "786a16a0218442fe92a6e608a56c00258b2699c0073dcff7e5d6c3d21096caa5",
+      "bytes": 4712502,
+      "git_blob_sha1": "acb2d113fe569fe8e1d46313e2dd35f4bd26b097"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/figuras_historicas/05_G01_DIAGNOSTICO_ESPACIAL.png": {
+      "sha256": "e8f2389190debb80850fc61eb7ae5159ca234c3635e363c5de45bf64b37c3d3a",
+      "bytes": 310867,
+      "git_blob_sha1": "2e2ddc5fbd2c3af5d0c1a2b8f56444c58256ff2b"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/figuras_historicas/A_REJEITADA_B_PROPOSTA_NA_CRIACAO.png": {
+      "sha256": "85129321809aaa9fba8c5f055696cf5b0d46e1f2d258b7a85a9a7511fd7f0d2a",
+      "bytes": 191003,
+      "git_blob_sha1": "5c1979671d721d152a5533322a3cf247311894a5"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/figuras_historicas/ESM1_68_69_forward_comparacao.png": {
+      "sha256": "9f081848ed318d5bb313250ce6092b0a483c304bc4d4d1234cbbd8f256603dc6",
+      "bytes": 739850,
+      "git_blob_sha1": "e9a1ac84a1830043f31e4d5adaba1f06da70d13d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/figuras_historicas/SENSIBILIDADE_noise1_forward.png": {
+      "sha256": "06c8a59714f2bbe0d374c5da8f1212a7ea10f117994e1875e3e8df4c0212f0a6",
+      "bytes": 656213,
+      "git_blob_sha1": "220c35d31a2a14f5632820cb3d691c068a74154b"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/figuras_historicas/SUCESSORA_E_ACRESCIMOS.png": {
+      "sha256": "9913c102ff569a4d9ac3e77038d487a8cb5f916b4a0f916a07210e3ef60109a2",
+      "bytes": 95999,
+      "git_blob_sha1": "859f86b0d1ac8e85d5993a783de6264ca330a0ea"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/referencias/C01_68_U1.npz": {
+      "sha256": "209534b842cd985d314dc00f0128fac048577cfcf66c60c8b4834483efdeccf7",
+      "bytes": 1730,
+      "git_blob_sha1": "a966a512022c7ba2e6b1d47cfe5f098955fd3f3a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/referencias/C01_68_V2.npz": {
+      "sha256": "4bc45cce22cd1bd527e86596ced6144b77c4090035a82b97cf313850d874afe7",
+      "bytes": 7852,
+      "git_blob_sha1": "b0423961dd2fe8454d7c85257764e9f9c2ca31c5"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/referencias/G01_40_SUPORTE.npz": {
+      "sha256": "d32fda88c0197dc765bff9a49e8c1d8b46117209641022cd3de92d0e86b8a4fc",
+      "bytes": 936,
+      "git_blob_sha1": "1de35abfac56fdfe8cec54cce04c7d5119e2ff3e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/B_translate_contrast_64_SEA_RAFT_forward.npz": {
+      "sha256": "de709d6b7c73f1d1947d7c492fb3256b591b1f86a5cf7b24d740ec16822fc015",
+      "bytes": 879221,
+      "git_blob_sha1": "b6d990432724ccf4e056e39ec47bd30b4e0439cb"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/B_translate_contrast_64_TVL1_forward.npz": {
+      "sha256": "d91be3e9dad0a19fd83efe23b5af303f8c20428b9ac800bd5feeb97ba8299e2f",
+      "bytes": 410687,
+      "git_blob_sha1": "5304632986b4184c4a17e96ea0edc9128dd2be61"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/B_translate_contrast_64_inputs.npz": {
+      "sha256": "7f9c5cde511f89c8729f9f976d0d1873a1769bd82b697e96ff7d6f457f443923",
+      "bytes": 142503,
+      "git_blob_sha1": "a7535149e4bfe8fab4e4e620ece44bbcc5152110"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/ESM1_68_69_SEA_RAFT_backward.npz": {
+      "sha256": "d70cfe3996b4e8bc07f58891c20df6f8e2fa64c9d554993f4e4ae4d2f05005ce",
+      "bytes": 5752462,
+      "git_blob_sha1": "618169e77796425ecd9ff062265ae1e4ed428051"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/ESM1_68_69_SEA_RAFT_forward.npz": {
+      "sha256": "3cf6962089594af8e5a6e7394a71fc1130829ddda687f1ad00c913bd5be3e9bf",
+      "bytes": 5721380,
+      "git_blob_sha1": "817073b5f3f3bf4f11b34d0232fbc0c99df49e78"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/ESM1_68_69_TVL1_backward.npz": {
+      "sha256": "220419d7d740699d007510409f8fa74df72d5c5e2e94f06d899abc188d285dbd",
+      "bytes": 2745357,
+      "git_blob_sha1": "7462a2aa8cd0e18ca6bf5daa7bbb374394768dee"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/dados/temporal/ESM1_68_69_TVL1_forward.npz": {
+      "sha256": "7777e7bb8b0d2bd1026bd341cf6d46722a5033ced024ea603edd1585bc56b011",
+      "bytes": 2745146,
+      "git_blob_sha1": "cb31cfcc5cdec0a35d1661374041cf23a77a2faf"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/01_panorama.png": {
+      "sha256": "a6a65a7ff8c71117e82cf21f0e306db23c2fa42e68e94f20394e02e6719aa845",
+      "bytes": 290246,
+      "git_blob_sha1": "a259d82a48766e2070b78203e4ad94645a516710"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/02_carga_diferenca.png": {
+      "sha256": "0f4ca7032cde79d0d55ee90742bcd65b2a95eade93b42f607fd45dc2feb5266f",
+      "bytes": 271322,
+      "git_blob_sha1": "793b0019f9bf5eba2c97b25cf06f82d54cb3cb86"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/03_g01_validade.png": {
+      "sha256": "4a17b4e59fc251d1d713b6f3b9d7344e7f16520e990728e8017857da4a5bb35c",
+      "bytes": 268128,
+      "git_blob_sha1": "d1499ed6d9ce35d17b0aca7fecac14266ae18afa"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/04_referencias_c01.png": {
+      "sha256": "02a1bcd94c4264e6a213bfdbfbb9811eb48f835665e282f916140e810f8ddd84",
+      "bytes": 110599,
+      "git_blob_sha1": "fb52c12346c56eb000d106ce9008270c90b0b03f"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/05_referencia_p01.png": {
+      "sha256": "39ad647c54cb5bae1287c0066dd79b417167d118f02def41c073e12c37580e1b",
+      "bytes": 106096,
+      "git_blob_sha1": "a8fae795af64883772ebbabd0cba22ae35c2497e"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/06_canais_reais.png": {
+      "sha256": "e56b6ae70e1fdff2bcd1d6e6e0cd2485948531fcb6229924132c1f810b52eb00",
+      "bytes": 461370,
+      "git_blob_sha1": "3d9dcb3872a3469cb52d3b943b88f44c6579f74c"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/07_arquitetura.png": {
+      "sha256": "5e138bb9fe53fdaa5aec3d8cc2bd9d20ce97d98c6073b20255a25d9ccf389ada",
+      "bytes": 60553,
+      "git_blob_sha1": "a2959b1a52bf7c110115bfdeb326723b9005d8b6"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/08_raw_selected_sam.png": {
+      "sha256": "a378c7caaa04fc17920af55295d33864aa6bd36e2dfdee76bf64f5f9614082f6",
+      "bytes": 127653,
+      "git_blob_sha1": "919536ba97299fe44606a66d42b9153ce325d488"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/09_papeis.png": {
+      "sha256": "8dadd584a34c565a9f83ba53034798d01d3734e519f4e23b462e037ba915a2c1",
+      "bytes": 42839,
+      "git_blob_sha1": "b4ba0954c28df965976ef6bd6289fd2b436cb6c6"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/10_curvas_reais.png": {
+      "sha256": "c69b1d9a6dd0332c1ea32589687dcd23cbffef33c660969dca3aa1454ff53ab8",
+      "bytes": 115515,
+      "git_blob_sha1": "fa74970f2e7dca5dec9f8a5b78f8373c33124a80"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/11_fcs_ganho_falha.png": {
+      "sha256": "1c360d6f2a0d5eaa640d6cb37b1c3240a37b734972c2ad57fb8c6f6e3e43d47e",
+      "bytes": 49170,
+      "git_blob_sha1": "bbf64ba4c2f3d0a89945bd996e85d6a22c128eb4"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/12_fcs_imagem_dificil.png": {
+      "sha256": "adf35aa252c317a351913b57a949daea1886fd651ebbad46f1886a0cb9cf0f17",
+      "bytes": 92851,
+      "git_blob_sha1": "c4e7e87670b6abcfc75ffd9e95d40af888e4eeb9"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/13_ajuste_didatico.png": {
+      "sha256": "76efeb6602fa55749db8399167f74c006ce512e4b499428afdcc0dc951c1bc10",
+      "bytes": 134132,
+      "git_blob_sha1": "3f656f985b10db100a82ff7a9bfabfd9595cfb1d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/14_sequencia_c01.png": {
+      "sha256": "4ae7e7e04ed62c71c67b10c461f4bc7d18760481ae226818041827069c5411f8",
+      "bytes": 412310,
+      "git_blob_sha1": "b966444cdbc88ca4155df72e92569d2ff3fe7221"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/15_controle_artificial.png": {
+      "sha256": "80c3b5abb58d3bc576ab0a8204df82e75df7fde80bcffdfac08783ad3d4c41d6",
+      "bytes": 114925,
+      "git_blob_sha1": "f5c28c69ee760c3876f07ab27839d8f0c13de770"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/16_intervalos_escala_comum.png": {
+      "sha256": "7a948967249ba13486f06de5d18064716b97ab8d5923527973d508d54fde7a6f",
+      "bytes": 34238,
+      "git_blob_sha1": "370ab10e8fc03afab96969e0661ddba67e954145"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/17_limites_humanos_ja_aceitos.png": {
+      "sha256": "dbda4b0de5cecd6a38dd098994e9afa2cea47d7462ff55d579485349ebef5001",
+      "bytes": 192429,
+      "git_blob_sha1": "8456aadf05996abb62a2c4b71803d1013fd4223a"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/figuras/18_contagens_suporte_nominal.png": {
+      "sha256": "c8d061cc3c0153b2453ba64f5feb623ffc9778011366bef268649a402b9a3418",
+      "bytes": 196009,
+      "git_blob_sha1": "8d87a28a0e6550ca880ab6578f6ae0aed9d89b7d"
+    },
+    "studies/study5/experimentacao_v2_publica_anon1/registros/INSPECAO_TABELAS_V2.png": {
+      "sha256": "549f5e8e90c596348cbad3f588cb6bdb7502bdae2972d484583810800183c87f",
+      "bytes": 309888,
+      "git_blob_sha1": "fc7a4c01b83bd58f2ab67243b7e3959ec128eeb1"
+    }
+  },
+  "release_tag": "study5-214-v2-publica-anon1-20261202",
+  "release_assets": {
+    "LEIA_ME_PUBLICO.md": {
+      "sha256": "eb9e50ec3aadb4b99760318ecbe035a6953032a1192f9fe2bf7b8e6d37f325b1",
+      "bytes": 2432
+    },
+    "MANIFESTO_DERIVACAO_PUBLICA.json": {
+      "sha256": "cfbca7e2f2640e1ebc2b8bc0aaadde6e73b477033afc6a3d45632ef90152a814",
+      "bytes": 16017
+    },
+    "MANIFESTO_ENTREGA_V2.json": {
+      "sha256": "fe83f19aa1f6d0b0370aef7e33ac0d0fda597404a699620270a7325027ab00bb",
+      "bytes": 45500
+    },
+    "MANIFESTO_ENTREGA_V2.sha256": {
+      "sha256": "b29388463e77cb594556c963fa6e3b98a8ee64ed3accb58e999c288b67e6e2dc",
+      "bytes": 92
+    },
+    "SHA256SUMS_PUBLICACAO.txt": {
+      "sha256": "2d24b56251f612abdcc72b19914f1d0b6204a8be567349e3818b134f2f9d1250",
+      "bytes": 609
+    },
+    "Study5_214_Pacote_Portatil_v2_publica_anon1.zip": {
+      "sha256": "32faf45bcb2a30714df8f1308ed3d3fe33a1bbc5be672bd187584f611d42c2f9",
+      "bytes": 59184624
+    },
+    "Study5_Experimentacao_Trilha3_2_1_4_v2_publica_anon1.ipynb": {
+      "sha256": "1851e6e7f043b197b3f280d5785865945538ba8773a557c95d1c5def0a9866de",
+      "bytes": 5555743
+    }
+  },
+  "distribution": "Public anonymized editorial derivation. Original artifacts and private alias map remain local. No new scientific execution or optional weights."
+}

@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "phase": "PREPARACAO_V2_IO_OPCIONAL",
+  "utc": "2026-12-02T18:59:27.073532+00:00",
+  "validation_mode": "local existing CPU environment; fresh subprocess; no Jupyter kernel or clean install",
+  "archive": "local-anon://p-aa07a10974e15f04be720f0d",
+  "archive_sha256": "54bdafe714ee5f06d2ead01455a2e0f8e6cfea8a04fac8106365e99de4d6c7a4",
+  "archive_bytes": 1983463,
+  "members": {
+    "pesos_opcionais/B1_historica.pt": {
+      "sha256": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b",
+      "bytes": 2169833
+    },
+    "pesos_opcionais/LEIA_ME_PESOS_OPCIONAIS_V2.md": {
+      "sha256": "e4116eb0751a183186f16d7f6c7cf3721d14f5f0305e3797e302fd0fa2368a49",
+      "bytes": 1916
+    },
+    "pesos_opcionais/MANIFESTO_PESOS_OPCIONAIS_V2.json": {
+      "sha256": "b35ae75bd1495db781988b537406d1c4bcf6e9fcc868684b33399e654713162e",
+      "bytes": 2103
+    }
+  },
+  "staging_directory": "/tmp/study5_214_pesos_v2_preparacao_6v4w2ayz",
+  "extraction_directory": "/tmp/study5_214_pesos_v2_extraido_008_a3f_",
+  "all_members_extracted_hash_equal": true,
+  "checkpoint_count_in_archive": 1,
+  "sidecar_safe_code": {
+    "verificar_io_estrito.py": "04fa78d6b12f9a5d19d2cc7aa6839c0bb26a766cdea65d29b76b2de94ee83ff6",
+    "core_historico.py": "f191616d4a0748be80633854b80ff06713e6793170cedd6fe6b81546bf25d369"
+  },
+  "command": [
+    "local-anon://p-73e17cf5821b82396fb02388",
+    "-B",
+    "local-anon://p-ed75e95cba68de9d1e6b2c66",
+    "--script",
+    "/tmp/study5_214_pesos_v2_extraido_008_a3f_/codigo_de_auditoria/verificar_io_estrito.py",
+    "--checkpoint",
+    "/tmp/study5_214_pesos_v2_extraido_008_a3f_/pesos_opcionais/B1_historica.pt",
+    "--core-source",
+    "/tmp/study5_214_pesos_v2_extraido_008_a3f_/codigo_de_auditoria/core_historico.py",
+    "--output-dir",
+    "local-anon://p-d81285e0be8c0e5b7d0b721c",
+    "--audit-receipt",
+    "local-anon://p-32a4df9f47e1c9428c90c00a"
+  ],
+  "working_directory": "/tmp/study5_214_pesos_v2_extraido_008_a3f_",
+  "exit_code": 0,
+  "preserved_sources_sha256_before": {
+    "TRILHA3_214_EXPERIMENTACAO_STUDY5_20261202_103507/pesos_opcionais/B1_historica.pt": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b",
+    "TRILHA3_214_REVISAO_V2_20261202_155520/auditoria/modelo_io/verificar_io_estrito.py": "04fa78d6b12f9a5d19d2cc7aa6839c0bb26a766cdea65d29b76b2de94ee83ff6",
+    "TRILHA3_214_REVISAO_V2_20261202_155520/auditoria/modelo_io/core_historico.py": "f191616d4a0748be80633854b80ff06713e6793170cedd6fe6b81546bf25d369"
+  },
+  "preserved_sources_sha256_after": {
+    "TRILHA3_214_EXPERIMENTACAO_STUDY5_20261202_103507/pesos_opcionais/B1_historica.pt": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b",
+    "TRILHA3_214_REVISAO_V2_20261202_155520/auditoria/modelo_io/verificar_io_estrito.py": "04fa78d6b12f9a5d19d2cc7aa6839c0bb26a766cdea65d29b76b2de94ee83ff6",
+    "TRILHA3_214_REVISAO_V2_20261202_155520/auditoria/modelo_io/core_historico.py": "f191616d4a0748be80633854b80ff06713e6793170cedd6fe6b81546bf25d369"
+  },
+  "preserved_sources_unchanged": true,
+  "strict_receipt": "execucao_preparacao/RECIBO_IO_ESTRITO.json",
+  "observed_counters_receipt": "RECIBO_CONTADORES_OBSERVADOS.json",
+  "tensor_count": 64,
+  "parameter_elements": 537201,
+  "neural_forwards": 0,
+  "backwards": 0,
+  "optimizer_steps": 0,
+  "notebook_execution_claimed": false,
+  "output_equivalence_claimed": false
+}

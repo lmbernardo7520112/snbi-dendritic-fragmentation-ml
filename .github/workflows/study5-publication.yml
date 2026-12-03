@@ -1,0 +1,33 @@
+name: study5-publication-custody
+
+on:
+  push:
+    paths:
+      - 'studies/study5/**'
+      - 'configs/publication/study5-v2.json'
+      - '.github/workflows/study5-publication.yml'
+  pull_request:
+    paths:
+      - 'studies/study5/**'
+      - 'configs/publication/study5-v2.json'
+      - '.github/workflows/study5-publication.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  frozen-publication:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Preserve the original tracked-data guard
+        run: python3 -B scripts/check_repository_data.py
+      - name: Synthetic publication custody contracts
+        run: python3 -B -m unittest discover -s studies/study5/tests -v
+      - name: Verify exact frozen text sources and provenance
+        run: python3 -B studies/study5/verificar_publicacao.py

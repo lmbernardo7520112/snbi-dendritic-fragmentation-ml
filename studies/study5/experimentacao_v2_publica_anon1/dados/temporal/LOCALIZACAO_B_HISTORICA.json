@@ -1,0 +1,61 @@
+{
+  "type": "AI_VISUAL_LOCALIZATION_PROPOSAL",
+  "version": "V003_STATUS_UPDATE_ONLY",
+  "author": "assistente de IA",
+  "human_location_confirmed": true,
+  "case": "C01",
+  "native_frame": 65,
+  "cvat_index": 1,
+  "source_png": "cvat/originais_verificados/C01_ESM1_0065.png",
+  "source_png_sha256": "751fb0581c286bf2abe40cfe057206fa9a03c30ca85fb7291a2dd396a33d302b",
+  "crop_box_half_open": [
+    970,
+    630,
+    1160,
+    850
+  ],
+  "source_user_statement": "revisao_assistida/received_statements/C01_REJEICAO_A_20261129_182926/MENSAGEM_HUMANA_LITERAL.txt",
+  "A": {
+    "label": "proposta IA rejeitada pelo avaliador",
+    "decision": "HUMAN_REJECTED",
+    "geometry_ai_only": {
+      "center": [
+        1046,
+        765
+      ],
+      "width": 108,
+      "height": 46,
+      "angle_degrees": -43
+    },
+    "prior_proposal_image": "revisao_assistida/propostas_ia/C01_BRACO_INFERIOR_V001/PROPOSTA_IA_BRACO_INFERIOR.png",
+    "prior_proposal_image_sha256": "dee24a482ba64df3e6d55ab6111af70c21fc7e92a9387ff379434cd8205fdb8a"
+  },
+  "B": {
+    "label": "localização aproximada confirmada pelo avaliador; guia original IA",
+    "decision": "HUMAN_CONFIRMED_APPROXIMATE_LOCATION",
+    "geometry_ai_only": {
+      "center": [
+        1040,
+        798
+      ],
+      "width": 84,
+      "height": 16,
+      "angle_degrees": -35
+    },
+    "relation_proposed_by_ai": "next arm below A on same apparent trunk; positive native y direction",
+    "not_enlargement_of_A": true
+  },
+  "coordinates_are_technical_drawing_only_not_human_measurement": true,
+  "human_precise_point": null,
+  "prior_proposal_preserved": true,
+  "mask_created": false,
+  "point_created": false,
+  "target_identity_changed": false,
+  "prompts_changed": false,
+  "cvat_annotation_written": false,
+  "image": "revisao_assistida/propostas_ia/C01_BRACO_INFERIOR_V002/COMPARACAO_A_REJEITADA_B_PENDENTE.png",
+  "image_sha256": "85129321809aaa9fba8c5f055696cf5b0d46e1f2d258b7a85a9a7511fd7f0d2a",
+  "human_confirmation_scope": "Localização aproximada de B na imagem65 mostrada, originalmente proposta pela IA. Não confirma geometria de pertencimento, instante, correspondência ou transporte.",
+  "confirmation_message": "revisao_assistida/received_statements/C01_CONFIRMACAO_B_20261129_183655/MENSAGEM_HUMANA.txt",
+  "confirmation_provenance": "revisao_assistida/received_statements/C01_CONFIRMACAO_B_20261129_183655/PROVENIENCIA.json"
+}

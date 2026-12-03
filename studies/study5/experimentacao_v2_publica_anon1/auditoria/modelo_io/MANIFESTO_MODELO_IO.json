@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "files": {
+    "EVIDENCIAS_MODELO_PERDA.json": {
+      "bytes": 36964,
+      "sha256": "c8c72f87bb67fc00a33e54bc5b1d0f61c97bccca69c9a5e7199dee11ca3a54a5"
+    },
+    "LEIA_ME_MODELO_IO.md": {
+      "bytes": 10272,
+      "sha256": "ebc1ed8b137dff68182928c77804cc4c5fae4a836fa30e180a47b91512bbfd72"
+    },
+    "core_historico.py": {
+      "bytes": 4415,
+      "sha256": "f191616d4a0748be80633854b80ff06713e6793170cedd6fe6b81546bf25d369"
+    },
+    "extrair_evidencias.py": {
+      "bytes": 6941,
+      "sha256": "0e3f1312cce1c85cc547a380282cc9f663a546bfca935c24852c7f47a31a5794"
+    },
+    "verificacao_executada/B1_copia_derivada.pt": {
+      "bytes": 2169187,
+      "sha256": "db0b493a8b78575411001e75e2e14aef80451139928849cc5c543b6758ddd900"
+    },
+    "verificacao_executada/RECIBO_IO_ESTRITO.json": {
+      "bytes": 14922,
+      "sha256": "4426e432b5c60efdae5f6119ef5ecef5ec5c8e2a4dff2ab75fbbdc7ca6c4d245"
+    },
+    "verificar_io_estrito.py": {
+      "bytes": 7431,
+      "sha256": "04fa78d6b12f9a5d19d2cc7aa6839c0bb26a766cdea65d29b76b2de94ee83ff6"
+    }
+  },
+  "only_writes": "auditoria/modelo_io",
+  "neural_forwards": 0,
+  "backwards": 0,
+  "optimizer_steps": 0
+}

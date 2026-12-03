@@ -1,0 +1,377 @@
+{
+  "status": "COMPLETED",
+  "fingerprint": "40658280641a437af67d75a8f26468f6eba27ed6f47c4cdcf205471e9e99ea34",
+  "case": {
+    "id": "P01",
+    "acquisition": "ESM4",
+    "start": 65,
+    "end": 110,
+    "anchor": 80,
+    "role": "VALIDATION_INTERNAL",
+    "group": "ESM4_ORIGIN_NETWORK",
+    "kind": "hanging_body_contact_ambiguous",
+    "box": [
+      902,
+      432,
+      953,
+      529
+    ],
+    "points": [
+      [
+        928,
+        490
+      ],
+      [
+        975,
+        510
+      ],
+      [
+        899,
+        480
+      ]
+    ],
+    "labels": [
+      1,
+      0,
+      0
+    ],
+    "reason": "Visible hanging body within channel; projection contacts/overlap retained; no premise of detachment or crossing."
+  },
+  "arm": "A1",
+  "benchmark": false,
+  "outputs": [
+    {
+      "index": 80,
+      "file": "0080.npz",
+      "sha256": "0e057d99ec79f8566673d79a8b50b8d036e37a1747a77d2efce11a29d66bdfce",
+      "mask_pixels": 2393,
+      "elapsed_seconds": 2.322050634000334
+    },
+    {
+      "index": 81,
+      "file": "0081.npz",
+      "sha256": "2e6f42ee069fcaae932ccfe45f9438241ed2fdfd0ea92a05745b085443520e31",
+      "mask_pixels": 2539,
+      "elapsed_seconds": 3.8231167890007782
+    },
+    {
+      "index": 82,
+      "file": "0082.npz",
+      "sha256": "217169f58ab8d126875e9167e12d447514626ae2d5ecffb702f8f8d5be638ac8",
+      "mask_pixels": 2585,
+      "elapsed_seconds": 5.525312775000202
+    },
+    {
+      "index": 83,
+      "file": "0083.npz",
+      "sha256": "7fc917868239e70e5cb7b0979edf881ea8b2876393000ebfbee5b50dd5cba16a",
+      "mask_pixels": 2621,
+      "elapsed_seconds": 7.394553142999939
+    },
+    {
+      "index": 84,
+      "file": "0084.npz",
+      "sha256": "79344237fd1fe7aef06f25d35301e122ff7ca657b21b45d05356dd8adf161c2b",
+      "mask_pixels": 2618,
+      "elapsed_seconds": 9.416222937001294
+    },
+    {
+      "index": 85,
+      "file": "0085.npz",
+      "sha256": "a1bb0b10f977c7a129447ea48d5aba8eda1d7d5c008dcacafffd07d7ba7c5333",
+      "mask_pixels": 2614,
+      "elapsed_seconds": 11.666190771000402
+    },
+    {
+      "index": 86,
+      "file": "0086.npz",
+      "sha256": "2351537eb31c445413535a6c4ea27c2c11d4f2a4eb7fa2ad968ea4de7a5c6e2a",
+      "mask_pixels": 2628,
+      "elapsed_seconds": 14.086897623998084
+    },
+    {
+      "index": 87,
+      "file": "0087.npz",
+      "sha256": "9ec1b62abb703bf066d2d326cb6687303d41d01ccc614cd8b239c6fdf48da6d1",
+      "mask_pixels": 2639,
+      "elapsed_seconds": 16.631284808998316
+    },
+    {
+      "index": 88,
+      "file": "0088.npz",
+      "sha256": "f5d9717c18ce54a15f81eba40555d1e2f374f3ecfebd0a3715bf57247f80d4d7",
+      "mask_pixels": 2665,
+      "elapsed_seconds": 19.16006924300018
+    },
+    {
+      "index": 89,
+      "file": "0089.npz",
+      "sha256": "dc79bd568d9338b76799fe55dd6ad4c20facf47db675e0854e28e6d19829c390",
+      "mask_pixels": 2673,
+      "elapsed_seconds": 21.674828453000373
+    },
+    {
+      "index": 90,
+      "file": "0090.npz",
+      "sha256": "60fa653eb5336779d2c6f701c3dea931d922bbdee8a5865824682965ba4a8e99",
+      "mask_pixels": 2688,
+      "elapsed_seconds": 24.245090332999098
+    },
+    {
+      "index": 91,
+      "file": "0091.npz",
+      "sha256": "7b725949ea7ff3a47ff538454aab92bb1178098fd8a8a2d5ad6b8ad743c6e6d2",
+      "mask_pixels": 2698,
+      "elapsed_seconds": 26.763885984000808
+    },
+    {
+      "index": 92,
+      "file": "0092.npz",
+      "sha256": "1521617c9a7cbea20e70b42bbbc0e409b51052d0f4abd8572e49285f79f4ab7d",
+      "mask_pixels": 2725,
+      "elapsed_seconds": 29.357947448999766
+    },
+    {
+      "index": 93,
+      "file": "0093.npz",
+      "sha256": "5dd1239578e9a085e21bbdca3a902e0bb1e8f0f11a8c6e54c93774b917e8e075",
+      "mask_pixels": 2785,
+      "elapsed_seconds": 31.88599755500036
+    },
+    {
+      "index": 94,
+      "file": "0094.npz",
+      "sha256": "ce7a92bfb0ac9ed5c0c0a13cda4afbac9c7be582e78fcc32a79880c97f9c908b",
+      "mask_pixels": 2789,
+      "elapsed_seconds": 34.42693114999929
+    },
+    {
+      "index": 95,
+      "file": "0095.npz",
+      "sha256": "ce7de5eeefec8260f2bb386e8a79d1814b7b0392d1104bc669cbd337d7efe2c3",
+      "mask_pixels": 2795,
+      "elapsed_seconds": 37.026732730999356
+    },
+    {
+      "index": 96,
+      "file": "0096.npz",
+      "sha256": "56d574c1eca492a5fede534d6313729e855ff802b91da835400b3a20a1293229",
+      "mask_pixels": 2824,
+      "elapsed_seconds": 39.61447100999794
+    },
+    {
+      "index": 97,
+      "file": "0097.npz",
+      "sha256": "28a34b3a8ce6e03f6e02665b19b1aed3a011ea9dd9079eb36e0933e5854fe224",
+      "mask_pixels": 2828,
+      "elapsed_seconds": 42.13620486999935
+    },
+    {
+      "index": 98,
+      "file": "0098.npz",
+      "sha256": "13654fe9fd337c68e5830864e2288f94ed798a2c4eb3ad3466d2496ac456ba07",
+      "mask_pixels": 2848,
+      "elapsed_seconds": 44.61798719899889
+    },
+    {
+      "index": 99,
+      "file": "0099.npz",
+      "sha256": "0698add8e22391822551766873f4fa3872c6d11e703b2e75205427678775a156",
+      "mask_pixels": 2848,
+      "elapsed_seconds": 47.103407845999754
+    },
+    {
+      "index": 100,
+      "file": "0100.npz",
+      "sha256": "1ded7fe9552d907ff10e287016004383b320cb13bfd8229dd23fd7824af72811",
+      "mask_pixels": 2853,
+      "elapsed_seconds": 49.58147896199807
+    },
+    {
+      "index": 101,
+      "file": "0101.npz",
+      "sha256": "be6f7040dc46de08f5a8464824e8a174d0a068a43aea9704712702f9934dfe55",
+      "mask_pixels": 2870,
+      "elapsed_seconds": 52.09393805199943
+    },
+    {
+      "index": 102,
+      "file": "0102.npz",
+      "sha256": "b6a68a22187f50df08866151618a66d6b6153f25cf1f42c6e7ca79228351a699",
+      "mask_pixels": 2912,
+      "elapsed_seconds": 54.65484826800093
+    },
+    {
+      "index": 103,
+      "file": "0103.npz",
+      "sha256": "f755858c93c02c5bdacb5e4b320151b74af292adf33678998d546a9bc3514989",
+      "mask_pixels": 2934,
+      "elapsed_seconds": 57.19293000000107
+    },
+    {
+      "index": 104,
+      "file": "0104.npz",
+      "sha256": "3e4e2ef8647029f77bee38a04edda8cd1ecfaf763d55fd4617c703fe4c6c5962",
+      "mask_pixels": 2945,
+      "elapsed_seconds": 59.767399541000486
+    },
+    {
+      "index": 105,
+      "file": "0105.npz",
+      "sha256": "3a661280fbd80fa3773879eff50f0a8f5c7b0cb822e165d5b517a3e7c42fee57",
+      "mask_pixels": 2950,
+      "elapsed_seconds": 62.32841227699828
+    },
+    {
+      "index": 106,
+      "file": "0106.npz",
+      "sha256": "861a98cf44480627662ead59f695b64a3d774fc49bce2adb62d04a4b8eacdb2a",
+      "mask_pixels": 2990,
+      "elapsed_seconds": 64.85641096700056
+    },
+    {
+      "index": 107,
+      "file": "0107.npz",
+      "sha256": "556fb5a53db66987c22500bcfd2d40f3591ef6c72b25b51c0b6701084c0db430",
+      "mask_pixels": 3023,
+      "elapsed_seconds": 67.39512657999876
+    },
+    {
+      "index": 108,
+      "file": "0108.npz",
+      "sha256": "04a39675a8de26f3e85765f5c4053016fc888d1ebbb977915cc7b0f53fad1884",
+      "mask_pixels": 3055,
+      "elapsed_seconds": 69.93910233800125
+    },
+    {
+      "index": 109,
+      "file": "0109.npz",
+      "sha256": "4157e8f5598cbab3dc153f23962d94303467501a59b8745b65371e7f87216dd8",
+      "mask_pixels": 3082,
+      "elapsed_seconds": 72.4292685190012
+    },
+    {
+      "index": 110,
+      "file": "0110.npz",
+      "sha256": "625d4fff05db40f7081568c569606d94292c4ea3f89d7bf7bb00e96589f56951",
+      "mask_pixels": 3077,
+      "elapsed_seconds": 74.97163170899876
+    },
+    {
+      "index": 79,
+      "file": "0079.npz",
+      "sha256": "5ebed47c222ec783ae1b676a5300a8abfdaf1f547f973fdf5a6861c653b1d7fd",
+      "mask_pixels": 2567,
+      "elapsed_seconds": 77.41785976000028
+    },
+    {
+      "index": 78,
+      "file": "0078.npz",
+      "sha256": "be2d3d8b4e9b7baaedef7342f72fd1b90d41a9fc9a8860df706bd59f2882fad5",
+      "mask_pixels": 2576,
+      "elapsed_seconds": 79.82404757100085
+    },
+    {
+      "index": 77,
+      "file": "0077.npz",
+      "sha256": "e86188168853d22789a6d3dbb4b28aef07147ef0eec577e34270485584e0aacb",
+      "mask_pixels": 2586,
+      "elapsed_seconds": 82.240095500998
+    },
+    {
+      "index": 76,
+      "file": "0076.npz",
+      "sha256": "f6e0fe82478559dc26847efbca9e619919246a810f07e03c1927ec0b8c05aecf",
+      "mask_pixels": 2595,
+      "elapsed_seconds": 84.63237017899883
+    },
+    {
+      "index": 75,
+      "file": "0075.npz",
+      "sha256": "b4f7f228e0c12eb98c5fa7049ad3c12b3e6cb834020badab40695e28067991ad",
+      "mask_pixels": 2574,
+      "elapsed_seconds": 87.04123020800034
+    },
+    {
+      "index": 74,
+      "file": "0074.npz",
+      "sha256": "2bca0d75adb9d4868c9488e071ba5134fea0a7f0b3daa8dbb944d60697c81b74",
+      "mask_pixels": 2595,
+      "elapsed_seconds": 89.46511823900073
+    },
+    {
+      "index": 73,
+      "file": "0073.npz",
+      "sha256": "37d986bf91ca46a228172a3e5202eda4526ed1526ab6eb8a846fa9ad72e33387",
+      "mask_pixels": 2573,
+      "elapsed_seconds": 92.06643281300057
+    },
+    {
+      "index": 72,
+      "file": "0072.npz",
+      "sha256": "9a05e620024cb3686d79e6d517b7151ddc0f06a210f7162f044a5eb98bc7a21d",
+      "mask_pixels": 2573,
+      "elapsed_seconds": 94.63466966600026
+    },
+    {
+      "index": 71,
+      "file": "0071.npz",
+      "sha256": "aea5694d8ead604e6a8615ee4b6a17c1dc8b85df324fef989491be677f4624e2",
+      "mask_pixels": 2560,
+      "elapsed_seconds": 97.20825815200078
+    },
+    {
+      "index": 70,
+      "file": "0070.npz",
+      "sha256": "ae09ad1cf2eb7e0cb846407d659b3fb959d97d86472ec8e51caa0ea50db1bc12",
+      "mask_pixels": 2568,
+      "elapsed_seconds": 99.82268939099959
+    },
+    {
+      "index": 69,
+      "file": "0069.npz",
+      "sha256": "3a56d2880d5300ce32fe72ff28222980b7a8107ec907bac951a8f56e296bbdb6",
+      "mask_pixels": 2572,
+      "elapsed_seconds": 102.36685841299914
+    },
+    {
+      "index": 68,
+      "file": "0068.npz",
+      "sha256": "78bea709121d931420c3510d2de87e64ee5f70e425a31c29ce81ebbf33cefeb4",
+      "mask_pixels": 2559,
+      "elapsed_seconds": 104.93094780200045
+    },
+    {
+      "index": 67,
+      "file": "0067.npz",
+      "sha256": "5cd3308e790b381e997c2931da21232f7e84118b870d0022b9d945009625fbe8",
+      "mask_pixels": 2520,
+      "elapsed_seconds": 107.50829325700033
+    },
+    {
+      "index": 66,
+      "file": "0066.npz",
+      "sha256": "b4c0baf0c1faba4a996ba59189f8ac3ec87f3434d6230512db7b9be11cf4c20a",
+      "mask_pixels": 2516,
+      "elapsed_seconds": 110.07690985299996
+    },
+    {
+      "index": 65,
+      "file": "0065.npz",
+      "sha256": "b59b7dbb7c3e5bca91769f45b3cfef8a111550d78877dee7c7dd882261cf28b7",
+      "mask_pixels": 2505,
+      "elapsed_seconds": 112.80479550399832
+    }
+  ],
+  "corrections": [],
+  "human_confirmation": null,
+  "model": "SAM2.1 tiny official",
+  "code_commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+  "parameter_count": 38962498,
+  "build_seconds": 0.3161204200005159,
+  "wall_seconds": 112.86698103999879,
+  "frames": 46,
+  "reuse_from": "P01_A0",
+  "new_inference": false,
+  "assistance": "AI visual review on declared frames, zero mask edits; A1 equals A0, not an independent replicate"
+}

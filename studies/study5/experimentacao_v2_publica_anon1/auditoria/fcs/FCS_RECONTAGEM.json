@@ -1,0 +1,1515 @@
+{
+  "rows": [
+    {
+      "arm": "B1",
+      "group": "F",
+      "frame": 65,
+      "product": "raw",
+      "source_path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/insumos/predicoes_congeladas/B1/65.npz",
+      "positive_eligible": 1180,
+      "positive_recovered": 669,
+      "positive_recovery": 0.5669491525423729,
+      "negative_eligible": 65,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": 0.0,
+      "unknown_predicted": 7771,
+      "unknown_eligible": 236899,
+      "valid_pixels": 238144,
+      "touches_context_edge": true
+    },
+    {
+      "arm": "B1",
+      "group": "F",
+      "frame": 65,
+      "product": "selected",
+      "source_path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/insumos/predicoes_congeladas/B1/65.npz",
+      "positive_eligible": 1180,
+      "positive_recovered": 669,
+      "positive_recovery": 0.5669491525423729,
+      "negative_eligible": 65,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": 0.0,
+      "unknown_predicted": 2455,
+      "unknown_eligible": 236899,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B1",
+      "group": "C",
+      "frame": 65,
+      "product": "raw",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B1_C/PRED_65.npz",
+      "positive_eligible": 1180,
+      "positive_recovered": 344,
+      "positive_recovery": 0.29152542372881357,
+      "negative_eligible": 65,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": 0.0,
+      "unknown_predicted": 122530,
+      "unknown_eligible": 236899,
+      "valid_pixels": 238144,
+      "touches_context_edge": true
+    },
+    {
+      "arm": "B1",
+      "group": "C",
+      "frame": 65,
+      "product": "selected",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B1_C/PRED_65.npz",
+      "positive_eligible": 1180,
+      "positive_recovered": 0,
+      "positive_recovery": 0.0,
+      "negative_eligible": 65,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": 0.0,
+      "unknown_predicted": 0,
+      "unknown_eligible": 236899,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B1",
+      "group": "S",
+      "frame": 65,
+      "product": "raw",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B1_S/PRED_65.npz",
+      "positive_eligible": 1180,
+      "positive_recovered": 1180,
+      "positive_recovery": 1.0,
+      "negative_eligible": 65,
+      "predicted_on_directed_negative": 65,
+      "directed_negative_fraction": 1.0,
+      "unknown_predicted": 111705,
+      "unknown_eligible": 236899,
+      "valid_pixels": 238144,
+      "touches_context_edge": true
+    },
+    {
+      "arm": "B1",
+      "group": "S",
+      "frame": 65,
+      "product": "selected",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B1_S/PRED_65.npz",
+      "positive_eligible": 1180,
+      "positive_recovered": 1180,
+      "positive_recovery": 1.0,
+      "negative_eligible": 65,
+      "predicted_on_directed_negative": 65,
+      "directed_negative_fraction": 1.0,
+      "unknown_predicted": 78697,
+      "unknown_eligible": 236899,
+      "valid_pixels": 238144,
+      "touches_context_edge": true
+    },
+    {
+      "arm": "B2",
+      "group": "F",
+      "frame": 65,
+      "product": "raw",
+      "source_path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/insumos/predicoes_congeladas/B2/65.npz",
+      "positive_eligible": 1180,
+      "positive_recovered": 681,
+      "positive_recovery": 0.5771186440677966,
+      "negative_eligible": 65,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": 0.0,
+      "unknown_predicted": 3122,
+      "unknown_eligible": 236899,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B2",
+      "group": "F",
+      "frame": 65,
+      "product": "selected",
+      "source_path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/insumos/predicoes_congeladas/B2/65.npz",
+      "positive_eligible": 1180,
+      "positive_recovered": 681,
+      "positive_recovery": 0.5771186440677966,
+      "negative_eligible": 65,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": 0.0,
+      "unknown_predicted": 1378,
+      "unknown_eligible": 236899,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B2",
+      "group": "C",
+      "frame": 65,
+      "product": "raw",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B2_C/PRED_65.npz",
+      "positive_eligible": 1180,
+      "positive_recovered": 559,
+      "positive_recovery": 0.47372881355932206,
+      "negative_eligible": 65,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": 0.0,
+      "unknown_predicted": 38743,
+      "unknown_eligible": 236899,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B2",
+      "group": "C",
+      "frame": 65,
+      "product": "selected",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B2_C/PRED_65.npz",
+      "positive_eligible": 1180,
+      "positive_recovered": 559,
+      "positive_recovery": 0.47372881355932206,
+      "negative_eligible": 65,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": 0.0,
+      "unknown_predicted": 615,
+      "unknown_eligible": 236899,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B2",
+      "group": "S",
+      "frame": 65,
+      "product": "raw",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B2_S/PRED_65.npz",
+      "positive_eligible": 1180,
+      "positive_recovered": 1180,
+      "positive_recovery": 1.0,
+      "negative_eligible": 65,
+      "predicted_on_directed_negative": 65,
+      "directed_negative_fraction": 1.0,
+      "unknown_predicted": 27327,
+      "unknown_eligible": 236899,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B2",
+      "group": "S",
+      "frame": 65,
+      "product": "selected",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B2_S/PRED_65.npz",
+      "positive_eligible": 1180,
+      "positive_recovered": 1180,
+      "positive_recovery": 1.0,
+      "negative_eligible": 65,
+      "predicted_on_directed_negative": 65,
+      "directed_negative_fraction": 1.0,
+      "unknown_predicted": 5070,
+      "unknown_eligible": 236899,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B1",
+      "group": "F",
+      "frame": 66,
+      "product": "raw",
+      "source_path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/insumos/predicoes_congeladas/B1/66.npz",
+      "positive_eligible": 1507,
+      "positive_recovered": 710,
+      "positive_recovery": 0.47113470471134705,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 7606,
+      "unknown_eligible": 236637,
+      "valid_pixels": 238144,
+      "touches_context_edge": true
+    },
+    {
+      "arm": "B1",
+      "group": "F",
+      "frame": 66,
+      "product": "selected",
+      "source_path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/insumos/predicoes_congeladas/B1/66.npz",
+      "positive_eligible": 1507,
+      "positive_recovered": 710,
+      "positive_recovery": 0.47113470471134705,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 2385,
+      "unknown_eligible": 236637,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B1",
+      "group": "C",
+      "frame": 66,
+      "product": "raw",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B1_C/PRED_66.npz",
+      "positive_eligible": 1507,
+      "positive_recovered": 430,
+      "positive_recovery": 0.285335102853351,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 121710,
+      "unknown_eligible": 236637,
+      "valid_pixels": 238144,
+      "touches_context_edge": true
+    },
+    {
+      "arm": "B1",
+      "group": "C",
+      "frame": 66,
+      "product": "selected",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B1_C/PRED_66.npz",
+      "positive_eligible": 1507,
+      "positive_recovered": 0,
+      "positive_recovery": 0.0,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 0,
+      "unknown_eligible": 236637,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B1",
+      "group": "S",
+      "frame": 66,
+      "product": "raw",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B1_S/PRED_66.npz",
+      "positive_eligible": 1507,
+      "positive_recovered": 1507,
+      "positive_recovery": 1.0,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 113936,
+      "unknown_eligible": 236637,
+      "valid_pixels": 238144,
+      "touches_context_edge": true
+    },
+    {
+      "arm": "B1",
+      "group": "S",
+      "frame": 66,
+      "product": "selected",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B1_S/PRED_66.npz",
+      "positive_eligible": 1507,
+      "positive_recovered": 1507,
+      "positive_recovery": 1.0,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 113568,
+      "unknown_eligible": 236637,
+      "valid_pixels": 238144,
+      "touches_context_edge": true
+    },
+    {
+      "arm": "B2",
+      "group": "F",
+      "frame": 66,
+      "product": "raw",
+      "source_path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/insumos/predicoes_congeladas/B2/66.npz",
+      "positive_eligible": 1507,
+      "positive_recovered": 683,
+      "positive_recovery": 0.45321831453218314,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 2986,
+      "unknown_eligible": 236637,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B2",
+      "group": "F",
+      "frame": 66,
+      "product": "selected",
+      "source_path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/insumos/predicoes_congeladas/B2/66.npz",
+      "positive_eligible": 1507,
+      "positive_recovered": 683,
+      "positive_recovery": 0.45321831453218314,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 1299,
+      "unknown_eligible": 236637,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B2",
+      "group": "C",
+      "frame": 66,
+      "product": "raw",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B2_C/PRED_66.npz",
+      "positive_eligible": 1507,
+      "positive_recovered": 577,
+      "positive_recovery": 0.38287989382879895,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 38412,
+      "unknown_eligible": 236637,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B2",
+      "group": "C",
+      "frame": 66,
+      "product": "selected",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B2_C/PRED_66.npz",
+      "positive_eligible": 1507,
+      "positive_recovered": 577,
+      "positive_recovery": 0.38287989382879895,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 647,
+      "unknown_eligible": 236637,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B2",
+      "group": "S",
+      "frame": 66,
+      "product": "raw",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B2_S/PRED_66.npz",
+      "positive_eligible": 1507,
+      "positive_recovered": 1495,
+      "positive_recovery": 0.9920371599203716,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 27027,
+      "unknown_eligible": 236637,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B2",
+      "group": "S",
+      "frame": 66,
+      "product": "selected",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B2_S/PRED_66.npz",
+      "positive_eligible": 1507,
+      "positive_recovered": 1495,
+      "positive_recovery": 0.9920371599203716,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 4772,
+      "unknown_eligible": 236637,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B1",
+      "group": "F",
+      "frame": 73,
+      "product": "raw",
+      "source_path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/insumos/predicoes_congeladas/B1/73.npz",
+      "positive_eligible": 1573,
+      "positive_recovered": 896,
+      "positive_recovery": 0.5696122059758424,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 7442,
+      "unknown_eligible": 236571,
+      "valid_pixels": 238144,
+      "touches_context_edge": true
+    },
+    {
+      "arm": "B1",
+      "group": "F",
+      "frame": 73,
+      "product": "selected",
+      "source_path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/insumos/predicoes_congeladas/B1/73.npz",
+      "positive_eligible": 1573,
+      "positive_recovered": 885,
+      "positive_recovery": 0.5626191989828353,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 2124,
+      "unknown_eligible": 236571,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B1",
+      "group": "C",
+      "frame": 73,
+      "product": "raw",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B1_C/PRED_73.npz",
+      "positive_eligible": 1573,
+      "positive_recovered": 538,
+      "positive_recovery": 0.3420216147488875,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 126790,
+      "unknown_eligible": 236571,
+      "valid_pixels": 238144,
+      "touches_context_edge": true
+    },
+    {
+      "arm": "B1",
+      "group": "C",
+      "frame": 73,
+      "product": "selected",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B1_C/PRED_73.npz",
+      "positive_eligible": 1573,
+      "positive_recovered": 0,
+      "positive_recovery": 0.0,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 0,
+      "unknown_eligible": 236571,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B1",
+      "group": "S",
+      "frame": 73,
+      "product": "raw",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B1_S/PRED_73.npz",
+      "positive_eligible": 1573,
+      "positive_recovered": 1573,
+      "positive_recovery": 1.0,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 121594,
+      "unknown_eligible": 236571,
+      "valid_pixels": 238144,
+      "touches_context_edge": true
+    },
+    {
+      "arm": "B1",
+      "group": "S",
+      "frame": 73,
+      "product": "selected",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B1_S/PRED_73.npz",
+      "positive_eligible": 1573,
+      "positive_recovered": 1573,
+      "positive_recovery": 1.0,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 120670,
+      "unknown_eligible": 236571,
+      "valid_pixels": 238144,
+      "touches_context_edge": true
+    },
+    {
+      "arm": "B2",
+      "group": "F",
+      "frame": 73,
+      "product": "raw",
+      "source_path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/insumos/predicoes_congeladas/B2/73.npz",
+      "positive_eligible": 1573,
+      "positive_recovered": 708,
+      "positive_recovery": 0.45009535918626825,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 2628,
+      "unknown_eligible": 236571,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B2",
+      "group": "F",
+      "frame": 73,
+      "product": "selected",
+      "source_path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/insumos/predicoes_congeladas/B2/73.npz",
+      "positive_eligible": 1573,
+      "positive_recovered": 708,
+      "positive_recovery": 0.45009535918626825,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 1224,
+      "unknown_eligible": 236571,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B2",
+      "group": "C",
+      "frame": 73,
+      "product": "raw",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B2_C/PRED_73.npz",
+      "positive_eligible": 1573,
+      "positive_recovered": 558,
+      "positive_recovery": 0.3547361729179911,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 36468,
+      "unknown_eligible": 236571,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B2",
+      "group": "C",
+      "frame": 73,
+      "product": "selected",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B2_C/PRED_73.npz",
+      "positive_eligible": 1573,
+      "positive_recovered": 558,
+      "positive_recovery": 0.3547361729179911,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 597,
+      "unknown_eligible": 236571,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B2",
+      "group": "S",
+      "frame": 73,
+      "product": "raw",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B2_S/PRED_73.npz",
+      "positive_eligible": 1573,
+      "positive_recovered": 1555,
+      "positive_recovery": 0.9885568976478067,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 26265,
+      "unknown_eligible": 236571,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B2",
+      "group": "S",
+      "frame": 73,
+      "product": "selected",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B2_S/PRED_73.npz",
+      "positive_eligible": 1573,
+      "positive_recovered": 1555,
+      "positive_recovery": 0.9885568976478067,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 4872,
+      "unknown_eligible": 236571,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B1",
+      "group": "F",
+      "frame": 74,
+      "product": "raw",
+      "source_path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/insumos/predicoes_congeladas/B1/74.npz",
+      "positive_eligible": 1414,
+      "positive_recovered": 689,
+      "positive_recovery": 0.4872701555869873,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 7677,
+      "unknown_eligible": 236730,
+      "valid_pixels": 238144,
+      "touches_context_edge": true
+    },
+    {
+      "arm": "B1",
+      "group": "F",
+      "frame": 74,
+      "product": "selected",
+      "source_path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/insumos/predicoes_congeladas/B1/74.npz",
+      "positive_eligible": 1414,
+      "positive_recovered": 689,
+      "positive_recovery": 0.4872701555869873,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 2318,
+      "unknown_eligible": 236730,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B1",
+      "group": "C",
+      "frame": 74,
+      "product": "raw",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B1_C/PRED_74.npz",
+      "positive_eligible": 1414,
+      "positive_recovered": 400,
+      "positive_recovery": 0.2828854314002829,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 127643,
+      "unknown_eligible": 236730,
+      "valid_pixels": 238144,
+      "touches_context_edge": true
+    },
+    {
+      "arm": "B1",
+      "group": "C",
+      "frame": 74,
+      "product": "selected",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B1_C/PRED_74.npz",
+      "positive_eligible": 1414,
+      "positive_recovered": 0,
+      "positive_recovery": 0.0,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 0,
+      "unknown_eligible": 236730,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B1",
+      "group": "S",
+      "frame": 74,
+      "product": "raw",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B1_S/PRED_74.npz",
+      "positive_eligible": 1414,
+      "positive_recovered": 1414,
+      "positive_recovery": 1.0,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 122745,
+      "unknown_eligible": 236730,
+      "valid_pixels": 238144,
+      "touches_context_edge": true
+    },
+    {
+      "arm": "B1",
+      "group": "S",
+      "frame": 74,
+      "product": "selected",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B1_S/PRED_74.npz",
+      "positive_eligible": 1414,
+      "positive_recovered": 1414,
+      "positive_recovery": 1.0,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 121792,
+      "unknown_eligible": 236730,
+      "valid_pixels": 238144,
+      "touches_context_edge": true
+    },
+    {
+      "arm": "B2",
+      "group": "F",
+      "frame": 74,
+      "product": "raw",
+      "source_path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/insumos/predicoes_congeladas/B2/74.npz",
+      "positive_eligible": 1414,
+      "positive_recovered": 658,
+      "positive_recovery": 0.46534653465346537,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 2513,
+      "unknown_eligible": 236730,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B2",
+      "group": "F",
+      "frame": 74,
+      "product": "selected",
+      "source_path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/insumos/predicoes_congeladas/B2/74.npz",
+      "positive_eligible": 1414,
+      "positive_recovered": 658,
+      "positive_recovery": 0.46534653465346537,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 1089,
+      "unknown_eligible": 236730,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B2",
+      "group": "C",
+      "frame": 74,
+      "product": "raw",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B2_C/PRED_74.npz",
+      "positive_eligible": 1414,
+      "positive_recovered": 531,
+      "positive_recovery": 0.3755304101838755,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 36914,
+      "unknown_eligible": 236730,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B2",
+      "group": "C",
+      "frame": 74,
+      "product": "selected",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B2_C/PRED_74.npz",
+      "positive_eligible": 1414,
+      "positive_recovered": 531,
+      "positive_recovery": 0.3755304101838755,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 611,
+      "unknown_eligible": 236730,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B2",
+      "group": "S",
+      "frame": 74,
+      "product": "raw",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B2_S/PRED_74.npz",
+      "positive_eligible": 1414,
+      "positive_recovered": 1411,
+      "positive_recovery": 0.9978783592644979,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 26505,
+      "unknown_eligible": 236730,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    },
+    {
+      "arm": "B2",
+      "group": "S",
+      "frame": 74,
+      "product": "selected",
+      "source_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/B2_S/PRED_74.npz",
+      "positive_eligible": 1414,
+      "positive_recovered": 1411,
+      "positive_recovery": 0.9978783592644979,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 4912,
+      "unknown_eligible": 236730,
+      "valid_pixels": 238144,
+      "touches_context_edge": false
+    }
+  ],
+  "summary": {
+    "B1": {
+      "F": {
+        "raw": {
+          "blocks": [
+            {
+              "frames": [
+                65,
+                66
+              ],
+              "positive_recovered": 1379,
+              "positive_eligible": 2687,
+              "recovery": 0.5132117603275028,
+              "negative_eligible": 65,
+              "negative_included": 0,
+              "negative_fraction": 0.0
+            },
+            {
+              "frames": [
+                73,
+                74
+              ],
+              "positive_recovered": 1585,
+              "positive_eligible": 2987,
+              "recovery": 0.5306327418814865,
+              "negative_eligible": 0,
+              "negative_included": 0,
+              "negative_fraction": null
+            }
+          ],
+          "macro_recovery": 0.5219222511044946,
+          "micro_positive_recovered": 2964,
+          "micro_positive_eligible": 5674,
+          "micro_recovery": 0.522382798731054,
+          "negative_eligible": 65,
+          "negative_included": 0,
+          "negative_fraction": 0.0,
+          "unknown_predicted": 30496,
+          "edge_frames": [
+            65,
+            66,
+            73,
+            74
+          ]
+        },
+        "selected": {
+          "blocks": [
+            {
+              "frames": [
+                65,
+                66
+              ],
+              "positive_recovered": 1379,
+              "positive_eligible": 2687,
+              "recovery": 0.5132117603275028,
+              "negative_eligible": 65,
+              "negative_included": 0,
+              "negative_fraction": 0.0
+            },
+            {
+              "frames": [
+                73,
+                74
+              ],
+              "positive_recovered": 1574,
+              "positive_eligible": 2987,
+              "recovery": 0.5269501171744225,
+              "negative_eligible": 0,
+              "negative_included": 0,
+              "negative_fraction": null
+            }
+          ],
+          "macro_recovery": 0.5200809387509626,
+          "micro_positive_recovered": 2953,
+          "micro_positive_eligible": 5674,
+          "micro_recovery": 0.5204441311244272,
+          "negative_eligible": 65,
+          "negative_included": 0,
+          "negative_fraction": 0.0,
+          "unknown_predicted": 9282,
+          "edge_frames": []
+        }
+      },
+      "C": {
+        "raw": {
+          "blocks": [
+            {
+              "frames": [
+                65,
+                66
+              ],
+              "positive_recovered": 774,
+              "positive_eligible": 2687,
+              "recovery": 0.2880535913658355,
+              "negative_eligible": 65,
+              "negative_included": 0,
+              "negative_fraction": 0.0
+            },
+            {
+              "frames": [
+                73,
+                74
+              ],
+              "positive_recovered": 938,
+              "positive_eligible": 2987,
+              "recovery": 0.31402745229327084,
+              "negative_eligible": 0,
+              "negative_included": 0,
+              "negative_fraction": null
+            }
+          ],
+          "macro_recovery": 0.30104052182955315,
+          "micro_positive_recovered": 1712,
+          "micro_positive_eligible": 5674,
+          "micro_recovery": 0.3017271765949947,
+          "negative_eligible": 65,
+          "negative_included": 0,
+          "negative_fraction": 0.0,
+          "unknown_predicted": 498673,
+          "edge_frames": [
+            65,
+            66,
+            73,
+            74
+          ]
+        },
+        "selected": {
+          "blocks": [
+            {
+              "frames": [
+                65,
+                66
+              ],
+              "positive_recovered": 0,
+              "positive_eligible": 2687,
+              "recovery": 0.0,
+              "negative_eligible": 65,
+              "negative_included": 0,
+              "negative_fraction": 0.0
+            },
+            {
+              "frames": [
+                73,
+                74
+              ],
+              "positive_recovered": 0,
+              "positive_eligible": 2987,
+              "recovery": 0.0,
+              "negative_eligible": 0,
+              "negative_included": 0,
+              "negative_fraction": null
+            }
+          ],
+          "macro_recovery": 0.0,
+          "micro_positive_recovered": 0,
+          "micro_positive_eligible": 5674,
+          "micro_recovery": 0.0,
+          "negative_eligible": 65,
+          "negative_included": 0,
+          "negative_fraction": 0.0,
+          "unknown_predicted": 0,
+          "edge_frames": []
+        }
+      },
+      "S": {
+        "raw": {
+          "blocks": [
+            {
+              "frames": [
+                65,
+                66
+              ],
+              "positive_recovered": 2687,
+              "positive_eligible": 2687,
+              "recovery": 1.0,
+              "negative_eligible": 65,
+              "negative_included": 65,
+              "negative_fraction": 1.0
+            },
+            {
+              "frames": [
+                73,
+                74
+              ],
+              "positive_recovered": 2987,
+              "positive_eligible": 2987,
+              "recovery": 1.0,
+              "negative_eligible": 0,
+              "negative_included": 0,
+              "negative_fraction": null
+            }
+          ],
+          "macro_recovery": 1.0,
+          "micro_positive_recovered": 5674,
+          "micro_positive_eligible": 5674,
+          "micro_recovery": 1.0,
+          "negative_eligible": 65,
+          "negative_included": 65,
+          "negative_fraction": 1.0,
+          "unknown_predicted": 469980,
+          "edge_frames": [
+            65,
+            66,
+            73,
+            74
+          ]
+        },
+        "selected": {
+          "blocks": [
+            {
+              "frames": [
+                65,
+                66
+              ],
+              "positive_recovered": 2687,
+              "positive_eligible": 2687,
+              "recovery": 1.0,
+              "negative_eligible": 65,
+              "negative_included": 65,
+              "negative_fraction": 1.0
+            },
+            {
+              "frames": [
+                73,
+                74
+              ],
+              "positive_recovered": 2987,
+              "positive_eligible": 2987,
+              "recovery": 1.0,
+              "negative_eligible": 0,
+              "negative_included": 0,
+              "negative_fraction": null
+            }
+          ],
+          "macro_recovery": 1.0,
+          "micro_positive_recovered": 5674,
+          "micro_positive_eligible": 5674,
+          "micro_recovery": 1.0,
+          "negative_eligible": 65,
+          "negative_included": 65,
+          "negative_fraction": 1.0,
+          "unknown_predicted": 434727,
+          "edge_frames": [
+            65,
+            66,
+            73,
+            74
+          ]
+        }
+      }
+    },
+    "B2": {
+      "F": {
+        "raw": {
+          "blocks": [
+            {
+              "frames": [
+                65,
+                66
+              ],
+              "positive_recovered": 1364,
+              "positive_eligible": 2687,
+              "recovery": 0.5076293263863044,
+              "negative_eligible": 65,
+              "negative_included": 0,
+              "negative_fraction": 0.0
+            },
+            {
+              "frames": [
+                73,
+                74
+              ],
+              "positive_recovered": 1366,
+              "positive_eligible": 2987,
+              "recovery": 0.4573150318044861,
+              "negative_eligible": 0,
+              "negative_included": 0,
+              "negative_fraction": null
+            }
+          ],
+          "macro_recovery": 0.48247217909539525,
+          "micro_positive_recovered": 2730,
+          "micro_positive_eligible": 5674,
+          "micro_recovery": 0.4811420514628128,
+          "negative_eligible": 65,
+          "negative_included": 0,
+          "negative_fraction": 0.0,
+          "unknown_predicted": 11249,
+          "edge_frames": []
+        },
+        "selected": {
+          "blocks": [
+            {
+              "frames": [
+                65,
+                66
+              ],
+              "positive_recovered": 1364,
+              "positive_eligible": 2687,
+              "recovery": 0.5076293263863044,
+              "negative_eligible": 65,
+              "negative_included": 0,
+              "negative_fraction": 0.0
+            },
+            {
+              "frames": [
+                73,
+                74
+              ],
+              "positive_recovered": 1366,
+              "positive_eligible": 2987,
+              "recovery": 0.4573150318044861,
+              "negative_eligible": 0,
+              "negative_included": 0,
+              "negative_fraction": null
+            }
+          ],
+          "macro_recovery": 0.48247217909539525,
+          "micro_positive_recovered": 2730,
+          "micro_positive_eligible": 5674,
+          "micro_recovery": 0.4811420514628128,
+          "negative_eligible": 65,
+          "negative_included": 0,
+          "negative_fraction": 0.0,
+          "unknown_predicted": 4990,
+          "edge_frames": []
+        }
+      },
+      "C": {
+        "raw": {
+          "blocks": [
+            {
+              "frames": [
+                65,
+                66
+              ],
+              "positive_recovered": 1136,
+              "positive_eligible": 2687,
+              "recovery": 0.42277633048008934,
+              "negative_eligible": 65,
+              "negative_included": 0,
+              "negative_fraction": 0.0
+            },
+            {
+              "frames": [
+                73,
+                74
+              ],
+              "positive_recovered": 1089,
+              "positive_eligible": 2987,
+              "recovery": 0.3645798459993304,
+              "negative_eligible": 0,
+              "negative_included": 0,
+              "negative_fraction": null
+            }
+          ],
+          "macro_recovery": 0.3936780882397099,
+          "micro_positive_recovered": 2225,
+          "micro_positive_eligible": 5674,
+          "micro_recovery": 0.3921395840676771,
+          "negative_eligible": 65,
+          "negative_included": 0,
+          "negative_fraction": 0.0,
+          "unknown_predicted": 150537,
+          "edge_frames": []
+        },
+        "selected": {
+          "blocks": [
+            {
+              "frames": [
+                65,
+                66
+              ],
+              "positive_recovered": 1136,
+              "positive_eligible": 2687,
+              "recovery": 0.42277633048008934,
+              "negative_eligible": 65,
+              "negative_included": 0,
+              "negative_fraction": 0.0
+            },
+            {
+              "frames": [
+                73,
+                74
+              ],
+              "positive_recovered": 1089,
+              "positive_eligible": 2987,
+              "recovery": 0.3645798459993304,
+              "negative_eligible": 0,
+              "negative_included": 0,
+              "negative_fraction": null
+            }
+          ],
+          "macro_recovery": 0.3936780882397099,
+          "micro_positive_recovered": 2225,
+          "micro_positive_eligible": 5674,
+          "micro_recovery": 0.3921395840676771,
+          "negative_eligible": 65,
+          "negative_included": 0,
+          "negative_fraction": 0.0,
+          "unknown_predicted": 2470,
+          "edge_frames": []
+        }
+      },
+      "S": {
+        "raw": {
+          "blocks": [
+            {
+              "frames": [
+                65,
+                66
+              ],
+              "positive_recovered": 2675,
+              "positive_eligible": 2687,
+              "recovery": 0.9955340528470413,
+              "negative_eligible": 65,
+              "negative_included": 65,
+              "negative_fraction": 1.0
+            },
+            {
+              "frames": [
+                73,
+                74
+              ],
+              "positive_recovered": 2966,
+              "positive_eligible": 2987,
+              "recovery": 0.9929695346501507,
+              "negative_eligible": 0,
+              "negative_included": 0,
+              "negative_fraction": null
+            }
+          ],
+          "macro_recovery": 0.994251793748596,
+          "micro_positive_recovered": 5641,
+          "micro_positive_eligible": 5674,
+          "micro_recovery": 0.9941839971801198,
+          "negative_eligible": 65,
+          "negative_included": 65,
+          "negative_fraction": 1.0,
+          "unknown_predicted": 107124,
+          "edge_frames": []
+        },
+        "selected": {
+          "blocks": [
+            {
+              "frames": [
+                65,
+                66
+              ],
+              "positive_recovered": 2675,
+              "positive_eligible": 2687,
+              "recovery": 0.9955340528470413,
+              "negative_eligible": 65,
+              "negative_included": 65,
+              "negative_fraction": 1.0
+            },
+            {
+              "frames": [
+                73,
+                74
+              ],
+              "positive_recovered": 2966,
+              "positive_eligible": 2987,
+              "recovery": 0.9929695346501507,
+              "negative_eligible": 0,
+              "negative_included": 0,
+              "negative_fraction": null
+            }
+          ],
+          "macro_recovery": 0.994251793748596,
+          "micro_positive_recovered": 5641,
+          "micro_positive_eligible": 5674,
+          "micro_recovery": 0.9941839971801198,
+          "negative_eligible": 65,
+          "negative_included": 65,
+          "negative_fraction": 1.0,
+          "unknown_predicted": 19626,
+          "edge_frames": []
+        }
+      }
+    }
+  },
+  "decisions": {
+    "B1": {
+      "criterion_met": false,
+      "comparisons": {
+        "C": {
+          "gain_raw_pp": 69.89594781704469,
+          "flags": {
+            "minimum_gain_5pp": true,
+            "blocks_no_loss": true,
+            "selected_no_loss": true,
+            "negative_no_increase": false
+          }
+        },
+        "F": {
+          "gain_raw_pp": 47.80777488955054,
+          "flags": {
+            "minimum_gain_5pp": true,
+            "blocks_no_loss": true,
+            "selected_no_loss": true,
+            "negative_no_increase": false
+          }
+        }
+      }
+    },
+    "B2": {
+      "criterion_met": false,
+      "comparisons": {
+        "C": {
+          "gain_raw_pp": 60.0573705508886,
+          "flags": {
+            "minimum_gain_5pp": true,
+            "blocks_no_loss": true,
+            "selected_no_loss": true,
+            "negative_no_increase": false
+          }
+        },
+        "F": {
+          "gain_raw_pp": 51.177961465320074,
+          "flags": {
+            "minimum_gain_5pp": true,
+            "blocks_no_loss": true,
+            "selected_no_loss": true,
+            "negative_no_increase": false
+          }
+        }
+      }
+    }
+  },
+  "references": [
+    {
+      "frame": 65,
+      "path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/referencias/ESM4_0065_DERIVADA_ABERTA.npz",
+      "native_shape": [
+        1012,
+        1278
+      ],
+      "context": [
+        683,
+        236,
+        1171,
+        724
+      ],
+      "positive": 1180,
+      "negative": 65
+    },
+    {
+      "frame": 66,
+      "path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/referencias/ESM4_0066_DERIVADA_ABERTA.npz",
+      "native_shape": [
+        1012,
+        1278
+      ],
+      "context": [
+        683,
+        236,
+        1171,
+        724
+      ],
+      "positive": 1507,
+      "negative": 0
+    },
+    {
+      "frame": 73,
+      "path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/referencias/ESM4_0073_DERIVADA_ABERTA.npz",
+      "native_shape": [
+        1012,
+        1278
+      ],
+      "context": [
+        683,
+        236,
+        1171,
+        724
+      ],
+      "positive": 1573,
+      "negative": 0
+    },
+    {
+      "frame": 74,
+      "path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/referencias/ESM4_0074_DERIVADA_ABERTA.npz",
+      "native_shape": [
+        1012,
+        1278
+      ],
+      "context": [
+        683,
+        236,
+        1171,
+        724
+      ],
+      "positive": 1414,
+      "negative": 0
+    },
+    {
+      "frame": 82,
+      "path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/referencias/ESM4_0082_DERIVADA_ABERTA.npz",
+      "native_shape": [
+        1012,
+        1278
+      ],
+      "context": [
+        683,
+        236,
+        1171,
+        724
+      ],
+      "positive": 2245,
+      "negative": 0
+    },
+    {
+      "frame": 83,
+      "path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/referencias/ESM4_0083_DERIVADA_ABERTA.npz",
+      "native_shape": [
+        1012,
+        1278
+      ],
+      "context": [
+        683,
+        236,
+        1171,
+        724
+      ],
+      "positive": 1459,
+      "negative": 0
+    },
+    {
+      "frame": 91,
+      "path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/referencias/ESM4_0091_DERIVADA_ABERTA.npz",
+      "native_shape": [
+        1012,
+        1278
+      ],
+      "context": [
+        683,
+        236,
+        1171,
+        724
+      ],
+      "positive": 1806,
+      "negative": 0
+    },
+    {
+      "frame": 92,
+      "path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/referencias/ESM4_0092_DERIVADA_ABERTA.npz",
+      "native_shape": [
+        1012,
+        1278
+      ],
+      "context": [
+        683,
+        236,
+        1171,
+        724
+      ],
+      "positive": 1552,
+      "negative": 0
+    }
+  ],
+  "budget": [
+    {
+      "arm": "B1",
+      "group": "C",
+      "updates": 20,
+      "training_forwards": 260,
+      "evaluation_forwards": 4
+    },
+    {
+      "arm": "B1",
+      "group": "S",
+      "updates": 20,
+      "training_forwards": 260,
+      "evaluation_forwards": 4
+    },
+    {
+      "arm": "B2",
+      "group": "C",
+      "updates": 20,
+      "training_forwards": 260,
+      "evaluation_forwards": 4
+    },
+    {
+      "arm": "B2",
+      "group": "S",
+      "updates": 20,
+      "training_forwards": 260,
+      "evaluation_forwards": 4
+    }
+  ],
+  "totals": {
+    "updates": 80,
+    "training_forwards": 1040,
+    "evaluation_forwards": 16
+  }
+}

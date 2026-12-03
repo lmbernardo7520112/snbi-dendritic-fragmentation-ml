@@ -1,0 +1,26 @@
+{
+  "config_sha256": "04ed7bce13844de383b044d84f72ebfcc6eecef8203177a21fe25e8736d7985a",
+  "environment": {
+    "python": "3.12.3",
+    "os": "Linux",
+    "cpu": "Intel(R) Core(TM) 7 240H",
+    "logical_cpus": 16,
+    "cuda_available": false,
+    "device": "cpu",
+    "dtype": "float32",
+    "threads": 4,
+    "versions": {
+      "torch": "2.7.1+cpu",
+      "torchvision": "0.22.1+cpu",
+      "numpy": "1.26.4",
+      "pillow": "10.4.0",
+      "matplotlib": "3.9.2",
+      "scipy": "1.14.1",
+      "hydra-core": "1.3.2",
+      "nbclient": "0.10.0",
+      "nbformat": "5.10.4",
+      "ipykernel": "6.29.5"
+    },
+    "local_time": "2026-11-22T12:52:01.105916-03:00"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "record_id": "e3069d16-a26d-4355-8011-c459feb3260f",
+  "T": [
+    -16,
+    -25,
+    17,
+    10
+  ],
+  "R_B": [
+    -19,
+    -20,
+    18,
+    21
+  ],
+  "relative": [
+    -34,
+    -46,
+    36,
+    30
+  ],
+  "zero_vector_included": true,
+  "physical_motion_demonstrated": false
+}

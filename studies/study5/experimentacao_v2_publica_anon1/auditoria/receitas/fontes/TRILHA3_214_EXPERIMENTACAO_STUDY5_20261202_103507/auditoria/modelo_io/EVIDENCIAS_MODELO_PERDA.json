@@ -1,0 +1,940 @@
+{
+  "kind": "ARCHITECTURE_LOSS_AND_CHECKPOINT_PRIMARY_SOURCE_EXTRACTION",
+  "sources": [
+    {
+      "path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/runner/backend.py",
+      "sha256": "1499a6670880e0fe8c511bb3bf8e497098dc2239420ed3867ddaa753685ff7b2",
+      "bytes": 8210
+    },
+    {
+      "path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/runner/contract.py",
+      "sha256": "01310e43bab70a004256c371ee999c37a6efd776ac2bc2ef5d3aa15fd846ad26",
+      "bytes": 7480
+    },
+    {
+      "path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/runner/numeric.py",
+      "sha256": "97941bd07e73bdb790d957c84e69d46323b611266145a63a5a4201f75104599b",
+      "bytes": 4002
+    },
+    {
+      "path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/runner/source_snapshot.py",
+      "sha256": "da22f7821f59f4ffb44f7542db2d726f19b4255cc0edeeb064a293a0a609f17f",
+      "bytes": 4502
+    },
+    {
+      "path": "TRILHA3_213_REVISAO_V2_20261122_134346/fontes_historicas/core.py",
+      "sha256": "f191616d4a0748be80633854b80ff06713e6793170cedd6fe6b81546bf25d369",
+      "bytes": 4415
+    },
+    {
+      "path": "TRILHA3_213_SELECAO_MODELOS_STUDY5_20261122_124417/auxiliares/aula.py",
+      "sha256": "c1719deab71412b0ff03b0ece2faa24275a1eb0d2ccdce744739b99b76f02536",
+      "bytes": 27069
+    },
+    {
+      "path": "TRILHA3_213_SELECAO_MODELOS_STUDY5_20261122_124417/registros/aula_EXECUTADA_ORIGINAL.py",
+      "sha256": "50baf0901a59525c41973fb045d66d55770f52968e7191cceaa1974dda8216b8",
+      "bytes": 25751
+    },
+    {
+      "path": "experimento_integrado/coerencia_treino_inferencia/src/shared.py",
+      "sha256": "7c61c7bb202e21993a4064bf41875e64e1aa9849158ce852911eb45411da7121",
+      "bytes": 5726
+    },
+    {
+      "path": "experimento_integrado/fechamento_cientifico_v2/src/core.py",
+      "sha256": "f191616d4a0748be80633854b80ff06713e6793170cedd6fe6b81546bf25d369",
+      "bytes": 4415
+    },
+    {
+      "path": "experimento_integrado/fechamento_cientifico_v2/src/nominal.py",
+      "sha256": "f3e31013e20d896225c89c6313bf9982c390cc6383c190abd04ddf5bcf53cb64",
+      "bytes": 14136
+    },
+    {
+      "path": "experimento_integrado/fechamento_cientifico_v2/src/segmentation.py",
+      "sha256": "60aec5d4d00e64b4a881158fea88d2dad074b4fe4848dc866ca1b94dcf1e2049",
+      "bytes": 18745
+    }
+  ],
+  "literal_snippets": [
+    {
+      "source": "experimento_integrado/fechamento_cientifico_v2/src/core.py",
+      "symbol": "prepare",
+      "first_line": 15,
+      "last_line": 20,
+      "source_sha256": "f191616d4a0748be80633854b80ff06713e6793170cedd6fe6b81546bf25d369",
+      "literal_code": "def prepare(images,valid,positive,negative,context):\n if len(images) not in (1,5):raise ValueError('one or five images required')\n center=images[len(images)//2];base,valid,meta=ns['prepare_input'](center,valid,positive,negative,context)\n if any(a.shape!=center.shape for a in images):raise ValueError('temporal native grid differs')\n intensities=[extract(a,context)[0].astype(np.float32)/np.float32(127.5)-np.float32(1) for a in images]\n return np.stack([*intensities,base[1],base[2]]),valid",
+      "evidence_level": "PRIMARY_SOURCE_DIRECTLY_INSPECTED"
+    },
+    {
+      "source": "experimento_integrado/fechamento_cientifico_v2/src/core.py",
+      "symbol": "temporal_indices",
+      "first_line": 22,
+      "last_line": 23,
+      "source_sha256": "f191616d4a0748be80633854b80ff06713e6793170cedd6fe6b81546bf25d369",
+      "literal_code": "def temporal_indices(t,start,end,available):\n idx=list(range(t-2,t+3));return idx if all(start<=i<=end and i in available for i in idx) else None",
+      "evidence_level": "PRIMARY_SOURCE_DIRECTLY_INSPECTED"
+    },
+    {
+      "source": "experimento_integrado/fechamento_cientifico_v2/src/core.py",
+      "symbol": "balanced_loss",
+      "first_line": 29,
+      "last_line": 37,
+      "source_sha256": "f191616d4a0748be80633854b80ff06713e6793170cedd6fe6b81546bf25d369",
+      "literal_code": "def balanced_loss(z,y):\n known=y>=0\n if not bool(known.any()):raise ValueError('no known label')\n terms=[]\n for cls in (0,1):\n  k=y==cls\n  if bool(k.any()):terms.append(F.binary_cross_entropy_with_logits(z[k],y[k].float()))\n zz=z[known];yy=y[known].float();pr=zz.sigmoid()\n return torch.stack(terms).mean()+1-(2*(pr*yy).sum()+1e-6)/(pr.sum()+yy.sum()+1e-6)",
+      "evidence_level": "PRIMARY_SOURCE_DIRECTLY_INSPECTED"
+    },
+    {
+      "source": "experimento_integrado/fechamento_cientifico_v2/src/core.py",
+      "symbol": "Block",
+      "first_line": 39,
+      "last_line": 40,
+      "source_sha256": "f191616d4a0748be80633854b80ff06713e6793170cedd6fe6b81546bf25d369",
+      "literal_code": "class Block(nn.Sequential):\n def __init__(self,a,b):super().__init__(nn.Conv2d(a,b,3,padding=1),nn.GroupNorm(4,b),nn.ReLU(),nn.Conv2d(b,b,3,padding=1),nn.GroupNorm(4,b),nn.ReLU())",
+      "evidence_level": "PRIMARY_SOURCE_DIRECTLY_INSPECTED"
+    },
+    {
+      "source": "experimento_integrado/fechamento_cientifico_v2/src/core.py",
+      "symbol": "Model",
+      "first_line": 41,
+      "last_line": 50,
+      "source_sha256": "f191616d4a0748be80633854b80ff06713e6793170cedd6fe6b81546bf25d369",
+      "literal_code": "class Model(nn.Module):\n def __init__(self,channels):\n  super().__init__();self.enc=nn.ModuleList([Block(channels,16),Block(16,32),Block(32,64),Block(64,128)]);self.up=nn.ModuleList([nn.Conv2d(128,64,3,padding=1),nn.Conv2d(64,32,3,padding=1),nn.Conv2d(32,16,3,padding=1)]);self.dec=nn.ModuleList([Block(128,64),Block(64,32),Block(32,16)]);self.head=nn.Conv2d(16,1,1)\n def forward(self,x):\n  skip=[]\n  for k,e in enumerate(self.enc):\n   x=e(x);skip.append(x)\n   if k<3:x=F.max_pool2d(x,2)\n  for u,d,s in zip(self.up,self.dec,reversed(skip[:-1])):x=d(torch.cat([u(F.interpolate(x,size=s.shape[-2:],mode='bilinear',align_corners=False)),s],1))\n  return self.head(x)",
+      "evidence_level": "PRIMARY_SOURCE_DIRECTLY_INSPECTED"
+    },
+    {
+      "source": "experimento_integrado/coerencia_treino_inferencia/src/shared.py",
+      "symbol": "prepare_input",
+      "first_line": 13,
+      "last_line": 34,
+      "source_sha256": "7c61c7bb202e21993a4064bf41875e64e1aa9849158ce852911eb45411da7121",
+      "literal_code": "def prepare_input(image,validity,positive_points,negative_points,context,spec=None):\n image=np.asarray(image);validity=np.asarray(validity,bool)\n if image.ndim!=2 or image.shape!=validity.shape:raise ValueError('image/validity shape')\n if len(context)!=4 or any(int(v)!=v for v in context):raise ValueError('integer context')\n x0,y0,x1,y1=map(int,context)\n if x1<=x0 or y1<=y0:raise ValueError('empty context')\n intensity,inside=extract(image,context);valid,_=extract(validity,context,False);valid&=inside\n yy,xx=np.mgrid[y0:y1,x0:x1]\n def dist(points,required):\n  if not points:\n   if required:raise ValueError('positive prompt required')\n   return np.ones(xx.shape,np.float32)\n  p=np.asarray(points,float)\n  if p.ndim!=2 or p.shape[1]!=2 or not np.isfinite(p).all():raise ValueError('invalid prompt')\n  if required and ((p[:,0]<x0).any() or (p[:,0]>=x1).any() or (p[:,1]<y0).any() or (p[:,1]>=y1).any()):raise ValueError('positive outside context')\n  if (p[:,0]<0).any() or (p[:,0]>=image.shape[1]).any() or (p[:,1]<0).any() or (p[:,1]>=image.shape[0]).any():raise ValueError('prompt outside native')\n  d=np.full(xx.shape,np.inf)\n  for x,y in p:d=np.minimum(d,np.hypot(xx-x,yy-y))\n  return np.minimum(d/64,1).astype(np.float32)\n tensor=np.stack([intensity.astype(np.float32)/np.float32(127.5)-np.float32(1),dist(positive_points,True),dist(negative_points,False)])\n metadata={'context':list(context),'shape':list(tensor.shape),'dtype':str(tensor.dtype),'channel_ranges':[[float(c.min()),float(c.max())] for c in tensor],'tensor_sha256':arrsha(tensor),'valid_pixels':int(valid.sum()),'padding_pixels':int((~inside).sum()),'normalization':'channel0/127.5-1; native distances/64 saturated; no per-frame normalization','origin':[x0,y0],'positive_native':positive_points,'negative_native':negative_points,'outside_window':'UNEXAMINED','padding':'native reflection; invalid support'}\n return tensor,valid,metadata",
+      "evidence_level": "PRIMARY_SOURCE_DIRECTLY_INSPECTED"
+    },
+    {
+      "source": "experimento_integrado/coerencia_treino_inferencia/src/shared.py",
+      "symbol": "supervision",
+      "first_line": 36,
+      "last_line": 37,
+      "source_sha256": "7c61c7bb202e21993a4064bf41875e64e1aa9849158ce852911eb45411da7121",
+      "literal_code": "def supervision(labels,valid,context):\n y,_=extract(labels,context,-1);y[~valid]=-1;return y",
+      "evidence_level": "PRIMARY_SOURCE_DIRECTLY_INSPECTED"
+    },
+    {
+      "source": "experimento_integrado/fechamento_cientifico_v2/src/nominal.py",
+      "symbol": "grouped_loss",
+      "first_line": 13,
+      "last_line": 19,
+      "source_sha256": "f3e31013e20d896225c89c6313bf9982c390cc6383c190abd04ddf5bcf53cb64",
+      "literal_code": "def grouped_loss(items):\n    groups = collections.defaultdict(lambda: collections.defaultdict(list))\n    for loss, group, identity in items:\n        groups[group][identity].append(loss)\n    if not groups:\n        raise ValueError('empty grouped evaluation')\n    return torch.stack([torch.stack([torch.stack(v).mean() for v in objects.values()]).mean() for objects in groups.values()]).mean()",
+      "evidence_level": "PRIMARY_SOURCE_DIRECTLY_INSPECTED"
+    },
+    {
+      "source": "experimento_integrado/fechamento_cientifico_v2/src/nominal.py",
+      "symbol": "sample_weights",
+      "first_line": 22,
+      "last_line": 28,
+      "source_sha256": "f3e31013e20d896225c89c6313bf9982c390cc6383c190abd04ddf5bcf53cb64",
+      "literal_code": "def sample_weights(rows):\n    groups = collections.defaultdict(lambda: collections.Counter())\n    for r in rows:\n        groups[r['group']][r['identity']] += 1\n    if not groups:\n        raise ValueError('empty split')\n    return [1 / (len(groups) * len(groups[r['group']]) * groups[r['group']][r['identity']]) for r in rows]",
+      "evidence_level": "PRIMARY_SOURCE_DIRECTLY_INSPECTED"
+    },
+    {
+      "source": "experimento_integrado/fechamento_cientifico_v2/src/nominal.py",
+      "symbol": "atomic_torch",
+      "first_line": 115,
+      "last_line": 118,
+      "source_sha256": "f3e31013e20d896225c89c6313bf9982c390cc6383c190abd04ddf5bcf53cb64",
+      "literal_code": "def atomic_torch(data, path):\n    temp = path.with_suffix('.tmp.pt')\n    torch.save(data, temp)\n    temp.replace(path)",
+      "evidence_level": "PRIMARY_SOURCE_DIRECTLY_INSPECTED"
+    },
+    {
+      "source": "experimento_integrado/fechamento_cientifico_v2/src/nominal.py",
+      "symbol": "fit_engine",
+      "first_line": 128,
+      "last_line": 140,
+      "source_sha256": "f3e31013e20d896225c89c6313bf9982c390cc6383c190abd04ddf5bcf53cb64",
+      "literal_code": "    opt = torch.optim.AdamW(model.parameters(), lr=config['lr'], weight_decay=config['weight_decay'])\n    state = {'epoch': 0, 'phase': 'TRAIN', 'validation_cursor': 0, 'validation_losses': [], 'updates': 0, 'train_forwards': 0, 'validation_forwards': 0, 'seconds': 0., 'curve': [], 'best': None, 'bad_epochs': 0, 'complete': False}\n    cp = dest / 'last.pt'\n    if cp.exists():\n        z = torch.load(cp, map_location='cpu', weights_only=False)\n        if z['fingerprint'] != fingerprint:\n            raise ValueError('resume inputs/config/code differ')\n        model.load_state_dict(z['model']); opt.load_state_dict(z['optimizer']); state = z['state']\n        torch.set_rng_state(z['torch_rng']); np.random.set_state(z['numpy_rng']); random.setstate(z['python_rng'])\n    def commit():\n        atomic_torch({'fingerprint': fingerprint, 'state': state, 'model': model.state_dict(), 'optimizer': opt.state_dict(), 'torch_rng': torch.get_rng_state(), 'numpy_rng': np.random.get_state(), 'python_rng': random.getstate()}, cp)\n    while not state['complete']:\n        if epoch_limit is not None and state['epoch'] >= epoch_limit and state['phase'] == 'TRAIN':",
+      "evidence_level": "PRIMARY_SOURCE_DIRECTLY_INSPECTED"
+    },
+    {
+      "source": "experimento_integrado/fechamento_cientifico_v2/src/nominal.py",
+      "symbol": "fit_engine",
+      "first_line": 144,
+      "last_line": 159,
+      "source_sha256": "f3e31013e20d896225c89c6313bf9982c390cc6383c190abd04ddf5bcf53cb64",
+      "literal_code": "                state['complete'] = True; commit(); break\n            tick = time.monotonic(); model.train(); opt.zero_grad(); total = 0.\n            for row, weight in zip(train, weights):\n                loss = balanced_loss(model(row['x']), row['y']) * weight\n                loss.backward(); total += float(loss.detach()); state['train_forwards'] += 1\n            opt.step(); state['updates'] += 1; state['train_loss'] = total\n            state['phase'] = 'VALIDATE'; state['validation_cursor'] = 0; state['validation_losses'] = []\n            state['seconds'] += time.monotonic() - tick; commit()\n        model.eval()\n        for j in range(state['validation_cursor'], len(validation)):\n            tick = time.monotonic(); row = validation[j]\n            with torch.no_grad():\n                value = float(balanced_loss(model(row['x']), row['y']))\n            state['validation_losses'].append(value); state['validation_cursor'] = j + 1; state['validation_forwards'] += 1\n            state['seconds'] += time.monotonic() - tick; commit()\n        value = sum(w * v for w, v in zip(vw, state['validation_losses']))",
+      "evidence_level": "PRIMARY_SOURCE_DIRECTLY_INSPECTED"
+    },
+    {
+      "source": "experimento_integrado/fechamento_cientifico_v2/src/nominal.py",
+      "symbol": "fit_engine",
+      "first_line": 160,
+      "last_line": 167,
+      "source_sha256": "f3e31013e20d896225c89c6313bf9982c390cc6383c190abd04ddf5bcf53cb64",
+      "literal_code": "        improved = state['best'] is None or value < state['best'] - 1e-8\n        if improved:\n            state['best'] = value; state['bad_epochs'] = 0; atomic_torch(model.state_dict(), dest / 'best.pt')\n        else:\n            state['bad_epochs'] += 1\n        state['epoch'] += 1; state['curve'].append({'epoch': state['epoch'], 'train_grouped_loss': state['train_loss'], 'validation_grouped_loss': value})\n        state['phase'] = 'TRAIN'; commit()\n    return state",
+      "evidence_level": "PRIMARY_SOURCE_DIRECTLY_INSPECTED"
+    },
+    {
+      "source": "TRILHA3_213_SELECAO_MODELOS_STUDY5_20261122_124417/registros/aula_EXECUTADA_ORIGINAL.py",
+      "symbol": "freeze_encoder",
+      "first_line": 24,
+      "last_line": 27,
+      "source_sha256": "50baf0901a59525c41973fb045d66d55770f52968e7191cceaa1974dda8216b8",
+      "literal_code": "def freeze_encoder(model):\n for n,p in model.named_parameters():p.requires_grad_(not n.startswith('enc.'))\n model.enc.eval()\n return [{'name':n,'shape':list(p.shape),'numel':p.numel(),'trainable':p.requires_grad} for n,p in model.named_parameters()]",
+      "evidence_level": "PRIMARY_SOURCE_DIRECTLY_INSPECTED"
+    },
+    {
+      "source": "TRILHA3_213_SELECAO_MODELOS_STUDY5_20261122_124417/registros/aula_EXECUTADA_ORIGINAL.py",
+      "symbol": "select_component",
+      "first_line": 28,
+      "last_line": 31,
+      "source_sha256": "50baf0901a59525c41973fb045d66d55770f52968e7191cceaa1974dda8216b8",
+      "literal_code": "def select_component(raw,point):\n x,y=map(int,point)\n if not (0<=y<raw.shape[0] and 0<=x<raw.shape[1]) or not raw[y,x]:return np.zeros_like(raw,bool)\n labels,_=ndimage.label(raw,structure=np.ones((3,3)));return labels==labels[y,x]",
+      "evidence_level": "PRIMARY_SOURCE_DIRECTLY_INSPECTED"
+    },
+    {
+      "source": "TRILHA3_213_SELECAO_MODELOS_STUDY5_20261122_124417/registros/aula_EXECUTADA_ORIGINAL.py",
+      "symbol": "load_b1",
+      "first_line": 75,
+      "last_line": 76,
+      "source_sha256": "50baf0901a59525c41973fb045d66d55770f52968e7191cceaa1974dda8216b8",
+      "literal_code": "def load_b1():\n state=torch.load(ROOT/'pesos/B1_historica.pt',map_location='cpu',weights_only=True);m=Model(3);m.load_state_dict(state,strict=True);return m.eval()",
+      "evidence_level": "PRIMARY_SOURCE_DIRECTLY_INSPECTED"
+    },
+    {
+      "source": "TRILHA3_213_SELECAO_MODELOS_STUDY5_20261122_124417/registros/aula_EXECUTADA_ORIGINAL.py",
+      "symbol": "run_finetune",
+      "first_line": 137,
+      "last_line": 145,
+      "source_sha256": "50baf0901a59525c41973fb045d66d55770f52968e7191cceaa1974dda8216b8",
+      "literal_code": " losses=[];completed=0;paths=[ROOT/'resultados/FT_P01_antes.npz']\n try:\n  for step in range(1,11):\n   m.train();m.enc.eval();opt.zero_grad(set_to_none=True);loss=balanced_loss(m(xt),yt)\n   assert torch.isfinite(loss);loss.backward();assert all(p.grad is None or bool(torch.isfinite(p.grad).all()) for p in m.parameters())\n   opt.step();completed=step;losses.append(float(loss.detach()))\n   p=ROOT/'resultados'/f'FT_P01_estado_{step:02d}.pt'\n   torch.save({'model':m.state_dict(),'optimizer':opt.state_dict(),'update':step,'selection':'FIXED_UPDATE_10_ONLY','parent_sha256':sha(ROOT/'pesos/B1_historica.pt'),'torch_rng':torch.get_rng_state()},p);paths.append(p)\n   with (ROOT/'resultados/FT_P01_UPDATES.jsonl').open('a') as f:",
+      "evidence_level": "PRIMARY_SOURCE_DIRECTLY_INSPECTED"
+    },
+    {
+      "source": "TRILHA3_213_SELECAO_MODELOS_STUDY5_20261122_124417/registros/aula_EXECUTADA_ORIGINAL.py",
+      "symbol": "run_finetune",
+      "first_line": 147,
+      "last_line": 149,
+      "source_sha256": "50baf0901a59525c41973fb045d66d55770f52968e7191cceaa1974dda8216b8",
+      "literal_code": "   print(f'Atualização {step}/10 · perda antes do passo: {losses[-1]:.6f}',flush=True)\n  m.eval()\n  with torch.inference_mode():after=m(xt)[0,0].numpy().copy();final_loss=float(balanced_loss(torch.from_numpy(after[None,None]),yt))",
+      "evidence_level": "PRIMARY_SOURCE_DIRECTLY_INSPECTED"
+    },
+    {
+      "source": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/runner/source_snapshot.py",
+      "symbol": "balanced_loss",
+      "first_line": 52,
+      "last_line": 60,
+      "source_sha256": "da22f7821f59f4ffb44f7542db2d726f19b4255cc0edeeb064a293a0a609f17f",
+      "literal_code": "def balanced_loss(z,y):\n known=y>=0\n if not bool(known.any()):raise ValueError('no known label')\n terms=[]\n for cls in (0,1):\n  k=y==cls\n  if bool(k.any()):terms.append(F.binary_cross_entropy_with_logits(z[k],y[k].float()))\n zz=z[known];yy=y[known].float();pr=zz.sigmoid()\n return torch.stack(terms).mean()+1-(2*(pr*yy).sum()+1e-6)/(pr.sum()+yy.sum()+1e-6)",
+      "evidence_level": "PRIMARY_SOURCE_DIRECTLY_INSPECTED"
+    },
+    {
+      "source": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/runner/numeric.py",
+      "symbol": "select_component",
+      "first_line": 33,
+      "last_line": 36,
+      "source_sha256": "97941bd07e73bdb790d957c84e69d46323b611266145a63a5a4201f75104599b",
+      "literal_code": "def select_component(raw,seed):\n x,y=map(int,seed);out=np.zeros_like(raw,dtype=bool)\n if not (0<=y<raw.shape[0] and 0<=x<raw.shape[1]) or not raw[y,x]:return out\n _,labels=cv2.connectedComponents(raw.astype(np.uint8),connectivity=8);return labels==labels[y,x]",
+      "evidence_level": "PRIMARY_SOURCE_DIRECTLY_INSPECTED"
+    },
+    {
+      "source": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/runner/contract.py",
+      "symbol": "slots",
+      "first_line": 38,
+      "last_line": 40,
+      "source_sha256": "01310e43bab70a004256c371ee999c37a6efd776ac2bc2ef5d3aa15fd846ad26",
+      "literal_code": "def slots(row,branch):\n require(branch in ('C','S'),'branch must be C or S')\n return list(zip(row['base_units'],row['base_weights']))+list(zip(row['extra_control_units' if branch=='C' else 'extra_supervision_units'],row['extra_weights']))",
+      "evidence_level": "PRIMARY_SOURCE_DIRECTLY_INSPECTED"
+    },
+    {
+      "source": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/runner/contract.py",
+      "symbol": "run_branch",
+      "first_line": 41,
+      "last_line": 50,
+      "source_sha256": "01310e43bab70a004256c371ee999c37a6efd776ac2bc2ef5d3aa15fd846ad26",
+      "literal_code": "def run_branch(backend,grid,branch,reserve):\n require(len(grid)==20 and len(reserve)==4 and len(set(reserve))==4,'budget')\n for n,row in enumerate(grid,1):\n  require(row['planned_optimizer_update_1_based']==n,'update order');objective=slots(row,branch)\n  require(len(objective)==13 and abs(sum(w for _,w in objective)-1)<1e-12,'objective')\n  backend.zero_grad()\n  for unit,weight in objective:backend.backward(unit,weight)\n  backend.step()\n backend.save_final(20)\n return [backend.evaluate(unit) for unit in reserve]",
+      "evidence_level": "PRIMARY_SOURCE_DIRECTLY_INSPECTED"
+    },
+    {
+      "source": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/runner/contract.py",
+      "symbol": "validate_design",
+      "first_line": 30,
+      "last_line": 36,
+      "source_sha256": "01310e43bab70a004256c371ee999c37a6efd776ac2bc2ef5d3aa15fd846ad26",
+      "literal_code": " for n,row in enumerate(grid,1):\n  require(row['planned_optimizer_update_1_based']==n,'update order')\n  require(row['base_units']==ids and row['base_weights']==[.05]*8+[.1],'base objective drift')\n  require(len(row['extra_control_units'])==4 and all(u in ids for u in row['extra_control_units']),'control repeats base only')\n  require(row['extra_supervision_units']==[f'P01_ESPACIAL_{i}' for i in IFRAMES],'intervention only')\n  require(row['extra_weights']==[.125]*4,'extra objective drift')\n  require(row['planned_physical_batch']==1 and row['planned_train_presentations']==13,'batch/budget drift')",
+      "evidence_level": "PRIMARY_SOURCE_DIRECTLY_INSPECTED"
+    },
+    {
+      "source": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/runner/backend.py",
+      "symbol": "TorchBackend",
+      "first_line": 49,
+      "last_line": 53,
+      "source_sha256": "1499a6670880e0fe8c511bb3bf8e497098dc2239420ed3867ddaa753685ff7b2",
+      "literal_code": " def backward(self,uid,weight):\n  x,y=self.store.train_unit(uid,self.branch);loss=balanced_loss(self.model(x),y);require(bool(torch.isfinite(loss)),'nonfinite loss');(weight*loss).backward();self.train_calls+=1;self.log('TRAIN_COMMITTED',unit=uid,weight=weight,loss=float(loss.detach()))\n def step(self):\n  require(self.train_calls==(self.updates+1)*13,'presentation budget mismatch')\n  require(all(p.grad is None or bool(torch.isfinite(p.grad).all()) for p in self.model.parameters()),'nonfinite gradient');self.optimizer.step();self.updates+=1;self.log('STEP_COMMITTED')",
+      "evidence_level": "PRIMARY_SOURCE_DIRECTLY_INSPECTED"
+    },
+    {
+      "source": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/ENSAIO_CIENTIFICO_FCS_P01_20261111_111157/registros/configuracao_selada/runner/backend.py",
+      "symbol": "TorchBackend",
+      "first_line": 54,
+      "last_line": 58,
+      "source_sha256": "1499a6670880e0fe8c511bb3bf8e497098dc2239420ed3867ddaa753685ff7b2",
+      "literal_code": " def save_final(self,update):\n  require(update==self.updates==20 and self.train_calls==260 and not self.final,'fixed final checkpoint requires update20')\n  checkpoint={'model':self.model.state_dict(),'optimizer':self.optimizer.state_dict(),'update':20,'selection':'FIXED_FINAL_NO_RESERVE_SELECTION','initial_digest':self.initial,'semantic_model_digest':tensor_state_digest(self.model.state_dict()),'pins':self.pins,'rng_torch':torch.get_rng_state(),'rng_numpy':repr(np.random.get_state()),'rng_python':repr(random.getstate())}\n  torch.save(checkpoint,self.out/'final_update20.pt');self.final=True;self.log('FINAL_SAVED',sha256=digest((self.out/'final_update20.pt').read_bytes()))\n def evaluate(self,uid):",
+      "evidence_level": "PRIMARY_SOURCE_DIRECTLY_INSPECTED"
+    }
+  ],
+  "architecture_and_loss_same_ast_core_vs_fcs": {
+    "Block": true,
+    "Model": true,
+    "balanced_loss": true
+  },
+  "original_vs_current_didactic_same_ast": {
+    "freeze_encoder": true,
+    "select_component": true,
+    "load_b1": true
+  },
+  "checkpoint_chain": {
+    "original_checkpoint": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/best.pt",
+    "original_sha256": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b",
+    "didactic_preserved_copy": "TRILHA3_213_SELECAO_MODELOS_STUDY5_20261122_124417/pesos/B1_historica.pt",
+    "didactic_copy_sha256": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b",
+    "same_file_bytes_sha256": true,
+    "loaded_in_this_task": "TRILHA3_213_SELECAO_MODELOS_STUDY5_20261122_124417/pesos/B1_historica.pt",
+    "original_checkpoint_not_deserialized": true
+  },
+  "didactic_receipt_source": {
+    "path": "TRILHA3_213_SELECAO_MODELOS_STUDY5_20261122_124417/resultados/FT_P01_CONCLUIDO.json",
+    "sha256": "2c3759195d2640363d8a43fe473c08ecca0e508fdc32f820ad88fa6873feb8b1",
+    "optimizer_updates": 10,
+    "training_forwards": 10,
+    "evaluation_forwards": 2,
+    "loss_before_each_update": [
+      0.9444091320037842,
+      0.9039825201034546,
+      0.8644950985908508,
+      0.8461247682571411,
+      0.820294201374054,
+      0.7721070647239685,
+      0.7485746741294861,
+      0.7052351832389832,
+      0.6957855820655823,
+      0.6671679019927979
+    ],
+    "loss_after_update10": 0.6963581442832947,
+    "frozen_encoder_elements": 294480,
+    "trainable_elements": 242721,
+    "parameters": [
+      {
+        "name": "enc.0.0.weight",
+        "shape": [
+          16,
+          3,
+          3,
+          3
+        ],
+        "numel": 432,
+        "trainable": false
+      },
+      {
+        "name": "enc.0.0.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16,
+        "trainable": false
+      },
+      {
+        "name": "enc.0.1.weight",
+        "shape": [
+          16
+        ],
+        "numel": 16,
+        "trainable": false
+      },
+      {
+        "name": "enc.0.1.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16,
+        "trainable": false
+      },
+      {
+        "name": "enc.0.3.weight",
+        "shape": [
+          16,
+          16,
+          3,
+          3
+        ],
+        "numel": 2304,
+        "trainable": false
+      },
+      {
+        "name": "enc.0.3.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16,
+        "trainable": false
+      },
+      {
+        "name": "enc.0.4.weight",
+        "shape": [
+          16
+        ],
+        "numel": 16,
+        "trainable": false
+      },
+      {
+        "name": "enc.0.4.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16,
+        "trainable": false
+      },
+      {
+        "name": "enc.1.0.weight",
+        "shape": [
+          32,
+          16,
+          3,
+          3
+        ],
+        "numel": 4608,
+        "trainable": false
+      },
+      {
+        "name": "enc.1.0.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32,
+        "trainable": false
+      },
+      {
+        "name": "enc.1.1.weight",
+        "shape": [
+          32
+        ],
+        "numel": 32,
+        "trainable": false
+      },
+      {
+        "name": "enc.1.1.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32,
+        "trainable": false
+      },
+      {
+        "name": "enc.1.3.weight",
+        "shape": [
+          32,
+          32,
+          3,
+          3
+        ],
+        "numel": 9216,
+        "trainable": false
+      },
+      {
+        "name": "enc.1.3.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32,
+        "trainable": false
+      },
+      {
+        "name": "enc.1.4.weight",
+        "shape": [
+          32
+        ],
+        "numel": 32,
+        "trainable": false
+      },
+      {
+        "name": "enc.1.4.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32,
+        "trainable": false
+      },
+      {
+        "name": "enc.2.0.weight",
+        "shape": [
+          64,
+          32,
+          3,
+          3
+        ],
+        "numel": 18432,
+        "trainable": false
+      },
+      {
+        "name": "enc.2.0.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64,
+        "trainable": false
+      },
+      {
+        "name": "enc.2.1.weight",
+        "shape": [
+          64
+        ],
+        "numel": 64,
+        "trainable": false
+      },
+      {
+        "name": "enc.2.1.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64,
+        "trainable": false
+      },
+      {
+        "name": "enc.2.3.weight",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "numel": 36864,
+        "trainable": false
+      },
+      {
+        "name": "enc.2.3.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64,
+        "trainable": false
+      },
+      {
+        "name": "enc.2.4.weight",
+        "shape": [
+          64
+        ],
+        "numel": 64,
+        "trainable": false
+      },
+      {
+        "name": "enc.2.4.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64,
+        "trainable": false
+      },
+      {
+        "name": "enc.3.0.weight",
+        "shape": [
+          128,
+          64,
+          3,
+          3
+        ],
+        "numel": 73728,
+        "trainable": false
+      },
+      {
+        "name": "enc.3.0.bias",
+        "shape": [
+          128
+        ],
+        "numel": 128,
+        "trainable": false
+      },
+      {
+        "name": "enc.3.1.weight",
+        "shape": [
+          128
+        ],
+        "numel": 128,
+        "trainable": false
+      },
+      {
+        "name": "enc.3.1.bias",
+        "shape": [
+          128
+        ],
+        "numel": 128,
+        "trainable": false
+      },
+      {
+        "name": "enc.3.3.weight",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ],
+        "numel": 147456,
+        "trainable": false
+      },
+      {
+        "name": "enc.3.3.bias",
+        "shape": [
+          128
+        ],
+        "numel": 128,
+        "trainable": false
+      },
+      {
+        "name": "enc.3.4.weight",
+        "shape": [
+          128
+        ],
+        "numel": 128,
+        "trainable": false
+      },
+      {
+        "name": "enc.3.4.bias",
+        "shape": [
+          128
+        ],
+        "numel": 128,
+        "trainable": false
+      },
+      {
+        "name": "up.0.weight",
+        "shape": [
+          64,
+          128,
+          3,
+          3
+        ],
+        "numel": 73728,
+        "trainable": true
+      },
+      {
+        "name": "up.0.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64,
+        "trainable": true
+      },
+      {
+        "name": "up.1.weight",
+        "shape": [
+          32,
+          64,
+          3,
+          3
+        ],
+        "numel": 18432,
+        "trainable": true
+      },
+      {
+        "name": "up.1.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32,
+        "trainable": true
+      },
+      {
+        "name": "up.2.weight",
+        "shape": [
+          16,
+          32,
+          3,
+          3
+        ],
+        "numel": 4608,
+        "trainable": true
+      },
+      {
+        "name": "up.2.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16,
+        "trainable": true
+      },
+      {
+        "name": "dec.0.0.weight",
+        "shape": [
+          64,
+          128,
+          3,
+          3
+        ],
+        "numel": 73728,
+        "trainable": true
+      },
+      {
+        "name": "dec.0.0.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64,
+        "trainable": true
+      },
+      {
+        "name": "dec.0.1.weight",
+        "shape": [
+          64
+        ],
+        "numel": 64,
+        "trainable": true
+      },
+      {
+        "name": "dec.0.1.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64,
+        "trainable": true
+      },
+      {
+        "name": "dec.0.3.weight",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "numel": 36864,
+        "trainable": true
+      },
+      {
+        "name": "dec.0.3.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64,
+        "trainable": true
+      },
+      {
+        "name": "dec.0.4.weight",
+        "shape": [
+          64
+        ],
+        "numel": 64,
+        "trainable": true
+      },
+      {
+        "name": "dec.0.4.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64,
+        "trainable": true
+      },
+      {
+        "name": "dec.1.0.weight",
+        "shape": [
+          32,
+          64,
+          3,
+          3
+        ],
+        "numel": 18432,
+        "trainable": true
+      },
+      {
+        "name": "dec.1.0.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32,
+        "trainable": true
+      },
+      {
+        "name": "dec.1.1.weight",
+        "shape": [
+          32
+        ],
+        "numel": 32,
+        "trainable": true
+      },
+      {
+        "name": "dec.1.1.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32,
+        "trainable": true
+      },
+      {
+        "name": "dec.1.3.weight",
+        "shape": [
+          32,
+          32,
+          3,
+          3
+        ],
+        "numel": 9216,
+        "trainable": true
+      },
+      {
+        "name": "dec.1.3.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32,
+        "trainable": true
+      },
+      {
+        "name": "dec.1.4.weight",
+        "shape": [
+          32
+        ],
+        "numel": 32,
+        "trainable": true
+      },
+      {
+        "name": "dec.1.4.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32,
+        "trainable": true
+      },
+      {
+        "name": "dec.2.0.weight",
+        "shape": [
+          16,
+          32,
+          3,
+          3
+        ],
+        "numel": 4608,
+        "trainable": true
+      },
+      {
+        "name": "dec.2.0.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16,
+        "trainable": true
+      },
+      {
+        "name": "dec.2.1.weight",
+        "shape": [
+          16
+        ],
+        "numel": 16,
+        "trainable": true
+      },
+      {
+        "name": "dec.2.1.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16,
+        "trainable": true
+      },
+      {
+        "name": "dec.2.3.weight",
+        "shape": [
+          16,
+          16,
+          3,
+          3
+        ],
+        "numel": 2304,
+        "trainable": true
+      },
+      {
+        "name": "dec.2.3.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16,
+        "trainable": true
+      },
+      {
+        "name": "dec.2.4.weight",
+        "shape": [
+          16
+        ],
+        "numel": 16,
+        "trainable": true
+      },
+      {
+        "name": "dec.2.4.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16,
+        "trainable": true
+      },
+      {
+        "name": "head.weight",
+        "shape": [
+          1,
+          16,
+          1,
+          1
+        ],
+        "numel": 16,
+        "trainable": true
+      },
+      {
+        "name": "head.bias",
+        "shape": [
+          1
+        ],
+        "numel": 1,
+        "trainable": true
+      }
+    ],
+    "checkpoint_contents_proven_by": "literal torch.save code in original executed source; FT checkpoints not deserialized here"
+  },
+  "synthetic_loss_example": {
+    "kind": "EXPLICITLY_SYNTHETIC_ARITHMETIC_NOT_NETWORK_OUTPUT",
+    "labels": [
+      1,
+      0,
+      -1
+    ],
+    "fixed_probabilities": [
+      0.8,
+      0.2,
+      0.999
+    ],
+    "known_indices": [
+      0,
+      1
+    ],
+    "positive_bce_mean": 0.2231435513142097,
+    "negative_bce_mean": 0.2231435513142097,
+    "classes_present": [
+      0,
+      1
+    ],
+    "balanced_bce": 0.2231435513142097,
+    "soft_dice": 0.8000000999999499,
+    "eps": 1e-06,
+    "loss": 0.4231434513142598,
+    "unknown_probability_not_used": true,
+    "only_positive_loss": 0.33425460069696,
+    "only_negative_loss": 1.2231385513392097,
+    "no_known_pixels": "ValueError in historical balanced_loss",
+    "neural_forwards": 0,
+    "backwards": 0,
+    "optimizer_steps": 0
+  },
+  "preparation_operations": {
+    "torch_checkpoints_loaded": 1,
+    "derived_checkpoint_reloads": 1,
+    "strict_architecture_loads": 2,
+    "checkpoint_saves": 1,
+    "neural_forwards": 0,
+    "backwards": 0,
+    "optimizer_steps": 0
+  }
+}

@@ -1,0 +1,1071 @@
+{
+  "version": "STUDY5_INTERNAL_SPATIAL_SPLIT_PROPOSAL_1",
+  "frozen_for_proposal_utc": "2026-11-11T12:18:32.310839+00:00",
+  "scope": "somente novo ensaio futuro; não reescreve splits/contratos históricos",
+  "independent_test": false,
+  "reservation_claim": "reserva interna exposta, congelada antes de candidato novo; não cega nem independente",
+  "selected_by": "corte cronológico dos oito frames já disponíveis: primeiros quatro reservados, últimos quatro intervenção; omissões83/91 já conhecidas motivam a intervenção",
+  "historical_results_already_known": true,
+  "training_executed": false,
+  "role_counts": {
+    "RESERVA_INTERNA_EXPOSTA": {
+      "frames": [
+        65,
+        66,
+        73,
+        74
+      ],
+      "B2_source_union": [
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ],
+      "positive": 5674,
+      "negative_directed": 65
+    },
+    "INTERVENCAO_INTERNA_EXPOSTA": {
+      "frames": [
+        82,
+        83,
+        91,
+        92
+      ],
+      "B2_source_union": [
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94
+      ],
+      "positive": 7062,
+      "negative_directed": 0
+    }
+  },
+  "B2_source_overlap_between_roles": [],
+  "SAM_temporal_context_overlap_between_roles": true,
+  "SAM_overlap_reason": "propagação65..110 ancorada80 cruza ambos; comparador histórico, não independente",
+  "records": [
+    {
+      "id": "P01_ESPACIAL_65",
+      "frame": 65,
+      "source": "ESM4",
+      "identity_semantics": "porção-alvo aparente por frame; não identidade material demonstrada",
+      "role_proposed": "RESERVA_INTERNA_EXPOSTA",
+      "reference_path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/referencias/ESM4_0065_DERIVADA_ABERTA.npz",
+      "reference_sha256": "8faeb8bc0bf832afc0499e130948040272c8a473ade47307df849d836fa5dcff",
+      "positive_documented": 1180,
+      "negative_directed_documented": 65,
+      "context": [
+        683,
+        236,
+        1171,
+        724
+      ],
+      "positive_prompt_frozen": [
+        [
+          928,
+          490
+        ]
+      ],
+      "negative_prompts_frozen": [
+        [
+          975,
+          510
+        ],
+        [
+          899,
+          480
+        ]
+      ],
+      "prompt_origin": "inicialização histórica independente frame80, já exposta; não novos pontosCVAT nem derivação da referência reservada",
+      "inputs": {
+        "B1": [
+          {
+            "source": "ESM4",
+            "index": 65,
+            "png_path": "m2/casos_transicao/frames/ESM4_0065.png",
+            "sha256": "f3e3c8b5cbefd1924cf5465f952b49940d1cd436f4eee8306384e0f864ef0ec2"
+          }
+        ],
+        "B2": [
+          {
+            "source": "ESM4",
+            "index": 63,
+            "png_path": "m2/casos_transicao/frames/ESM4_0063.png",
+            "sha256": "21834322870ce45777529fbbeb24254581e2feb0c9af5109ab38312e2f754494"
+          },
+          {
+            "source": "ESM4",
+            "index": 64,
+            "png_path": "m2/casos_transicao/frames/ESM4_0064.png",
+            "sha256": "16c31f8b61934755b2090c7a35affa8a2c2c50028111d4bfc1dd5ecfba653e20"
+          },
+          {
+            "source": "ESM4",
+            "index": 65,
+            "png_path": "m2/casos_transicao/frames/ESM4_0065.png",
+            "sha256": "f3e3c8b5cbefd1924cf5465f952b49940d1cd436f4eee8306384e0f864ef0ec2"
+          },
+          {
+            "source": "ESM4",
+            "index": 66,
+            "png_path": "m2/casos_transicao/frames/ESM4_0066.png",
+            "sha256": "7c7d1185e9e31c96a1118a2d7239df7d3980eba08765a7d9afb9a41fe5d34755"
+          },
+          {
+            "source": "ESM4",
+            "index": 67,
+            "png_path": "m2/casos_transicao/frames/ESM4_0067.png",
+            "sha256": "051a2cb76c27358f6dc7711586bac4185930181fba7f2650665d83afc706842e"
+          }
+        ]
+      },
+      "spatial_reference_partial": true,
+      "complete_contour": false,
+      "exposure": "HISTORICA_HUMANA_E_IA_E_AGORA_SEQUENCIA_REVISADA; consultaPNGoriginal não discriminada nesta leitura"
+    },
+    {
+      "id": "P01_ESPACIAL_66",
+      "frame": 66,
+      "source": "ESM4",
+      "identity_semantics": "porção-alvo aparente por frame; não identidade material demonstrada",
+      "role_proposed": "RESERVA_INTERNA_EXPOSTA",
+      "reference_path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/referencias/ESM4_0066_DERIVADA_ABERTA.npz",
+      "reference_sha256": "e2f9f3653006528b8d7702e2dbe16a4b17959a6a2cebd44526f044412236a35f",
+      "positive_documented": 1507,
+      "negative_directed_documented": 0,
+      "context": [
+        683,
+        236,
+        1171,
+        724
+      ],
+      "positive_prompt_frozen": [
+        [
+          928,
+          490
+        ]
+      ],
+      "negative_prompts_frozen": [
+        [
+          975,
+          510
+        ],
+        [
+          899,
+          480
+        ]
+      ],
+      "prompt_origin": "inicialização histórica independente frame80, já exposta; não novos pontosCVAT nem derivação da referência reservada",
+      "inputs": {
+        "B1": [
+          {
+            "source": "ESM4",
+            "index": 66,
+            "png_path": "m2/casos_transicao/frames/ESM4_0066.png",
+            "sha256": "7c7d1185e9e31c96a1118a2d7239df7d3980eba08765a7d9afb9a41fe5d34755"
+          }
+        ],
+        "B2": [
+          {
+            "source": "ESM4",
+            "index": 64,
+            "png_path": "m2/casos_transicao/frames/ESM4_0064.png",
+            "sha256": "16c31f8b61934755b2090c7a35affa8a2c2c50028111d4bfc1dd5ecfba653e20"
+          },
+          {
+            "source": "ESM4",
+            "index": 65,
+            "png_path": "m2/casos_transicao/frames/ESM4_0065.png",
+            "sha256": "f3e3c8b5cbefd1924cf5465f952b49940d1cd436f4eee8306384e0f864ef0ec2"
+          },
+          {
+            "source": "ESM4",
+            "index": 66,
+            "png_path": "m2/casos_transicao/frames/ESM4_0066.png",
+            "sha256": "7c7d1185e9e31c96a1118a2d7239df7d3980eba08765a7d9afb9a41fe5d34755"
+          },
+          {
+            "source": "ESM4",
+            "index": 67,
+            "png_path": "m2/casos_transicao/frames/ESM4_0067.png",
+            "sha256": "051a2cb76c27358f6dc7711586bac4185930181fba7f2650665d83afc706842e"
+          },
+          {
+            "source": "ESM4",
+            "index": 68,
+            "png_path": "m2/casos_transicao/frames/ESM4_0068.png",
+            "sha256": "18f3a2062e1a592efeb123afb80425a42ba69f991b3181981f59dfffa97c1ca1"
+          }
+        ]
+      },
+      "spatial_reference_partial": true,
+      "complete_contour": false,
+      "exposure": "HISTORICA_HUMANA_E_IA_E_AGORA_SEQUENCIA_REVISADA; consultaPNGoriginal não discriminada nesta leitura"
+    },
+    {
+      "id": "P01_ESPACIAL_73",
+      "frame": 73,
+      "source": "ESM4",
+      "identity_semantics": "porção-alvo aparente por frame; não identidade material demonstrada",
+      "role_proposed": "RESERVA_INTERNA_EXPOSTA",
+      "reference_path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/referencias/ESM4_0073_DERIVADA_ABERTA.npz",
+      "reference_sha256": "3ec8a790d4df8b427803381d0fa1846ea3c690625150ae9ca60b242604323a4a",
+      "positive_documented": 1573,
+      "negative_directed_documented": 0,
+      "context": [
+        683,
+        236,
+        1171,
+        724
+      ],
+      "positive_prompt_frozen": [
+        [
+          928,
+          490
+        ]
+      ],
+      "negative_prompts_frozen": [
+        [
+          975,
+          510
+        ],
+        [
+          899,
+          480
+        ]
+      ],
+      "prompt_origin": "inicialização histórica independente frame80, já exposta; não novos pontosCVAT nem derivação da referência reservada",
+      "inputs": {
+        "B1": [
+          {
+            "source": "ESM4",
+            "index": 73,
+            "png_path": "m2/casos_transicao/frames/ESM4_0073.png",
+            "sha256": "1c8984b1ff04f6fff4e237b09e517160b812b74203dc4b12fce772a954c6316f"
+          }
+        ],
+        "B2": [
+          {
+            "source": "ESM4",
+            "index": 71,
+            "png_path": "m2/casos_transicao/frames/ESM4_0071.png",
+            "sha256": "71effe57a9cf17d1056b40b2f90d63fba2d86912b9b4ff61965a0b7dd1d9b0e8"
+          },
+          {
+            "source": "ESM4",
+            "index": 72,
+            "png_path": "m2/casos_transicao/frames/ESM4_0072.png",
+            "sha256": "74eefdbb52035478e903ab4d6d31ce22bb0aa0d665ae82034b77108bbda47571"
+          },
+          {
+            "source": "ESM4",
+            "index": 73,
+            "png_path": "m2/casos_transicao/frames/ESM4_0073.png",
+            "sha256": "1c8984b1ff04f6fff4e237b09e517160b812b74203dc4b12fce772a954c6316f"
+          },
+          {
+            "source": "ESM4",
+            "index": 74,
+            "png_path": "m2/casos_transicao/frames/ESM4_0074.png",
+            "sha256": "0ef75d3ac2acf4fe0437383bac6a4f52af885eaec91643427b289ce852a3e1fe"
+          },
+          {
+            "source": "ESM4",
+            "index": 75,
+            "png_path": "m2/casos_transicao/frames/ESM4_0075.png",
+            "sha256": "59379e648909bebe0a5690da8a3484f4777da7daca843cd8c055a66536e50999"
+          }
+        ]
+      },
+      "spatial_reference_partial": true,
+      "complete_contour": false,
+      "exposure": "HISTORICA_HUMANA_E_IA_E_AGORA_SEQUENCIA_REVISADA; consultaPNGoriginal não discriminada nesta leitura"
+    },
+    {
+      "id": "P01_ESPACIAL_74",
+      "frame": 74,
+      "source": "ESM4",
+      "identity_semantics": "porção-alvo aparente por frame; não identidade material demonstrada",
+      "role_proposed": "RESERVA_INTERNA_EXPOSTA",
+      "reference_path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/referencias/ESM4_0074_DERIVADA_ABERTA.npz",
+      "reference_sha256": "3bd30e04252d03fd55edaac5f4d3bce3141689cde857cd25fb23471800b8d02e",
+      "positive_documented": 1414,
+      "negative_directed_documented": 0,
+      "context": [
+        683,
+        236,
+        1171,
+        724
+      ],
+      "positive_prompt_frozen": [
+        [
+          928,
+          490
+        ]
+      ],
+      "negative_prompts_frozen": [
+        [
+          975,
+          510
+        ],
+        [
+          899,
+          480
+        ]
+      ],
+      "prompt_origin": "inicialização histórica independente frame80, já exposta; não novos pontosCVAT nem derivação da referência reservada",
+      "inputs": {
+        "B1": [
+          {
+            "source": "ESM4",
+            "index": 74,
+            "png_path": "m2/casos_transicao/frames/ESM4_0074.png",
+            "sha256": "0ef75d3ac2acf4fe0437383bac6a4f52af885eaec91643427b289ce852a3e1fe"
+          }
+        ],
+        "B2": [
+          {
+            "source": "ESM4",
+            "index": 72,
+            "png_path": "m2/casos_transicao/frames/ESM4_0072.png",
+            "sha256": "74eefdbb52035478e903ab4d6d31ce22bb0aa0d665ae82034b77108bbda47571"
+          },
+          {
+            "source": "ESM4",
+            "index": 73,
+            "png_path": "m2/casos_transicao/frames/ESM4_0073.png",
+            "sha256": "1c8984b1ff04f6fff4e237b09e517160b812b74203dc4b12fce772a954c6316f"
+          },
+          {
+            "source": "ESM4",
+            "index": 74,
+            "png_path": "m2/casos_transicao/frames/ESM4_0074.png",
+            "sha256": "0ef75d3ac2acf4fe0437383bac6a4f52af885eaec91643427b289ce852a3e1fe"
+          },
+          {
+            "source": "ESM4",
+            "index": 75,
+            "png_path": "m2/casos_transicao/frames/ESM4_0075.png",
+            "sha256": "59379e648909bebe0a5690da8a3484f4777da7daca843cd8c055a66536e50999"
+          },
+          {
+            "source": "ESM4",
+            "index": 76,
+            "png_path": "m2/casos_transicao/frames/ESM4_0076.png",
+            "sha256": "e0c18d51f5e2de96df378f7e038ee1c376c562e4c255c54421cba8eeb9ec2551"
+          }
+        ]
+      },
+      "spatial_reference_partial": true,
+      "complete_contour": false,
+      "exposure": "HISTORICA_HUMANA_E_IA_E_AGORA_SEQUENCIA_REVISADA; consultaPNGoriginal não discriminada nesta leitura"
+    },
+    {
+      "id": "P01_ESPACIAL_82",
+      "frame": 82,
+      "source": "ESM4",
+      "identity_semantics": "porção-alvo aparente por frame; não identidade material demonstrada",
+      "role_proposed": "INTERVENCAO_INTERNA_EXPOSTA",
+      "reference_path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/referencias/ESM4_0082_DERIVADA_ABERTA.npz",
+      "reference_sha256": "e35393a1b3859fc3324ec5f1542d8f7e2bcf3caea5f34556c4f1e0261f5fdade",
+      "positive_documented": 2245,
+      "negative_directed_documented": 0,
+      "context": [
+        683,
+        236,
+        1171,
+        724
+      ],
+      "positive_prompt_frozen": [
+        [
+          928,
+          490
+        ]
+      ],
+      "negative_prompts_frozen": [
+        [
+          975,
+          510
+        ],
+        [
+          899,
+          480
+        ]
+      ],
+      "prompt_origin": "inicialização histórica independente frame80, já exposta; não novos pontosCVAT nem derivação da referência reservada",
+      "inputs": {
+        "B1": [
+          {
+            "source": "ESM4",
+            "index": 82,
+            "png_path": "m2/casos_transicao/frames/ESM4_0082.png",
+            "sha256": "e6cbeb75313dded4c5fdcfedb5e39d98c23d5f8e0b1063065dfae4bd160e88a8"
+          }
+        ],
+        "B2": [
+          {
+            "source": "ESM4",
+            "index": 80,
+            "png_path": "m2/casos_transicao/frames/ESM4_0080.png",
+            "sha256": "92243bb4f96a8e23f4aab8b28b747f0421551d39b0d1a71d6fbc7c32b9284d09"
+          },
+          {
+            "source": "ESM4",
+            "index": 81,
+            "png_path": "m2/casos_transicao/frames/ESM4_0081.png",
+            "sha256": "a3a161801366a2bca3e852b4b0daa3550a9ae16c3570f33abbcdd6c41bce5737"
+          },
+          {
+            "source": "ESM4",
+            "index": 82,
+            "png_path": "m2/casos_transicao/frames/ESM4_0082.png",
+            "sha256": "e6cbeb75313dded4c5fdcfedb5e39d98c23d5f8e0b1063065dfae4bd160e88a8"
+          },
+          {
+            "source": "ESM4",
+            "index": 83,
+            "png_path": "m2/casos_transicao/frames/ESM4_0083.png",
+            "sha256": "0453baf7cc2143e722853f00f75b76822ed741ded5bb1170f1b82fa6d0e7e6f0"
+          },
+          {
+            "source": "ESM4",
+            "index": 84,
+            "png_path": "m2/casos_transicao/frames/ESM4_0084.png",
+            "sha256": "0a7251130e6ecc04f34749f3441c5a32668b25855b6d0120ee1968ee2d010c21"
+          }
+        ]
+      },
+      "spatial_reference_partial": true,
+      "complete_contour": false,
+      "exposure": "HISTORICA_HUMANA_E_IA_E_AGORA_SEQUENCIA_REVISADA; consultaPNGoriginal não discriminada nesta leitura"
+    },
+    {
+      "id": "P01_ESPACIAL_83",
+      "frame": 83,
+      "source": "ESM4",
+      "identity_semantics": "porção-alvo aparente por frame; não identidade material demonstrada",
+      "role_proposed": "INTERVENCAO_INTERNA_EXPOSTA",
+      "reference_path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/referencias/ESM4_0083_DERIVADA_ABERTA.npz",
+      "reference_sha256": "9ce89bb05d6e7546e46932714da3bdddd348a9c32ede2d0f6da02870a70b3af7",
+      "positive_documented": 1459,
+      "negative_directed_documented": 0,
+      "context": [
+        683,
+        236,
+        1171,
+        724
+      ],
+      "positive_prompt_frozen": [
+        [
+          928,
+          490
+        ]
+      ],
+      "negative_prompts_frozen": [
+        [
+          975,
+          510
+        ],
+        [
+          899,
+          480
+        ]
+      ],
+      "prompt_origin": "inicialização histórica independente frame80, já exposta; não novos pontosCVAT nem derivação da referência reservada",
+      "inputs": {
+        "B1": [
+          {
+            "source": "ESM4",
+            "index": 83,
+            "png_path": "m2/casos_transicao/frames/ESM4_0083.png",
+            "sha256": "0453baf7cc2143e722853f00f75b76822ed741ded5bb1170f1b82fa6d0e7e6f0"
+          }
+        ],
+        "B2": [
+          {
+            "source": "ESM4",
+            "index": 81,
+            "png_path": "m2/casos_transicao/frames/ESM4_0081.png",
+            "sha256": "a3a161801366a2bca3e852b4b0daa3550a9ae16c3570f33abbcdd6c41bce5737"
+          },
+          {
+            "source": "ESM4",
+            "index": 82,
+            "png_path": "m2/casos_transicao/frames/ESM4_0082.png",
+            "sha256": "e6cbeb75313dded4c5fdcfedb5e39d98c23d5f8e0b1063065dfae4bd160e88a8"
+          },
+          {
+            "source": "ESM4",
+            "index": 83,
+            "png_path": "m2/casos_transicao/frames/ESM4_0083.png",
+            "sha256": "0453baf7cc2143e722853f00f75b76822ed741ded5bb1170f1b82fa6d0e7e6f0"
+          },
+          {
+            "source": "ESM4",
+            "index": 84,
+            "png_path": "m2/casos_transicao/frames/ESM4_0084.png",
+            "sha256": "0a7251130e6ecc04f34749f3441c5a32668b25855b6d0120ee1968ee2d010c21"
+          },
+          {
+            "source": "ESM4",
+            "index": 85,
+            "png_path": "m2/casos_transicao/frames/ESM4_0085.png",
+            "sha256": "0d9f837cc4c7f87de877b23d575fb58e7bfe55efc82681d54fddf21eaf1a8bf1"
+          }
+        ]
+      },
+      "spatial_reference_partial": true,
+      "complete_contour": false,
+      "exposure": "HISTORICA_HUMANA_E_IA_E_AGORA_SEQUENCIA_REVISADA; consultaPNGoriginal não discriminada nesta leitura"
+    },
+    {
+      "id": "P01_ESPACIAL_91",
+      "frame": 91,
+      "source": "ESM4",
+      "identity_semantics": "porção-alvo aparente por frame; não identidade material demonstrada",
+      "role_proposed": "INTERVENCAO_INTERNA_EXPOSTA",
+      "reference_path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/referencias/ESM4_0091_DERIVADA_ABERTA.npz",
+      "reference_sha256": "0440ea9be8d9743dadaef17955fb71e0078b25dc21f94e726aba9175e4c6d5cf",
+      "positive_documented": 1806,
+      "negative_directed_documented": 0,
+      "context": [
+        683,
+        236,
+        1171,
+        724
+      ],
+      "positive_prompt_frozen": [
+        [
+          928,
+          490
+        ]
+      ],
+      "negative_prompts_frozen": [
+        [
+          975,
+          510
+        ],
+        [
+          899,
+          480
+        ]
+      ],
+      "prompt_origin": "inicialização histórica independente frame80, já exposta; não novos pontosCVAT nem derivação da referência reservada",
+      "inputs": {
+        "B1": [
+          {
+            "source": "ESM4",
+            "index": 91,
+            "png_path": "m2/casos_transicao/frames/ESM4_0091.png",
+            "sha256": "65fe59f617285df2ddde4625918399393d7331095767d4a6ae980766ff88e48c"
+          }
+        ],
+        "B2": [
+          {
+            "source": "ESM4",
+            "index": 89,
+            "png_path": "m2/casos_transicao/frames/ESM4_0089.png",
+            "sha256": "6801222ae47b5206d2594310544400fc7474973d0743c6ad131d84cfe09d6144"
+          },
+          {
+            "source": "ESM4",
+            "index": 90,
+            "png_path": "m2/casos_transicao/frames/ESM4_0090.png",
+            "sha256": "b5519cd14a282c798c142363956aeac8792fe15934ac6f11ec0b1ccd16623023"
+          },
+          {
+            "source": "ESM4",
+            "index": 91,
+            "png_path": "m2/casos_transicao/frames/ESM4_0091.png",
+            "sha256": "65fe59f617285df2ddde4625918399393d7331095767d4a6ae980766ff88e48c"
+          },
+          {
+            "source": "ESM4",
+            "index": 92,
+            "png_path": "m2/casos_transicao/frames/ESM4_0092.png",
+            "sha256": "9e1fb85efe82a37eceae1d8e62ee41368d12d5a8fb220010ebeeedfece6c0021"
+          },
+          {
+            "source": "ESM4",
+            "index": 93,
+            "png_path": "m2/casos_transicao/frames/ESM4_0093.png",
+            "sha256": "852c7cc3d25008dd768ff016738ab1dd4c9cb5d62b1d8df4acefa24d82905907"
+          }
+        ]
+      },
+      "spatial_reference_partial": true,
+      "complete_contour": false,
+      "exposure": "HISTORICA_HUMANA_E_IA_E_AGORA_SEQUENCIA_REVISADA; consultaPNGoriginal não discriminada nesta leitura"
+    },
+    {
+      "id": "P01_ESPACIAL_92",
+      "frame": 92,
+      "source": "ESM4",
+      "identity_semantics": "porção-alvo aparente por frame; não identidade material demonstrada",
+      "role_proposed": "INTERVENCAO_INTERNA_EXPOSTA",
+      "reference_path": "CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/referencias/ESM4_0092_DERIVADA_ABERTA.npz",
+      "reference_sha256": "d3a1114996a6a65db1beb5509e5665d608c7daa9d834aac0011cbaf434d5d514",
+      "positive_documented": 1552,
+      "negative_directed_documented": 0,
+      "context": [
+        683,
+        236,
+        1171,
+        724
+      ],
+      "positive_prompt_frozen": [
+        [
+          928,
+          490
+        ]
+      ],
+      "negative_prompts_frozen": [
+        [
+          975,
+          510
+        ],
+        [
+          899,
+          480
+        ]
+      ],
+      "prompt_origin": "inicialização histórica independente frame80, já exposta; não novos pontosCVAT nem derivação da referência reservada",
+      "inputs": {
+        "B1": [
+          {
+            "source": "ESM4",
+            "index": 92,
+            "png_path": "m2/casos_transicao/frames/ESM4_0092.png",
+            "sha256": "9e1fb85efe82a37eceae1d8e62ee41368d12d5a8fb220010ebeeedfece6c0021"
+          }
+        ],
+        "B2": [
+          {
+            "source": "ESM4",
+            "index": 90,
+            "png_path": "m2/casos_transicao/frames/ESM4_0090.png",
+            "sha256": "b5519cd14a282c798c142363956aeac8792fe15934ac6f11ec0b1ccd16623023"
+          },
+          {
+            "source": "ESM4",
+            "index": 91,
+            "png_path": "m2/casos_transicao/frames/ESM4_0091.png",
+            "sha256": "65fe59f617285df2ddde4625918399393d7331095767d4a6ae980766ff88e48c"
+          },
+          {
+            "source": "ESM4",
+            "index": 92,
+            "png_path": "m2/casos_transicao/frames/ESM4_0092.png",
+            "sha256": "9e1fb85efe82a37eceae1d8e62ee41368d12d5a8fb220010ebeeedfece6c0021"
+          },
+          {
+            "source": "ESM4",
+            "index": 93,
+            "png_path": "m2/casos_transicao/frames/ESM4_0093.png",
+            "sha256": "852c7cc3d25008dd768ff016738ab1dd4c9cb5d62b1d8df4acefa24d82905907"
+          },
+          {
+            "source": "ESM4",
+            "index": 94,
+            "png_path": "m2/casos_transicao/frames/ESM4_0094.png",
+            "sha256": "d2623d1e9cd2cbee258bf835caa3047adb76620b945a8ff172795a20a00ae3c9"
+          }
+        ]
+      },
+      "spatial_reference_partial": true,
+      "complete_contour": false,
+      "exposure": "HISTORICA_HUMANA_E_IA_E_AGORA_SEQUENCIA_REVISADA; consultaPNGoriginal não discriminada nesta leitura"
+    }
+  ],
+  "base_train_units": [
+    {
+      "id": "C02_27_C02_AXIS",
+      "source": "ESM1",
+      "identity": "C02_AXIS",
+      "frame": 27,
+      "weight_in_original_grouped_loss": 0.1,
+      "prepared_inputs": [
+        {
+          "arm": "B1",
+          "file": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/C02_27_C02_AXIS.npz",
+          "sha256": "26c987d1aab39b0c7d382c8c3082e6b8ffc9b9c85b948c9074a4b7423b000433",
+          "indices": [
+            27
+          ],
+          "x_shape": [
+            1,
+            3,
+            488,
+            488
+          ]
+        },
+        {
+          "arm": "B2",
+          "file": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/C02_27_C02_AXIS.npz",
+          "sha256": "a60dc969a82f4bbe445393b7d5214b9af46aeb841e3342b33d2fc0ab2ccf6208",
+          "indices": [
+            25,
+            26,
+            27,
+            28,
+            29
+          ],
+          "x_shape": [
+            1,
+            7,
+            488,
+            488
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C02_27_C02_NEIGHBOR",
+      "source": "ESM1",
+      "identity": "C02_NEIGHBOR",
+      "frame": 27,
+      "weight_in_original_grouped_loss": 0.1,
+      "prepared_inputs": [
+        {
+          "arm": "B1",
+          "file": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/C02_27_C02_NEIGHBOR.npz",
+          "sha256": "a046806af7fa207a258a709fced76a0a9614dd4812a788d8049e732508ddd58c",
+          "indices": [
+            27
+          ],
+          "x_shape": [
+            1,
+            3,
+            488,
+            488
+          ]
+        },
+        {
+          "arm": "B2",
+          "file": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/C02_27_C02_NEIGHBOR.npz",
+          "sha256": "670127aadec0589aa8b579adb904dcf3600fd859d2e825a8ca4487ffbc9d6fb2",
+          "indices": [
+            25,
+            26,
+            27,
+            28,
+            29
+          ],
+          "x_shape": [
+            1,
+            7,
+            488,
+            488
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C02_40_C02_AXIS",
+      "source": "ESM1",
+      "identity": "C02_AXIS",
+      "frame": 40,
+      "weight_in_original_grouped_loss": 0.1,
+      "prepared_inputs": [
+        {
+          "arm": "B1",
+          "file": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/C02_40_C02_AXIS.npz",
+          "sha256": "4594e20254da198d96a1fb5345b17b6cb967b45a7f137285440c546cb1bf5c30",
+          "indices": [
+            40
+          ],
+          "x_shape": [
+            1,
+            3,
+            488,
+            488
+          ]
+        },
+        {
+          "arm": "B2",
+          "file": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/C02_40_C02_AXIS.npz",
+          "sha256": "971edd44a1418a48945f3b395f915c6a197ee1d1075d2c78adfa8f646be9e928",
+          "indices": [
+            38,
+            39,
+            40,
+            41,
+            42
+          ],
+          "x_shape": [
+            1,
+            7,
+            488,
+            488
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C02_40_C02_NEIGHBOR",
+      "source": "ESM1",
+      "identity": "C02_NEIGHBOR",
+      "frame": 40,
+      "weight_in_original_grouped_loss": 0.1,
+      "prepared_inputs": [
+        {
+          "arm": "B1",
+          "file": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/C02_40_C02_NEIGHBOR.npz",
+          "sha256": "02b09112e649c352daa09f23d7f3fb9aeeca03a9e275e4edd2dc15b662695d3d",
+          "indices": [
+            40
+          ],
+          "x_shape": [
+            1,
+            3,
+            488,
+            488
+          ]
+        },
+        {
+          "arm": "B2",
+          "file": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/C02_40_C02_NEIGHBOR.npz",
+          "sha256": "d2056611c2ed8ac04e82df3e6e6f70a6bd2a3f439ed2061cc6c56f686e62884c",
+          "indices": [
+            38,
+            39,
+            40,
+            41,
+            42
+          ],
+          "x_shape": [
+            1,
+            7,
+            488,
+            488
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C01_68_C01_ATTACHED_REMNANT",
+      "source": "ESM1",
+      "identity": "C01_ATTACHED_REMNANT",
+      "frame": 68,
+      "weight_in_original_grouped_loss": 0.1,
+      "prepared_inputs": [
+        {
+          "arm": "B1",
+          "file": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/C01_68_C01_ATTACHED_REMNANT.npz",
+          "sha256": "542a76f120f68e8361ec16212a9ec69827bea5597be172b4016a00b4cfd0fa4e",
+          "indices": [
+            68
+          ],
+          "x_shape": [
+            1,
+            3,
+            488,
+            488
+          ]
+        },
+        {
+          "arm": "B2",
+          "file": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/C01_68_C01_ATTACHED_REMNANT.npz",
+          "sha256": "c66393a6e2df62a942f533735357dce1b17c8824ba0edb374085e76501a7f6b9",
+          "indices": [
+            66,
+            67,
+            68,
+            69,
+            70
+          ],
+          "x_shape": [
+            1,
+            7,
+            488,
+            488
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C01_68_C01_UPPER_NEIGHBOR",
+      "source": "ESM1",
+      "identity": "C01_UPPER_NEIGHBOR",
+      "frame": 68,
+      "weight_in_original_grouped_loss": 0.1,
+      "prepared_inputs": [
+        {
+          "arm": "B1",
+          "file": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/C01_68_C01_UPPER_NEIGHBOR.npz",
+          "sha256": "b0cda5efb808cb9537f86f8f240e50f6b6e882e7f281742f08a532b014f8fb29",
+          "indices": [
+            68
+          ],
+          "x_shape": [
+            1,
+            3,
+            488,
+            488
+          ]
+        },
+        {
+          "arm": "B2",
+          "file": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/C01_68_C01_UPPER_NEIGHBOR.npz",
+          "sha256": "52822063e01290ebd85367582cb32d0246d1e18fc4e9dc98a1005bc534c9133c",
+          "indices": [
+            66,
+            67,
+            68,
+            69,
+            70
+          ],
+          "x_shape": [
+            1,
+            7,
+            488,
+            488
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C01_80_C01_ATTACHED_REMNANT",
+      "source": "ESM1",
+      "identity": "C01_ATTACHED_REMNANT",
+      "frame": 80,
+      "weight_in_original_grouped_loss": 0.1,
+      "prepared_inputs": [
+        {
+          "arm": "B1",
+          "file": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/C01_80_C01_ATTACHED_REMNANT.npz",
+          "sha256": "eed5d6bb80027957424578a925e7932fcc6dc74d13d6123d634c7fd748eddc6e",
+          "indices": [
+            80
+          ],
+          "x_shape": [
+            1,
+            3,
+            488,
+            488
+          ]
+        },
+        {
+          "arm": "B2",
+          "file": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/C01_80_C01_ATTACHED_REMNANT.npz",
+          "sha256": "356597c34f00795826c4834d4c6e5bca686abecf0caaaf65bfc01ac9fb9c70b7",
+          "indices": [
+            78,
+            79,
+            80,
+            81,
+            82
+          ],
+          "x_shape": [
+            1,
+            7,
+            488,
+            488
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C01_80_C01_UPPER_NEIGHBOR",
+      "source": "ESM1",
+      "identity": "C01_UPPER_NEIGHBOR",
+      "frame": 80,
+      "weight_in_original_grouped_loss": 0.1,
+      "prepared_inputs": [
+        {
+          "arm": "B1",
+          "file": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/C01_80_C01_UPPER_NEIGHBOR.npz",
+          "sha256": "d3a69e6262c0ab6722e5021edc465b4ac60a1cc376ad79000b5097ab6daa3603",
+          "indices": [
+            80
+          ],
+          "x_shape": [
+            1,
+            3,
+            488,
+            488
+          ]
+        },
+        {
+          "arm": "B2",
+          "file": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/C01_80_C01_UPPER_NEIGHBOR.npz",
+          "sha256": "b1152b27c76eec470822fe5103d15154b5187b1c56cf15241462c4a4e67ab44d",
+          "indices": [
+            78,
+            79,
+            80,
+            81,
+            82
+          ],
+          "x_shape": [
+            1,
+            7,
+            488,
+            488
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1",
+      "source": "ESM1",
+      "identity": "C01_FAINT_SEGMENT",
+      "frame": 68,
+      "weight_in_original_grouped_loss": 0.2,
+      "prepared_inputs": [
+        {
+          "arm": "B1",
+          "file": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/preparacao_c01_68_v1/B1_C01_68.npz",
+          "sha256": "33d099514768ce445b95c90008747f03ccbae58b3f9bfff6dfdb70bb29d352fe",
+          "indices": [
+            68
+          ],
+          "x_shape": [
+            1,
+            3,
+            488,
+            488
+          ]
+        },
+        {
+          "arm": "B2",
+          "file": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/preparacao_c01_68_v1/B2_C01_68.npz",
+          "sha256": "c1183a48f85cc05368ec50b6f6f76887e1a5594192d47f72b4ee2febacb2ad4a",
+          "indices": [
+            66,
+            67,
+            68,
+            69,
+            70
+          ],
+          "x_shape": [
+            1,
+            7,
+            488,
+            488
+          ]
+        }
+      ]
+    }
+  ],
+  "human_CVAT_points_used_as_training_labels_or_prompts": false,
+  "legacy_banks_modified": false,
+  "scientific_state": "DEPENDENCIA_EXPERIMENTAL_EXPLICITA"
+}

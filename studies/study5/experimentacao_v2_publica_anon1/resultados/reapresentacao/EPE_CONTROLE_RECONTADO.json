@@ -1,0 +1,14 @@
+[
+  {
+    "método": "TVL1",
+    "verdade": "translação artificial(2,−1)",
+    "EPE médio (px)": 0.011002595536410809,
+    "pixels com verdade": 20066
+  },
+  {
+    "método": "SEA_RAFT",
+    "verdade": "translação artificial(2,−1)",
+    "EPE médio (px)": 0.014176292344927788,
+    "pixels com verdade": 20066
+  }
+]

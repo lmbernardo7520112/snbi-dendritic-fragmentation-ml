@@ -1,0 +1,51 @@
+{
+  "manifest_entries": 63,
+  "categories": {
+    "dados": 12,
+    "pesos": 2,
+    "fontes_historicas": 11,
+    "auxiliares": 38
+  },
+  "preservation_records": 69,
+  "added_document_records": [
+    {
+      "path": "local-anon://p-8ee123851657961fa894487c",
+      "sha256": "473b12ba302612721ad36ea2db7f212c6b2576e3519042bce28ec3fec3f3fdde",
+      "classe": "A_DOCUMENTO_LIDO"
+    },
+    {
+      "path": "local-anon://p-7a1c9625e20b02b6cf8676c7",
+      "sha256": "df4500116290270b2851828baf16744b492afe86b70a57a9943ef1ca42ee2a06",
+      "classe": "A_DOCUMENTO_LIDO"
+    },
+    {
+      "path": "local-anon://p-c8085d8b1cb5e52ecca51256",
+      "sha256": "08aac0b1d163caeadf5fcb4df3427b9c34c5459dcdf5c756d820523bf3b06303",
+      "classe": "A_DOCUMENTO_LIDO"
+    },
+    {
+      "path": "local-anon://p-4dab6b6536ea0e079bc864bb",
+      "sha256": "d17e17154ac783a8db2313cef252f531ef56d93e275ce2c43092ba4e026be95a",
+      "classe": "A_DOCUMENTO_LIDO_E_B_CODIGO_EXAMINADO"
+    },
+    {
+      "path": "local-anon://p-64a9f98b1f856bb6407f3ca6",
+      "sha256": "1bd6432e4f4b9d1a4eb060b2f9d6498ed292f54783be459f5aa3125ab91a6873",
+      "classe": "A_DOCUMENTO_LIDO_E_B_CODIGO_EXAMINADO"
+    },
+    {
+      "path": "local-anon://p-238c0de467442d38550bae76",
+      "sha256": "abfb595d30fe94c23169ffc5d6d774d287960913146647216b1ae1b04e86331d",
+      "classe": "A_DOCUMENTO_LIDO_EXTRATO_BIBLIOGRAFICO",
+      "scope": "Leitura dirigida da bibliografia temática da Tarefa 1, sem executar conteúdos"
+    }
+  ],
+  "distinct_source_paths_in_69": 62,
+  "duplicates": [
+    {
+      "source": "local-anon://p-3c70b7f29343245f789992fc",
+      "records": 8
+    }
+  ],
+  "method": "Conferência linha a linha:63origens do manifesto +6caminhos de LEITURAS_INICIAIS; mesmos hashes;8imagens têm o mesmo ZIP de origem. 69não significa69arquivos distintos."
+}

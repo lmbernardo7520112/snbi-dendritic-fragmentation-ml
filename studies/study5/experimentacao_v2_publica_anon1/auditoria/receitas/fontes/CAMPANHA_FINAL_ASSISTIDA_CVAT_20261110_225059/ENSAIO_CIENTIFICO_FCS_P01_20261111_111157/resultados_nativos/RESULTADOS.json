@@ -1,0 +1,1279 @@
+{
+  "scope": "STUDY5_FCS_LOCAL_1",
+  "initial_equality": {
+    "B1": [
+      "56c53d60e4cf451dc4f4d859c32795aa25ceb71ebde2a2df1e43616b008dce54",
+      "56c53d60e4cf451dc4f4d859c32795aa25ceb71ebde2a2df1e43616b008dce54"
+    ],
+    "B2": [
+      "3ba494744ebfa15ea5d5232d2b52ddbc8d5616a5ab46576cb43ffed332e1ade5",
+      "3ba494744ebfa15ea5d5232d2b52ddbc8d5616a5ab46576cb43ffed332e1ade5"
+    ]
+  },
+  "outcomes": {
+    "B1": {
+      "S": {
+        "raw": {
+          "macro": 1.0,
+          "blocks": [
+            1.0,
+            1.0
+          ],
+          "block_counts": [
+            {
+              "frames": [
+                65,
+                66
+              ],
+              "positive_recovered": 2687,
+              "positive_eligible": 2687,
+              "directed_negative_support": 65,
+              "predicted_on_directed_negative": 65,
+              "directed_negative_fraction": 1.0
+            },
+            {
+              "frames": [
+                73,
+                74
+              ],
+              "positive_recovered": 2987,
+              "positive_eligible": 2987,
+              "directed_negative_support": 0,
+              "predicted_on_directed_negative": 0,
+              "directed_negative_fraction": null
+            }
+          ],
+          "micro": 1.0,
+          "negative_count": 65,
+          "negative_support": 65,
+          "directed_negative_fraction": 1.0
+        },
+        "selected": {
+          "macro": 1.0,
+          "blocks": [
+            1.0,
+            1.0
+          ],
+          "block_counts": [
+            {
+              "frames": [
+                65,
+                66
+              ],
+              "positive_recovered": 2687,
+              "positive_eligible": 2687,
+              "directed_negative_support": 65,
+              "predicted_on_directed_negative": 65,
+              "directed_negative_fraction": 1.0
+            },
+            {
+              "frames": [
+                73,
+                74
+              ],
+              "positive_recovered": 2987,
+              "positive_eligible": 2987,
+              "directed_negative_support": 0,
+              "predicted_on_directed_negative": 0,
+              "directed_negative_fraction": null
+            }
+          ],
+          "micro": 1.0,
+          "negative_count": 65,
+          "negative_support": 65,
+          "directed_negative_fraction": 1.0
+        }
+      },
+      "C": {
+        "raw": {
+          "macro": 0.3010405218295532,
+          "blocks": [
+            0.2880535913658355,
+            0.31402745229327084
+          ],
+          "block_counts": [
+            {
+              "frames": [
+                65,
+                66
+              ],
+              "positive_recovered": 774,
+              "positive_eligible": 2687,
+              "directed_negative_support": 65,
+              "predicted_on_directed_negative": 0,
+              "directed_negative_fraction": 0.0
+            },
+            {
+              "frames": [
+                73,
+                74
+              ],
+              "positive_recovered": 938,
+              "positive_eligible": 2987,
+              "directed_negative_support": 0,
+              "predicted_on_directed_negative": 0,
+              "directed_negative_fraction": null
+            }
+          ],
+          "micro": 0.3017271765949947,
+          "negative_count": 0,
+          "negative_support": 65,
+          "directed_negative_fraction": 0.0
+        },
+        "selected": {
+          "macro": 0.0,
+          "blocks": [
+            0.0,
+            0.0
+          ],
+          "block_counts": [
+            {
+              "frames": [
+                65,
+                66
+              ],
+              "positive_recovered": 0,
+              "positive_eligible": 2687,
+              "directed_negative_support": 65,
+              "predicted_on_directed_negative": 0,
+              "directed_negative_fraction": 0.0
+            },
+            {
+              "frames": [
+                73,
+                74
+              ],
+              "positive_recovered": 0,
+              "positive_eligible": 2987,
+              "directed_negative_support": 0,
+              "predicted_on_directed_negative": 0,
+              "directed_negative_fraction": null
+            }
+          ],
+          "micro": 0.0,
+          "negative_count": 0,
+          "negative_support": 65,
+          "directed_negative_fraction": 0.0
+        }
+      },
+      "F": {
+        "raw": {
+          "macro": 0.5219222511044946,
+          "blocks": [
+            0.5132117603275028,
+            0.5306327418814865
+          ],
+          "block_counts": [
+            {
+              "frames": [
+                65,
+                66
+              ],
+              "positive_recovered": 1379,
+              "positive_eligible": 2687,
+              "directed_negative_support": 65,
+              "predicted_on_directed_negative": 0,
+              "directed_negative_fraction": 0.0
+            },
+            {
+              "frames": [
+                73,
+                74
+              ],
+              "positive_recovered": 1585,
+              "positive_eligible": 2987,
+              "directed_negative_support": 0,
+              "predicted_on_directed_negative": 0,
+              "directed_negative_fraction": null
+            }
+          ],
+          "micro": 0.522382798731054,
+          "negative_count": 0,
+          "negative_support": 65,
+          "directed_negative_fraction": 0.0
+        },
+        "selected": {
+          "macro": 0.5200809387509626,
+          "blocks": [
+            0.5132117603275028,
+            0.5269501171744225
+          ],
+          "block_counts": [
+            {
+              "frames": [
+                65,
+                66
+              ],
+              "positive_recovered": 1379,
+              "positive_eligible": 2687,
+              "directed_negative_support": 65,
+              "predicted_on_directed_negative": 0,
+              "directed_negative_fraction": 0.0
+            },
+            {
+              "frames": [
+                73,
+                74
+              ],
+              "positive_recovered": 1574,
+              "positive_eligible": 2987,
+              "directed_negative_support": 0,
+              "predicted_on_directed_negative": 0,
+              "directed_negative_fraction": null
+            }
+          ],
+          "micro": 0.5204441311244272,
+          "negative_count": 0,
+          "negative_support": 65,
+          "directed_negative_fraction": 0.0
+        }
+      },
+      "comparisons": {
+        "C": {
+          "raw_gain": 0.6989594781704468,
+          "minimum_gain": true,
+          "blocks_no_loss": true,
+          "selected_no_loss": true,
+          "negative_no_increase": false
+        },
+        "F": {
+          "raw_gain": 0.47807774889550536,
+          "minimum_gain": true,
+          "blocks_no_loss": true,
+          "selected_no_loss": true,
+          "negative_no_increase": false
+        }
+      },
+      "spatial_utility_met": false,
+      "transport_validated": false,
+      "scientific_state": "DEPENDENCIA_EXPERIMENTAL_EXPLICITA"
+    },
+    "B2": {
+      "S": {
+        "raw": {
+          "macro": 0.994251793748596,
+          "blocks": [
+            0.9955340528470413,
+            0.9929695346501507
+          ],
+          "block_counts": [
+            {
+              "frames": [
+                65,
+                66
+              ],
+              "positive_recovered": 2675,
+              "positive_eligible": 2687,
+              "directed_negative_support": 65,
+              "predicted_on_directed_negative": 65,
+              "directed_negative_fraction": 1.0
+            },
+            {
+              "frames": [
+                73,
+                74
+              ],
+              "positive_recovered": 2966,
+              "positive_eligible": 2987,
+              "directed_negative_support": 0,
+              "predicted_on_directed_negative": 0,
+              "directed_negative_fraction": null
+            }
+          ],
+          "micro": 0.9941839971801198,
+          "negative_count": 65,
+          "negative_support": 65,
+          "directed_negative_fraction": 1.0
+        },
+        "selected": {
+          "macro": 0.994251793748596,
+          "blocks": [
+            0.9955340528470413,
+            0.9929695346501507
+          ],
+          "block_counts": [
+            {
+              "frames": [
+                65,
+                66
+              ],
+              "positive_recovered": 2675,
+              "positive_eligible": 2687,
+              "directed_negative_support": 65,
+              "predicted_on_directed_negative": 65,
+              "directed_negative_fraction": 1.0
+            },
+            {
+              "frames": [
+                73,
+                74
+              ],
+              "positive_recovered": 2966,
+              "positive_eligible": 2987,
+              "directed_negative_support": 0,
+              "predicted_on_directed_negative": 0,
+              "directed_negative_fraction": null
+            }
+          ],
+          "micro": 0.9941839971801198,
+          "negative_count": 65,
+          "negative_support": 65,
+          "directed_negative_fraction": 1.0
+        }
+      },
+      "C": {
+        "raw": {
+          "macro": 0.39367808823970984,
+          "blocks": [
+            0.42277633048008934,
+            0.3645798459993304
+          ],
+          "block_counts": [
+            {
+              "frames": [
+                65,
+                66
+              ],
+              "positive_recovered": 1136,
+              "positive_eligible": 2687,
+              "directed_negative_support": 65,
+              "predicted_on_directed_negative": 0,
+              "directed_negative_fraction": 0.0
+            },
+            {
+              "frames": [
+                73,
+                74
+              ],
+              "positive_recovered": 1089,
+              "positive_eligible": 2987,
+              "directed_negative_support": 0,
+              "predicted_on_directed_negative": 0,
+              "directed_negative_fraction": null
+            }
+          ],
+          "micro": 0.3921395840676771,
+          "negative_count": 0,
+          "negative_support": 65,
+          "directed_negative_fraction": 0.0
+        },
+        "selected": {
+          "macro": 0.39367808823970984,
+          "blocks": [
+            0.42277633048008934,
+            0.3645798459993304
+          ],
+          "block_counts": [
+            {
+              "frames": [
+                65,
+                66
+              ],
+              "positive_recovered": 1136,
+              "positive_eligible": 2687,
+              "directed_negative_support": 65,
+              "predicted_on_directed_negative": 0,
+              "directed_negative_fraction": 0.0
+            },
+            {
+              "frames": [
+                73,
+                74
+              ],
+              "positive_recovered": 1089,
+              "positive_eligible": 2987,
+              "directed_negative_support": 0,
+              "predicted_on_directed_negative": 0,
+              "directed_negative_fraction": null
+            }
+          ],
+          "micro": 0.3921395840676771,
+          "negative_count": 0,
+          "negative_support": 65,
+          "directed_negative_fraction": 0.0
+        }
+      },
+      "F": {
+        "raw": {
+          "macro": 0.4824721790953953,
+          "blocks": [
+            0.5076293263863044,
+            0.4573150318044861
+          ],
+          "block_counts": [
+            {
+              "frames": [
+                65,
+                66
+              ],
+              "positive_recovered": 1364,
+              "positive_eligible": 2687,
+              "directed_negative_support": 65,
+              "predicted_on_directed_negative": 0,
+              "directed_negative_fraction": 0.0
+            },
+            {
+              "frames": [
+                73,
+                74
+              ],
+              "positive_recovered": 1366,
+              "positive_eligible": 2987,
+              "directed_negative_support": 0,
+              "predicted_on_directed_negative": 0,
+              "directed_negative_fraction": null
+            }
+          ],
+          "micro": 0.4811420514628128,
+          "negative_count": 0,
+          "negative_support": 65,
+          "directed_negative_fraction": 0.0
+        },
+        "selected": {
+          "macro": 0.4824721790953953,
+          "blocks": [
+            0.5076293263863044,
+            0.4573150318044861
+          ],
+          "block_counts": [
+            {
+              "frames": [
+                65,
+                66
+              ],
+              "positive_recovered": 1364,
+              "positive_eligible": 2687,
+              "directed_negative_support": 65,
+              "predicted_on_directed_negative": 0,
+              "directed_negative_fraction": 0.0
+            },
+            {
+              "frames": [
+                73,
+                74
+              ],
+              "positive_recovered": 1366,
+              "positive_eligible": 2987,
+              "directed_negative_support": 0,
+              "predicted_on_directed_negative": 0,
+              "directed_negative_fraction": null
+            }
+          ],
+          "micro": 0.4811420514628128,
+          "negative_count": 0,
+          "negative_support": 65,
+          "directed_negative_fraction": 0.0
+        }
+      },
+      "comparisons": {
+        "C": {
+          "raw_gain": 0.6005737055088861,
+          "minimum_gain": true,
+          "blocks_no_loss": true,
+          "selected_no_loss": true,
+          "negative_no_increase": false
+        },
+        "F": {
+          "raw_gain": 0.5117796146532007,
+          "minimum_gain": true,
+          "blocks_no_loss": true,
+          "selected_no_loss": true,
+          "negative_no_increase": false
+        }
+      },
+      "spatial_utility_met": false,
+      "transport_validated": false,
+      "scientific_state": "DEPENDENCIA_EXPERIMENTAL_EXPLICITA"
+    }
+  },
+  "rows": [
+    {
+      "frame": 65,
+      "product": "raw",
+      "positive_eligible": 1180,
+      "positive_recovered": 344,
+      "negative_eligible": 65,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.29152542372881357,
+      "directed_negative_fraction": 0.0,
+      "unknown_predicted": 122530,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "arm": "B1",
+      "branch": "C"
+    },
+    {
+      "frame": 65,
+      "product": "selected",
+      "positive_eligible": 1180,
+      "positive_recovered": 0,
+      "negative_eligible": 65,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.0,
+      "directed_negative_fraction": 0.0,
+      "unknown_predicted": 0,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "component_censored": false,
+      "component_invalid_overlap": false,
+      "component_touches_context_edge": false,
+      "component_state": "SEED_BACKGROUND",
+      "arm": "B1",
+      "branch": "C"
+    },
+    {
+      "frame": 66,
+      "product": "raw",
+      "positive_eligible": 1507,
+      "positive_recovered": 430,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.285335102853351,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 121710,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "arm": "B1",
+      "branch": "C"
+    },
+    {
+      "frame": 66,
+      "product": "selected",
+      "positive_eligible": 1507,
+      "positive_recovered": 0,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 0,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "component_censored": false,
+      "component_invalid_overlap": false,
+      "component_touches_context_edge": false,
+      "component_state": "SEED_BACKGROUND",
+      "arm": "B1",
+      "branch": "C"
+    },
+    {
+      "frame": 73,
+      "product": "raw",
+      "positive_eligible": 1573,
+      "positive_recovered": 538,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.3420216147488875,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 126790,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "arm": "B1",
+      "branch": "C"
+    },
+    {
+      "frame": 73,
+      "product": "selected",
+      "positive_eligible": 1573,
+      "positive_recovered": 0,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 0,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "component_censored": false,
+      "component_invalid_overlap": false,
+      "component_touches_context_edge": false,
+      "component_state": "SEED_BACKGROUND",
+      "arm": "B1",
+      "branch": "C"
+    },
+    {
+      "frame": 74,
+      "product": "raw",
+      "positive_eligible": 1414,
+      "positive_recovered": 400,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.2828854314002829,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 127643,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "arm": "B1",
+      "branch": "C"
+    },
+    {
+      "frame": 74,
+      "product": "selected",
+      "positive_eligible": 1414,
+      "positive_recovered": 0,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 0,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "component_censored": false,
+      "component_invalid_overlap": false,
+      "component_touches_context_edge": false,
+      "component_state": "SEED_BACKGROUND",
+      "arm": "B1",
+      "branch": "C"
+    },
+    {
+      "frame": 65,
+      "product": "raw",
+      "positive_eligible": 1180,
+      "positive_recovered": 1180,
+      "negative_eligible": 65,
+      "predicted_on_directed_negative": 65,
+      "positive_recovery": 1.0,
+      "directed_negative_fraction": 1.0,
+      "unknown_predicted": 111705,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "arm": "B1",
+      "branch": "S"
+    },
+    {
+      "frame": 65,
+      "product": "selected",
+      "positive_eligible": 1180,
+      "positive_recovered": 1180,
+      "negative_eligible": 65,
+      "predicted_on_directed_negative": 65,
+      "positive_recovery": 1.0,
+      "directed_negative_fraction": 1.0,
+      "unknown_predicted": 78697,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "component_censored": true,
+      "component_invalid_overlap": false,
+      "component_touches_context_edge": true,
+      "component_state": "CENSORED",
+      "arm": "B1",
+      "branch": "S"
+    },
+    {
+      "frame": 66,
+      "product": "raw",
+      "positive_eligible": 1507,
+      "positive_recovered": 1507,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 1.0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 113936,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "arm": "B1",
+      "branch": "S"
+    },
+    {
+      "frame": 66,
+      "product": "selected",
+      "positive_eligible": 1507,
+      "positive_recovered": 1507,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 1.0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 113568,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "component_censored": true,
+      "component_invalid_overlap": false,
+      "component_touches_context_edge": true,
+      "component_state": "CENSORED",
+      "arm": "B1",
+      "branch": "S"
+    },
+    {
+      "frame": 73,
+      "product": "raw",
+      "positive_eligible": 1573,
+      "positive_recovered": 1573,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 1.0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 121594,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "arm": "B1",
+      "branch": "S"
+    },
+    {
+      "frame": 73,
+      "product": "selected",
+      "positive_eligible": 1573,
+      "positive_recovered": 1573,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 1.0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 120670,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "component_censored": true,
+      "component_invalid_overlap": false,
+      "component_touches_context_edge": true,
+      "component_state": "CENSORED",
+      "arm": "B1",
+      "branch": "S"
+    },
+    {
+      "frame": 74,
+      "product": "raw",
+      "positive_eligible": 1414,
+      "positive_recovered": 1414,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 1.0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 122745,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "arm": "B1",
+      "branch": "S"
+    },
+    {
+      "frame": 74,
+      "product": "selected",
+      "positive_eligible": 1414,
+      "positive_recovered": 1414,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 1.0,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 121792,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "component_censored": true,
+      "component_invalid_overlap": false,
+      "component_touches_context_edge": true,
+      "component_state": "CENSORED",
+      "arm": "B1",
+      "branch": "S"
+    },
+    {
+      "frame": 65,
+      "product": "raw",
+      "positive_eligible": 1180,
+      "positive_recovered": 559,
+      "negative_eligible": 65,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.47372881355932206,
+      "directed_negative_fraction": 0.0,
+      "unknown_predicted": 38743,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "arm": "B2",
+      "branch": "C"
+    },
+    {
+      "frame": 65,
+      "product": "selected",
+      "positive_eligible": 1180,
+      "positive_recovered": 559,
+      "negative_eligible": 65,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.47372881355932206,
+      "directed_negative_fraction": 0.0,
+      "unknown_predicted": 615,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "component_censored": false,
+      "component_invalid_overlap": false,
+      "component_touches_context_edge": false,
+      "component_state": "OBSERVED",
+      "arm": "B2",
+      "branch": "C"
+    },
+    {
+      "frame": 66,
+      "product": "raw",
+      "positive_eligible": 1507,
+      "positive_recovered": 577,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.38287989382879895,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 38412,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "arm": "B2",
+      "branch": "C"
+    },
+    {
+      "frame": 66,
+      "product": "selected",
+      "positive_eligible": 1507,
+      "positive_recovered": 577,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.38287989382879895,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 647,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "component_censored": false,
+      "component_invalid_overlap": false,
+      "component_touches_context_edge": false,
+      "component_state": "OBSERVED",
+      "arm": "B2",
+      "branch": "C"
+    },
+    {
+      "frame": 73,
+      "product": "raw",
+      "positive_eligible": 1573,
+      "positive_recovered": 558,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.3547361729179911,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 36468,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "arm": "B2",
+      "branch": "C"
+    },
+    {
+      "frame": 73,
+      "product": "selected",
+      "positive_eligible": 1573,
+      "positive_recovered": 558,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.3547361729179911,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 597,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "component_censored": false,
+      "component_invalid_overlap": false,
+      "component_touches_context_edge": false,
+      "component_state": "OBSERVED",
+      "arm": "B2",
+      "branch": "C"
+    },
+    {
+      "frame": 74,
+      "product": "raw",
+      "positive_eligible": 1414,
+      "positive_recovered": 531,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.3755304101838755,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 36914,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "arm": "B2",
+      "branch": "C"
+    },
+    {
+      "frame": 74,
+      "product": "selected",
+      "positive_eligible": 1414,
+      "positive_recovered": 531,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.3755304101838755,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 611,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "component_censored": false,
+      "component_invalid_overlap": false,
+      "component_touches_context_edge": false,
+      "component_state": "OBSERVED",
+      "arm": "B2",
+      "branch": "C"
+    },
+    {
+      "frame": 65,
+      "product": "raw",
+      "positive_eligible": 1180,
+      "positive_recovered": 1180,
+      "negative_eligible": 65,
+      "predicted_on_directed_negative": 65,
+      "positive_recovery": 1.0,
+      "directed_negative_fraction": 1.0,
+      "unknown_predicted": 27327,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "arm": "B2",
+      "branch": "S"
+    },
+    {
+      "frame": 65,
+      "product": "selected",
+      "positive_eligible": 1180,
+      "positive_recovered": 1180,
+      "negative_eligible": 65,
+      "predicted_on_directed_negative": 65,
+      "positive_recovery": 1.0,
+      "directed_negative_fraction": 1.0,
+      "unknown_predicted": 5070,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "component_censored": false,
+      "component_invalid_overlap": false,
+      "component_touches_context_edge": false,
+      "component_state": "OBSERVED",
+      "arm": "B2",
+      "branch": "S"
+    },
+    {
+      "frame": 66,
+      "product": "raw",
+      "positive_eligible": 1507,
+      "positive_recovered": 1495,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.9920371599203716,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 27027,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "arm": "B2",
+      "branch": "S"
+    },
+    {
+      "frame": 66,
+      "product": "selected",
+      "positive_eligible": 1507,
+      "positive_recovered": 1495,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.9920371599203716,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 4772,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "component_censored": false,
+      "component_invalid_overlap": false,
+      "component_touches_context_edge": false,
+      "component_state": "OBSERVED",
+      "arm": "B2",
+      "branch": "S"
+    },
+    {
+      "frame": 73,
+      "product": "raw",
+      "positive_eligible": 1573,
+      "positive_recovered": 1555,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.9885568976478067,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 26265,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "arm": "B2",
+      "branch": "S"
+    },
+    {
+      "frame": 73,
+      "product": "selected",
+      "positive_eligible": 1573,
+      "positive_recovered": 1555,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.9885568976478067,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 4872,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "component_censored": false,
+      "component_invalid_overlap": false,
+      "component_touches_context_edge": false,
+      "component_state": "OBSERVED",
+      "arm": "B2",
+      "branch": "S"
+    },
+    {
+      "frame": 74,
+      "product": "raw",
+      "positive_eligible": 1414,
+      "positive_recovered": 1411,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.9978783592644979,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 26505,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "arm": "B2",
+      "branch": "S"
+    },
+    {
+      "frame": 74,
+      "product": "selected",
+      "positive_eligible": 1414,
+      "positive_recovered": 1411,
+      "negative_eligible": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.9978783592644979,
+      "directed_negative_fraction": null,
+      "unknown_predicted": 4912,
+      "positive_uncovered": 0,
+      "negative_uncovered": 0,
+      "positive_invalid": 0,
+      "common_valid_pixels": 238144,
+      "outside_window": "UNEXAMINED",
+      "component_censored": false,
+      "component_invalid_overlap": false,
+      "component_touches_context_edge": false,
+      "component_state": "OBSERVED",
+      "arm": "B2",
+      "branch": "S"
+    }
+  ],
+  "SAM": "historical contextual comparator, unchanged; see pinned manifest",
+  "SAM_contextual_historical_rows": [
+    {
+      "frame": 65,
+      "cohort": "RESERVA_INTERNA_EXPOSTA",
+      "model": "SAM2_1_TINY",
+      "product": "mask_propagada_historica",
+      "positive_valid": 1180,
+      "positive_eligible": 1180,
+      "positive_uncovered": 0,
+      "positive_invalid": 0,
+      "positive_recovered": 1180,
+      "positive_omitted": 0,
+      "negative_eligible": 65,
+      "negative_uncovered": 0,
+      "predicted_on_directed_negative": 65,
+      "positive_recovery": 1.0,
+      "directed_negative_prediction_fraction": 1.0,
+      "unknown_valid_examined_predicted": 1260
+    },
+    {
+      "frame": 66,
+      "cohort": "RESERVA_INTERNA_EXPOSTA",
+      "model": "SAM2_1_TINY",
+      "product": "mask_propagada_historica",
+      "positive_valid": 1507,
+      "positive_eligible": 1507,
+      "positive_uncovered": 0,
+      "positive_invalid": 0,
+      "positive_recovered": 1361,
+      "positive_omitted": 146,
+      "negative_eligible": 0,
+      "negative_uncovered": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.9031187790311878,
+      "directed_negative_prediction_fraction": null,
+      "unknown_valid_examined_predicted": 1155
+    },
+    {
+      "frame": 73,
+      "cohort": "RESERVA_INTERNA_EXPOSTA",
+      "model": "SAM2_1_TINY",
+      "product": "mask_propagada_historica",
+      "positive_valid": 1573,
+      "positive_eligible": 1573,
+      "positive_uncovered": 0,
+      "positive_invalid": 0,
+      "positive_recovered": 1492,
+      "positive_omitted": 81,
+      "negative_eligible": 0,
+      "negative_uncovered": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.9485060394151303,
+      "directed_negative_prediction_fraction": null,
+      "unknown_valid_examined_predicted": 1081
+    },
+    {
+      "frame": 74,
+      "cohort": "RESERVA_INTERNA_EXPOSTA",
+      "model": "SAM2_1_TINY",
+      "product": "mask_propagada_historica",
+      "positive_valid": 1414,
+      "positive_eligible": 1414,
+      "positive_uncovered": 0,
+      "positive_invalid": 0,
+      "positive_recovered": 1366,
+      "positive_omitted": 48,
+      "negative_eligible": 0,
+      "negative_uncovered": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.9660537482319661,
+      "directed_negative_prediction_fraction": null,
+      "unknown_valid_examined_predicted": 1229
+    },
+    {
+      "frame": 82,
+      "cohort": "INTERVENCAO_INTERNA_EXPOSTA",
+      "model": "SAM2_1_TINY",
+      "product": "mask_propagada_historica",
+      "positive_valid": 2245,
+      "positive_eligible": 2245,
+      "positive_uncovered": 0,
+      "positive_invalid": 0,
+      "positive_recovered": 2076,
+      "positive_omitted": 169,
+      "negative_eligible": 0,
+      "negative_uncovered": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.9247216035634744,
+      "directed_negative_prediction_fraction": null,
+      "unknown_valid_examined_predicted": 509
+    },
+    {
+      "frame": 83,
+      "cohort": "INTERVENCAO_INTERNA_EXPOSTA",
+      "model": "SAM2_1_TINY",
+      "product": "mask_propagada_historica",
+      "positive_valid": 1459,
+      "positive_eligible": 1459,
+      "positive_uncovered": 0,
+      "positive_invalid": 0,
+      "positive_recovered": 1439,
+      "positive_omitted": 20,
+      "negative_eligible": 0,
+      "negative_uncovered": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.9862919808087731,
+      "directed_negative_prediction_fraction": null,
+      "unknown_valid_examined_predicted": 1182
+    },
+    {
+      "frame": 91,
+      "cohort": "INTERVENCAO_INTERNA_EXPOSTA",
+      "model": "SAM2_1_TINY",
+      "product": "mask_propagada_historica",
+      "positive_valid": 1806,
+      "positive_eligible": 1806,
+      "positive_uncovered": 0,
+      "positive_invalid": 0,
+      "positive_recovered": 1623,
+      "positive_omitted": 183,
+      "negative_eligible": 0,
+      "negative_uncovered": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.8986710963455149,
+      "directed_negative_prediction_fraction": null,
+      "unknown_valid_examined_predicted": 1075
+    },
+    {
+      "frame": 92,
+      "cohort": "INTERVENCAO_INTERNA_EXPOSTA",
+      "model": "SAM2_1_TINY",
+      "product": "mask_propagada_historica",
+      "positive_valid": 1552,
+      "positive_eligible": 1552,
+      "positive_uncovered": 0,
+      "positive_invalid": 0,
+      "positive_recovered": 1470,
+      "positive_omitted": 82,
+      "negative_eligible": 0,
+      "negative_uncovered": 0,
+      "predicted_on_directed_negative": 0,
+      "positive_recovery": 0.9471649484536082,
+      "directed_negative_prediction_fraction": null,
+      "unknown_valid_examined_predicted": 1255
+    }
+  ],
+  "state": "DEPENDENCIA_EXPERIMENTAL_EXPLICITA"
+}

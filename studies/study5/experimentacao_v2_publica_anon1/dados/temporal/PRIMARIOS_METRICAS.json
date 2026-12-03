@@ -1,0 +1,770 @@
+[
+  {
+    "case": "ESM1_64_65",
+    "method": "TVL1",
+    "direction": "forward",
+    "seconds": 0.622857190996001,
+    "valid_analysis": 66000,
+    "observable": 66000,
+    "accepted": 55061,
+    "coverage": 0.8342575757575758,
+    "EPE": null,
+    "accepted_EPE": null,
+    "strata_EPE": {},
+    "fb": {
+      "n": 66000,
+      "median": 0.007323804777115583,
+      "p95": 0.04033509101718664
+    },
+    "photometric": {
+      "n": 66000,
+      "median": 4.560139866455204e-05,
+      "p95": 0.007769454201339132
+    },
+    "magnitude": {
+      "n": 66000,
+      "median": 0.00888054072856903,
+      "p95": 0.13549046218395228
+    },
+    "overlap_accepted": 0,
+    "overlap_unique_truth": null,
+    "decisive_coverage": null,
+    "physical_accuracy": null
+  },
+  {
+    "case": "ESM1_64_65",
+    "method": "TVL1",
+    "direction": "backward",
+    "seconds": 0.6237991829984821,
+    "valid_analysis": 66000,
+    "observable": 66000,
+    "accepted": 54911,
+    "coverage": 0.8319848484848484,
+    "EPE": null,
+    "accepted_EPE": null,
+    "strata_EPE": {},
+    "fb": {
+      "n": 66000,
+      "median": 0.0073043908923864365,
+      "p95": 0.040132399834692474
+    },
+    "photometric": {
+      "n": 66000,
+      "median": 4.560179865664704e-05,
+      "p95": 0.007748587772988043
+    },
+    "magnitude": {
+      "n": 66000,
+      "median": 0.008878856897354126,
+      "p95": 0.13614591509103774
+    },
+    "overlap_accepted": null,
+    "overlap_unique_truth": null,
+    "decisive_coverage": null,
+    "physical_accuracy": null
+  },
+  {
+    "case": "ESM1_64_65",
+    "method": "SEA_RAFT",
+    "direction": "forward",
+    "seconds": 0.606073937000474,
+    "valid_analysis": 66000,
+    "observable": 66000,
+    "accepted": 55061,
+    "coverage": 0.8342575757575758,
+    "EPE": null,
+    "accepted_EPE": null,
+    "strata_EPE": {},
+    "fb": {
+      "n": 66000,
+      "median": 0.00011903411359526217,
+      "p95": 0.0018508783192373811
+    },
+    "photometric": {
+      "n": 66000,
+      "median": 4.421664089038213e-07,
+      "p95": 0.007843435249858408
+    },
+    "magnitude": {
+      "n": 66000,
+      "median": 6.32307055639103e-05,
+      "p95": 0.0014630672812927512
+    },
+    "overlap_accepted": 0,
+    "overlap_unique_truth": null,
+    "decisive_coverage": null,
+    "physical_accuracy": null
+  },
+  {
+    "case": "ESM1_64_65",
+    "method": "SEA_RAFT",
+    "direction": "backward",
+    "seconds": 0.5936507199949119,
+    "valid_analysis": 66000,
+    "observable": 66000,
+    "accepted": 54911,
+    "coverage": 0.8319848484848484,
+    "EPE": null,
+    "accepted_EPE": null,
+    "strata_EPE": {},
+    "fb": {
+      "n": 66000,
+      "median": 0.00011903409904334694,
+      "p95": 0.001850882003782317
+    },
+    "photometric": {
+      "n": 66000,
+      "median": 3.2972324259805674e-07,
+      "p95": 0.00784330590431041
+    },
+    "magnitude": {
+      "n": 66000,
+      "median": 3.8302805478451774e-05,
+      "p95": 0.0011224708345253017
+    },
+    "overlap_accepted": null,
+    "overlap_unique_truth": null,
+    "decisive_coverage": null,
+    "physical_accuracy": null
+  },
+  {
+    "case": "ESM1_65_66",
+    "method": "TVL1",
+    "direction": "forward",
+    "seconds": 0.6242129160018521,
+    "valid_analysis": 66000,
+    "observable": 66000,
+    "accepted": 54911,
+    "coverage": 0.8319848484848484,
+    "EPE": null,
+    "accepted_EPE": null,
+    "strata_EPE": {},
+    "fb": {
+      "n": 66000,
+      "median": 0.010705847293138504,
+      "p95": 0.0456128880381584
+    },
+    "photometric": {
+      "n": 66000,
+      "median": 0.00012342513165539137,
+      "p95": 0.010528707195636542
+    },
+    "magnitude": {
+      "n": 66000,
+      "median": 0.017412032932043076,
+      "p95": 0.19236225634813262
+    },
+    "overlap_accepted": 0,
+    "overlap_unique_truth": null,
+    "decisive_coverage": null,
+    "physical_accuracy": null
+  },
+  {
+    "case": "ESM1_65_66",
+    "method": "TVL1",
+    "direction": "backward",
+    "seconds": 0.6198174029996153,
+    "valid_analysis": 66000,
+    "observable": 66000,
+    "accepted": 54904,
+    "coverage": 0.8318787878787879,
+    "EPE": null,
+    "accepted_EPE": null,
+    "strata_EPE": {},
+    "fb": {
+      "n": 66000,
+      "median": 0.01070307195186615,
+      "p95": 0.045985310710966516
+    },
+    "photometric": {
+      "n": 66000,
+      "median": 0.00012381769195890513,
+      "p95": 0.010594081664804774
+    },
+    "magnitude": {
+      "n": 66000,
+      "median": 0.017416175454854965,
+      "p95": 0.1972185470163819
+    },
+    "overlap_accepted": null,
+    "overlap_unique_truth": null,
+    "decisive_coverage": null,
+    "physical_accuracy": null
+  },
+  {
+    "case": "ESM1_65_66",
+    "method": "SEA_RAFT",
+    "direction": "forward",
+    "seconds": 0.5365553200026625,
+    "valid_analysis": 66000,
+    "observable": 66000,
+    "accepted": 54911,
+    "coverage": 0.8319848484848484,
+    "EPE": null,
+    "accepted_EPE": null,
+    "strata_EPE": {},
+    "fb": {
+      "n": 66000,
+      "median": 0.0005205310881137848,
+      "p95": 0.004529189830645914
+    },
+    "photometric": {
+      "n": 66000,
+      "median": 2.0643931694375173e-06,
+      "p95": 0.011764680384024262
+    },
+    "magnitude": {
+      "n": 66000,
+      "median": 0.00017326429951936007,
+      "p95": 0.0029578716261312275
+    },
+    "overlap_accepted": 0,
+    "overlap_unique_truth": null,
+    "decisive_coverage": null,
+    "physical_accuracy": null
+  },
+  {
+    "case": "ESM1_65_66",
+    "method": "SEA_RAFT",
+    "direction": "backward",
+    "seconds": 0.6365959720060346,
+    "valid_analysis": 66000,
+    "observable": 66000,
+    "accepted": 54904,
+    "coverage": 0.8318787878787879,
+    "EPE": null,
+    "accepted_EPE": null,
+    "strata_EPE": {},
+    "fb": {
+      "n": 66000,
+      "median": 0.0005205328925512731,
+      "p95": 0.0045307952677831045
+    },
+    "photometric": {
+      "n": 66000,
+      "median": 3.3173972993072454e-06,
+      "p95": 0.011764646180897096
+    },
+    "magnitude": {
+      "n": 66000,
+      "median": 0.00032955879578366876,
+      "p95": 0.002927057724446057
+    },
+    "overlap_accepted": null,
+    "overlap_unique_truth": null,
+    "decisive_coverage": null,
+    "physical_accuracy": null
+  },
+  {
+    "case": "ESM1_66_67",
+    "method": "TVL1",
+    "direction": "forward",
+    "seconds": 0.6699442890021601,
+    "valid_analysis": 66000,
+    "observable": 66000,
+    "accepted": 54904,
+    "coverage": 0.8318787878787879,
+    "EPE": null,
+    "accepted_EPE": null,
+    "strata_EPE": {},
+    "fb": {
+      "n": 66000,
+      "median": 0.011794396676123142,
+      "p95": 0.06911437138915053
+    },
+    "photometric": {
+      "n": 66000,
+      "median": 0.00012415667210968762,
+      "p95": 0.012656618753133902
+    },
+    "magnitude": {
+      "n": 66000,
+      "median": 0.019437827169895172,
+      "p95": 0.18420873135328278
+    },
+    "overlap_accepted": 0,
+    "overlap_unique_truth": null,
+    "decisive_coverage": null,
+    "physical_accuracy": null
+  },
+  {
+    "case": "ESM1_66_67",
+    "method": "TVL1",
+    "direction": "backward",
+    "seconds": 0.6169212009990588,
+    "valid_analysis": 66000,
+    "observable": 66000,
+    "accepted": 54933,
+    "coverage": 0.8323181818181818,
+    "EPE": null,
+    "accepted_EPE": null,
+    "strata_EPE": {},
+    "fb": {
+      "n": 66000,
+      "median": 0.011766666546463966,
+      "p95": 0.06889617331326003
+    },
+    "photometric": {
+      "n": 66000,
+      "median": 0.00012110716983937397,
+      "p95": 0.01260673772019211
+    },
+    "magnitude": {
+      "n": 66000,
+      "median": 0.017754457890987396,
+      "p95": 0.17191337645053856
+    },
+    "overlap_accepted": null,
+    "overlap_unique_truth": null,
+    "decisive_coverage": null,
+    "physical_accuracy": null
+  },
+  {
+    "case": "ESM1_66_67",
+    "method": "SEA_RAFT",
+    "direction": "forward",
+    "seconds": 0.8225824809996993,
+    "valid_analysis": 66000,
+    "observable": 66000,
+    "accepted": 54904,
+    "coverage": 0.8318787878787879,
+    "EPE": null,
+    "accepted_EPE": null,
+    "strata_EPE": {},
+    "fb": {
+      "n": 66000,
+      "median": 0.000598713057115674,
+      "p95": 0.004707240057177842
+    },
+    "photometric": {
+      "n": 66000,
+      "median": 2.900703614111544e-06,
+      "p95": 0.015676175391683433
+    },
+    "magnitude": {
+      "n": 66000,
+      "median": 0.00030752739985473454,
+      "p95": 0.0027943085413426154
+    },
+    "overlap_accepted": 0,
+    "overlap_unique_truth": null,
+    "decisive_coverage": null,
+    "physical_accuracy": null
+  },
+  {
+    "case": "ESM1_66_67",
+    "method": "SEA_RAFT",
+    "direction": "backward",
+    "seconds": 0.716948825000145,
+    "valid_analysis": 66000,
+    "observable": 66000,
+    "accepted": 54933,
+    "coverage": 0.8323181818181818,
+    "EPE": null,
+    "accepted_EPE": null,
+    "strata_EPE": {},
+    "fb": {
+      "n": 66000,
+      "median": 0.000598725164309144,
+      "p95": 0.004706508014351126
+    },
+    "photometric": {
+      "n": 66000,
+      "median": 2.984473487677164e-06,
+      "p95": 0.01567216867970373
+    },
+    "magnitude": {
+      "n": 66000,
+      "median": 0.00033192039700224996,
+      "p95": 0.002777472254820168
+    },
+    "overlap_accepted": null,
+    "overlap_unique_truth": null,
+    "decisive_coverage": null,
+    "physical_accuracy": null
+  },
+  {
+    "case": "ESM1_67_68",
+    "method": "TVL1",
+    "direction": "forward",
+    "seconds": 0.6146290379983839,
+    "valid_analysis": 66000,
+    "observable": 66000,
+    "accepted": 54933,
+    "coverage": 0.8323181818181818,
+    "EPE": null,
+    "accepted_EPE": null,
+    "strata_EPE": {},
+    "fb": {
+      "n": 66000,
+      "median": 0.011053154245018959,
+      "p95": 0.0743648644536732
+    },
+    "photometric": {
+      "n": 66000,
+      "median": 0.00010863657698181872,
+      "p95": 0.015315117843747715
+    },
+    "magnitude": {
+      "n": 66000,
+      "median": 0.016181273385882378,
+      "p95": 0.2585914149880408
+    },
+    "overlap_accepted": 0,
+    "overlap_unique_truth": null,
+    "decisive_coverage": null,
+    "physical_accuracy": null
+  },
+  {
+    "case": "ESM1_67_68",
+    "method": "TVL1",
+    "direction": "backward",
+    "seconds": 0.6193254570025601,
+    "valid_analysis": 66000,
+    "observable": 66000,
+    "accepted": 54607,
+    "coverage": 0.8273787878787878,
+    "EPE": null,
+    "accepted_EPE": null,
+    "strata_EPE": {},
+    "fb": {
+      "n": 66000,
+      "median": 0.011053517460823059,
+      "p95": 0.07446679659187794
+    },
+    "photometric": {
+      "n": 66000,
+      "median": 0.00010821102820335327,
+      "p95": 0.01506745573817079
+    },
+    "magnitude": {
+      "n": 66000,
+      "median": 0.016170639544725418,
+      "p95": 0.26123205274343486
+    },
+    "overlap_accepted": null,
+    "overlap_unique_truth": null,
+    "decisive_coverage": null,
+    "physical_accuracy": null
+  },
+  {
+    "case": "ESM1_67_68",
+    "method": "SEA_RAFT",
+    "direction": "forward",
+    "seconds": 0.5776911520006252,
+    "valid_analysis": 66000,
+    "observable": 66000,
+    "accepted": 54933,
+    "coverage": 0.8323181818181818,
+    "EPE": null,
+    "accepted_EPE": null,
+    "strata_EPE": {},
+    "fb": {
+      "n": 66000,
+      "median": 0.00122981914319098,
+      "p95": 0.008871435327455398
+    },
+    "photometric": {
+      "n": 66000,
+      "median": 3.245287281128384e-06,
+      "p95": 0.015687525329984214
+    },
+    "magnitude": {
+      "n": 66000,
+      "median": 0.00043511990224942565,
+      "p95": 0.003757460194174196
+    },
+    "overlap_accepted": 0,
+    "overlap_unique_truth": null,
+    "decisive_coverage": null,
+    "physical_accuracy": null
+  },
+  {
+    "case": "ESM1_67_68",
+    "method": "SEA_RAFT",
+    "direction": "backward",
+    "seconds": 0.6013514829974156,
+    "valid_analysis": 66000,
+    "observable": 66000,
+    "accepted": 54607,
+    "coverage": 0.8273787878787878,
+    "EPE": null,
+    "accepted_EPE": null,
+    "strata_EPE": {},
+    "fb": {
+      "n": 66000,
+      "median": 0.0012295471969991922,
+      "p95": 0.008870716625824568
+    },
+    "photometric": {
+      "n": 66000,
+      "median": 6.642433868414566e-06,
+      "p95": 0.015686363719166315
+    },
+    "magnitude": {
+      "n": 66000,
+      "median": 0.0010294778039678931,
+      "p95": 0.007167658209800716
+    },
+    "overlap_accepted": null,
+    "overlap_unique_truth": null,
+    "decisive_coverage": null,
+    "physical_accuracy": null
+  },
+  {
+    "case": "ESM1_68_69",
+    "method": "TVL1",
+    "direction": "forward",
+    "seconds": 0.6268893189990195,
+    "valid_analysis": 66000,
+    "observable": 66000,
+    "accepted": 54607,
+    "coverage": 0.8273787878787878,
+    "EPE": null,
+    "accepted_EPE": null,
+    "strata_EPE": {},
+    "fb": {
+      "n": 66000,
+      "median": 0.012857764959335327,
+      "p95": 0.04967652838677168
+    },
+    "photometric": {
+      "n": 66000,
+      "median": 0.00016892385176420222,
+      "p95": 0.011919506771166348
+    },
+    "magnitude": {
+      "n": 66000,
+      "median": 0.023577166721224785,
+      "p95": 0.18101242482662194
+    },
+    "overlap_accepted": 0,
+    "overlap_unique_truth": null,
+    "decisive_coverage": null,
+    "physical_accuracy": null
+  },
+  {
+    "case": "ESM1_68_69",
+    "method": "TVL1",
+    "direction": "backward",
+    "seconds": 0.6349778459989466,
+    "valid_analysis": 66000,
+    "observable": 66000,
+    "accepted": 54960,
+    "coverage": 0.8327272727272728,
+    "EPE": null,
+    "accepted_EPE": null,
+    "strata_EPE": {},
+    "fb": {
+      "n": 66000,
+      "median": 0.012847112491726875,
+      "p95": 0.049191228859126544
+    },
+    "photometric": {
+      "n": 66000,
+      "median": 0.00016731671625486166,
+      "p95": 0.011928270514216318
+    },
+    "magnitude": {
+      "n": 66000,
+      "median": 0.024347126483917236,
+      "p95": 0.18161306232213972
+    },
+    "overlap_accepted": null,
+    "overlap_unique_truth": null,
+    "decisive_coverage": null,
+    "physical_accuracy": null
+  },
+  {
+    "case": "ESM1_68_69",
+    "method": "SEA_RAFT",
+    "direction": "forward",
+    "seconds": 0.6931704410017119,
+    "valid_analysis": 66000,
+    "observable": 66000,
+    "accepted": 54607,
+    "coverage": 0.8273787878787878,
+    "EPE": null,
+    "accepted_EPE": null,
+    "strata_EPE": {},
+    "fb": {
+      "n": 66000,
+      "median": 0.0008088168688118458,
+      "p95": 0.014600548008456815
+    },
+    "photometric": {
+      "n": 66000,
+      "median": 3.8582686051613635e-06,
+      "p95": 0.011992302087108372
+    },
+    "magnitude": {
+      "n": 66000,
+      "median": 0.00035314145497977734,
+      "p95": 0.021851037256419653
+    },
+    "overlap_accepted": 0,
+    "overlap_unique_truth": null,
+    "decisive_coverage": null,
+    "physical_accuracy": null
+  },
+  {
+    "case": "ESM1_68_69",
+    "method": "SEA_RAFT",
+    "direction": "backward",
+    "seconds": 0.6219862750003813,
+    "valid_analysis": 66000,
+    "observable": 66000,
+    "accepted": 54960,
+    "coverage": 0.8327272727272728,
+    "EPE": null,
+    "accepted_EPE": null,
+    "strata_EPE": {},
+    "fb": {
+      "n": 66000,
+      "median": 0.0008091911440715194,
+      "p95": 0.01459637489169836
+    },
+    "photometric": {
+      "n": 66000,
+      "median": 5.193429880923084e-06,
+      "p95": 0.011884483759454575
+    },
+    "magnitude": {
+      "n": 66000,
+      "median": 0.0005359976785257459,
+      "p95": 0.0123595024459064
+    },
+    "overlap_accepted": null,
+    "overlap_unique_truth": null,
+    "decisive_coverage": null,
+    "physical_accuracy": null
+  },
+  {
+    "case": "ESM1_69_70",
+    "method": "TVL1",
+    "direction": "forward",
+    "seconds": 0.6247631549995276,
+    "valid_analysis": 66000,
+    "observable": 66000,
+    "accepted": 54960,
+    "coverage": 0.8327272727272728,
+    "EPE": null,
+    "accepted_EPE": null,
+    "strata_EPE": {},
+    "fb": {
+      "n": 66000,
+      "median": 0.008455898612737656,
+      "p95": 0.04246647357940671
+    },
+    "photometric": {
+      "n": 66000,
+      "median": 5.559339314836764e-05,
+      "p95": 0.008459204403078707
+    },
+    "magnitude": {
+      "n": 66000,
+      "median": 0.010814235545694828,
+      "p95": 0.13601609170436857
+    },
+    "overlap_accepted": 0,
+    "overlap_unique_truth": null,
+    "decisive_coverage": null,
+    "physical_accuracy": null
+  },
+  {
+    "case": "ESM1_69_70",
+    "method": "TVL1",
+    "direction": "backward",
+    "seconds": 0.6236631350038806,
+    "valid_analysis": 66000,
+    "observable": 66000,
+    "accepted": 54928,
+    "coverage": 0.8322424242424242,
+    "EPE": null,
+    "accepted_EPE": null,
+    "strata_EPE": {},
+    "fb": {
+      "n": 66000,
+      "median": 0.008409606292843819,
+      "p95": 0.04254432152956721
+    },
+    "photometric": {
+      "n": 66000,
+      "median": 5.74638922052062e-05,
+      "p95": 0.00853377234662091
+    },
+    "magnitude": {
+      "n": 66000,
+      "median": 0.01140870712697506,
+      "p95": 0.1422171361744403
+    },
+    "overlap_accepted": null,
+    "overlap_unique_truth": null,
+    "decisive_coverage": null,
+    "physical_accuracy": null
+  },
+  {
+    "case": "ESM1_69_70",
+    "method": "SEA_RAFT",
+    "direction": "forward",
+    "seconds": 0.5713507960026618,
+    "valid_analysis": 66000,
+    "observable": 66000,
+    "accepted": 54960,
+    "coverage": 0.8327272727272728,
+    "EPE": null,
+    "accepted_EPE": null,
+    "strata_EPE": {},
+    "fb": {
+      "n": 66000,
+      "median": 0.0006509958184324205,
+      "p95": 0.007838262245059008
+    },
+    "photometric": {
+      "n": 66000,
+      "median": 2.974276280348631e-06,
+      "p95": 0.011734434672789883
+    },
+    "magnitude": {
+      "n": 66000,
+      "median": 0.0005300589255057275,
+      "p95": 0.0035558046773076055
+    },
+    "overlap_accepted": 0,
+    "overlap_unique_truth": null,
+    "decisive_coverage": null,
+    "physical_accuracy": null
+  },
+  {
+    "case": "ESM1_69_70",
+    "method": "SEA_RAFT",
+    "direction": "backward",
+    "seconds": 0.5702279940014705,
+    "valid_analysis": 66000,
+    "observable": 66000,
+    "accepted": 54928,
+    "coverage": 0.8322424242424242,
+    "EPE": null,
+    "accepted_EPE": null,
+    "strata_EPE": {},
+    "fb": {
+      "n": 66000,
+      "median": 0.000650996807962656,
+      "p95": 0.007838179729878898
+    },
+    "photometric": {
+      "n": 66000,
+      "median": 1.3568324969126522e-06,
+      "p95": 0.011729805944086135
+    },
+    "magnitude": {
+      "n": 66000,
+      "median": 0.0002252592530567199,
+      "p95": 0.005271474388428033
+    },
+    "overlap_accepted": null,
+    "overlap_unique_truth": null,
+    "decisive_coverage": null,
+    "physical_accuracy": null
+  }
+]

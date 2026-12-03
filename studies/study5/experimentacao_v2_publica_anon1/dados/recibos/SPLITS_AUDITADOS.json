@@ -1,0 +1,427 @@
+{
+  "fcs_reserve": [
+    65,
+    66,
+    73,
+    74
+  ],
+  "fcs_intervention": [
+    82,
+    83,
+    91,
+    92
+  ],
+  "B2_reserve_sources": [
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76
+  ],
+  "B2_intervention_sources": [
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94
+  ],
+  "historical_results_already_known": true,
+  "independent_test": false,
+  "historical_splits": {
+    "TRAIN": {
+      "n_units": 9,
+      "identities": [
+        "C01_ATTACHED_REMNANT",
+        "C01_FAINT_SEGMENT",
+        "C01_UPPER_NEIGHBOR",
+        "C02_AXIS",
+        "C02_NEIGHBOR"
+      ],
+      "records": [
+        {
+          "id": "C02_27_C02_AXIS",
+          "source": "ESM1",
+          "frame": 27,
+          "identity": "C02_AXIS",
+          "split": "TRAIN",
+          "group": "ESM1_ALL_LINEAGES",
+          "context": [
+            -91,
+            619,
+            397,
+            1107
+          ]
+        },
+        {
+          "id": "C02_27_C02_NEIGHBOR",
+          "source": "ESM1",
+          "frame": 27,
+          "identity": "C02_NEIGHBOR",
+          "split": "TRAIN",
+          "group": "ESM1_ALL_LINEAGES",
+          "context": [
+            -57,
+            703,
+            431,
+            1191
+          ]
+        },
+        {
+          "id": "C02_40_C02_AXIS",
+          "source": "ESM1",
+          "frame": 40,
+          "identity": "C02_AXIS",
+          "split": "TRAIN",
+          "group": "ESM1_ALL_LINEAGES",
+          "context": [
+            -91,
+            619,
+            397,
+            1107
+          ]
+        },
+        {
+          "id": "C02_40_C02_NEIGHBOR",
+          "source": "ESM1",
+          "frame": 40,
+          "identity": "C02_NEIGHBOR",
+          "split": "TRAIN",
+          "group": "ESM1_ALL_LINEAGES",
+          "context": [
+            -57,
+            703,
+            431,
+            1191
+          ]
+        },
+        {
+          "id": "C01_68_C01_ATTACHED_REMNANT",
+          "source": "ESM1",
+          "frame": 68,
+          "identity": "C01_ATTACHED_REMNANT",
+          "split": "TRAIN",
+          "group": "ESM1_ALL_LINEAGES",
+          "context": [
+            793,
+            517,
+            1281,
+            1005
+          ]
+        },
+        {
+          "id": "C01_68_C01_UPPER_NEIGHBOR",
+          "source": "ESM1",
+          "frame": 68,
+          "identity": "C01_UPPER_NEIGHBOR",
+          "split": "TRAIN",
+          "group": "ESM1_ALL_LINEAGES",
+          "context": [
+            899,
+            425,
+            1387,
+            913
+          ]
+        },
+        {
+          "id": "C01_80_C01_ATTACHED_REMNANT",
+          "source": "ESM1",
+          "frame": 80,
+          "identity": "C01_ATTACHED_REMNANT",
+          "split": "TRAIN",
+          "group": "ESM1_ALL_LINEAGES",
+          "context": [
+            793,
+            517,
+            1281,
+            1005
+          ]
+        },
+        {
+          "id": "C01_80_C01_UPPER_NEIGHBOR",
+          "source": "ESM1",
+          "frame": 80,
+          "identity": "C01_UPPER_NEIGHBOR",
+          "split": "TRAIN",
+          "group": "ESM1_ALL_LINEAGES",
+          "context": [
+            899,
+            425,
+            1387,
+            913
+          ]
+        },
+        {
+          "id": "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1",
+          "source": "ESM1",
+          "frame": 68,
+          "identity": "C01_FAINT_SEGMENT",
+          "split": "TRAIN",
+          "group": "ESM1_ALL_LINEAGES",
+          "context": [
+            816,
+            457,
+            1304,
+            945
+          ]
+        }
+      ],
+      "B1_unique_sources": [
+        [
+          "ESM1",
+          27
+        ],
+        [
+          "ESM1",
+          40
+        ],
+        [
+          "ESM1",
+          68
+        ],
+        [
+          "ESM1",
+          80
+        ]
+      ],
+      "B2_unique_sources": [
+        [
+          "ESM1",
+          25
+        ],
+        [
+          "ESM1",
+          26
+        ],
+        [
+          "ESM1",
+          27
+        ],
+        [
+          "ESM1",
+          28
+        ],
+        [
+          "ESM1",
+          29
+        ],
+        [
+          "ESM1",
+          38
+        ],
+        [
+          "ESM1",
+          39
+        ],
+        [
+          "ESM1",
+          40
+        ],
+        [
+          "ESM1",
+          41
+        ],
+        [
+          "ESM1",
+          42
+        ],
+        [
+          "ESM1",
+          66
+        ],
+        [
+          "ESM1",
+          67
+        ],
+        [
+          "ESM1",
+          68
+        ],
+        [
+          "ESM1",
+          69
+        ],
+        [
+          "ESM1",
+          70
+        ],
+        [
+          "ESM1",
+          78
+        ],
+        [
+          "ESM1",
+          79
+        ],
+        [
+          "ESM1",
+          80
+        ],
+        [
+          "ESM1",
+          81
+        ],
+        [
+          "ESM1",
+          82
+        ]
+      ]
+    },
+    "VALIDATION_RETROSPECTIVE": {
+      "n_units": 4,
+      "identities": [
+        "G01_TRUNK",
+        "P01_LEFT_NEIGHBOR",
+        "P01_VERTICAL_PORTION"
+      ],
+      "records": [
+        {
+          "id": "P01_80_P01_VERTICAL_PORTION",
+          "source": "ESM4",
+          "frame": 80,
+          "identity": "P01_VERTICAL_PORTION",
+          "split": "VALIDATION_RETROSPECTIVE",
+          "group": "ESM4_ALL_LINEAGES",
+          "context": [
+            683,
+            236,
+            1171,
+            724
+          ]
+        },
+        {
+          "id": "P01_80_P01_LEFT_NEIGHBOR",
+          "source": "ESM4",
+          "frame": 80,
+          "identity": "P01_LEFT_NEIGHBOR",
+          "split": "VALIDATION_RETROSPECTIVE",
+          "group": "ESM4_ALL_LINEAGES",
+          "context": [
+            633,
+            149,
+            1121,
+            637
+          ]
+        },
+        {
+          "id": "G01_40_G01_TRUNK",
+          "source": "ESM4",
+          "frame": 40,
+          "identity": "G01_TRUNK",
+          "split": "VALIDATION_RETROSPECTIVE",
+          "group": "ESM4_ALL_LINEAGES",
+          "context": [
+            436,
+            -34,
+            924,
+            454
+          ]
+        },
+        {
+          "id": "G01_60_G01_TRUNK",
+          "source": "ESM4",
+          "frame": 60,
+          "identity": "G01_TRUNK",
+          "split": "VALIDATION_RETROSPECTIVE",
+          "group": "ESM4_ALL_LINEAGES",
+          "context": [
+            436,
+            -34,
+            924,
+            454
+          ]
+        }
+      ],
+      "B1_unique_sources": [
+        [
+          "ESM4",
+          40
+        ],
+        [
+          "ESM4",
+          60
+        ],
+        [
+          "ESM4",
+          80
+        ]
+      ],
+      "B2_unique_sources": [
+        [
+          "ESM4",
+          38
+        ],
+        [
+          "ESM4",
+          39
+        ],
+        [
+          "ESM4",
+          40
+        ],
+        [
+          "ESM4",
+          41
+        ],
+        [
+          "ESM4",
+          42
+        ],
+        [
+          "ESM4",
+          58
+        ],
+        [
+          "ESM4",
+          59
+        ],
+        [
+          "ESM4",
+          60
+        ],
+        [
+          "ESM4",
+          61
+        ],
+        [
+          "ESM4",
+          62
+        ],
+        [
+          "ESM4",
+          78
+        ],
+        [
+          "ESM4",
+          79
+        ],
+        [
+          "ESM4",
+          80
+        ],
+        [
+          "ESM4",
+          81
+        ],
+        [
+          "ESM4",
+          82
+        ]
+      ]
+    }
+  },
+  "B2_source_overlap_between_roles": []
+}

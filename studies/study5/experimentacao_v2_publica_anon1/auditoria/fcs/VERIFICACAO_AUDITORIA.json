@@ -1,0 +1,20 @@
+{
+  "fcs_reopened_rows_checked": 48,
+  "didactic_reopened_rows_checked": 4,
+  "neural_operations": 0,
+  "source_files_checked": 106,
+  "source_hashes_preserved": true,
+  "outputs": {
+    "CURVAS_DIDATICAS_HISTORICAS.json": "50ea3474565b03a14d72a1873ae93a6b039ae58e13a3e2aef0606de4a469e9c5",
+    "CURVAS_REAIS.json": "ca8e08ac0341d8a37aa8c01c7b37b6572bf94a9c07a7ecbe7faa51a608a7df82",
+    "DIDATICO_RECONTAGEM.json": "47a0d566d9d513ca6a61c60cf7e1185fdb8b905b04e639fb0cac7af7ea8771c6",
+    "FCS_RECONTAGEM.json": "845b8b263f45fecda693638baeaae1bd2686690a595ad83de284dab4a9524f36",
+    "FONTES_INSPECIONADAS.json": "b8811f3a730757c8bb6d428ce20f5501e01a3815e599c95dd475654593549976",
+    "HISTORICO_B1_B2_RECONTAGEM.json": "97b654b8c0fe7c7ce17e7f9e8222dadd707fae47f5130dab004ad2e0d101e858",
+    "RELATORIO_AUDITORIA_FCS.txt": "dcc842f68e526d1f92aee239a45dd6d3605e5a194074bd68fec4de2ec8646de0",
+    "SPLITS_AUDITADOS.json": "03d548c3f9031bb15903b160eff96ddc506cffa16dd65b195c7bebc77d977106",
+    "didactic_saved_arrays_portable.npz": "7e50e18c99ec9d28f74152792588b5e6549cd0e70456694c5ac5d6a12b8673de",
+    "fcs_masks_labels_portable.npz": "7edcc334b5ebd89e55e761e36487fa073c430b1c21becbb0767ccdfbbe52d5b1",
+    "recontar_fcs.py": "74ac44de13281a3452bcdc03de282d26595abe74253221aa226241749529b7e8"
+  }
+}

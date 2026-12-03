@@ -1,0 +1,12 @@
+test_absent_negatives_not_zero_and_unknown_not_false_positive (__main__.V2Contracts.test_absent_negatives_not_zero_and_unknown_not_false_positive) ... ok
+test_confusion_to_metrics_and_substitution_share_denominators (__main__.V2Contracts.test_confusion_to_metrics_and_substitution_share_denominators) ... ok
+test_default_mode_refuses_any_undocumented_checkpoint_load (__main__.V2Contracts.test_default_mode_refuses_any_undocumented_checkpoint_load) ... ok
+test_loss_separates_terms_and_excludes_invalid_and_unknown (__main__.V2Contracts.test_loss_separates_terms_and_excludes_invalid_and_unknown) ... ok
+test_macro_is_occasions_then_identities_then_groups (__main__.V2Contracts.test_macro_is_occasions_then_identities_then_groups) ... ok
+test_optional_IO_allows_documented_loads_but_never_forward (__main__.V2Contracts.test_optional_IO_allows_documented_loads_but_never_forward) ... ok
+test_single_class_loss_does_not_invent_absent_class_term (__main__.V2Contracts.test_single_class_loss_does_not_invent_absent_class_term) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+OK

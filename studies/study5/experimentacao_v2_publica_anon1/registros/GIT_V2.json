@@ -1,0 +1,6 @@
+{
+  "exit_code": 128,
+  "message": "fatal: not a git repository (or any of the parent directories): .git",
+  "new_git_repo_created": false,
+  "commits_simulated": false
+}

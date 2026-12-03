@@ -1,0 +1,83 @@
+{
+  "id": "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1",
+  "source": "ESM1",
+  "frame": 68,
+  "episode_id": "ESM1_W050_099",
+  "group": "ESM1_ALL_LINEAGES",
+  "identity": "C01_FAINT_SEGMENT",
+  "split": "TRAIN",
+  "reference_author": "Leonardo Maximino Bernardo",
+  "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+  "labels_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/revisao_operacional_v1/captura_parcial_v1/colecao/labels/b355f50b2d110d29639a12d1e4ed925df84c99b4e0307afc11c0d365cc8b540c.npz",
+  "labels_sha256": "c1de0cd8e0de96ef5adbcb20fb8e9e97a0b1cc9dd2fcbbff0802f9c8ee5d0407",
+  "context": [
+    816,
+    457,
+    1304,
+    945
+  ],
+  "initialization": {
+    "origin": "DERIVADA_DOS_ROTULOS",
+    "point": [
+      1058,
+      700
+    ],
+    "positive": [
+      [
+        1058,
+        700
+      ]
+    ],
+    "negative": [],
+    "author": "AI_DETERMINISTIC_PREPARATION_FROM_HUMAN_TRAIN_LABELS",
+    "assistance": "No additional human click; derivative TRAIN prompt only.",
+    "method": "cv2.distanceTransform(target uint8, DIST_L2, DIST_MASK_PRECISE), np.argmax row-major; target=(labels==1)&valid",
+    "method_source": "experimento_integrado/identidade_e_metrologia/src/prepare.py:20",
+    "distance_max_px": 2.2360680103302,
+    "not_for_held_reference_initialization": true
+  },
+  "target_class": "FAINT_SEPARATED_OBJECT",
+  "target_class_assignment": {
+    "author": "ChatGPT/Codex",
+    "role": "computational stratum for recognized faint C01 target; exact literal required by current validate_supervision",
+    "meaning": "candidate faint segment object membership only; label does not certify separation or a reference event",
+    "physical_detachment": null,
+    "reference_event": null,
+    "original_target_id": "C01_FAINT_SEGMENT"
+  },
+  "description": "Segmento tênue e alongado, aproximadamente vertical, no canal cinza central do detalhe, acima do remanescente mais claro e espesso que sobe da parte inferior esquerda. O alvo proposto é esse segmento tênue; o remanescente claro ligado e os vizinhos são estruturas distintas. A descrição é orientação da IA baseada no material histórico, não confirmação de separação física.",
+  "context_provenance": {
+    "file": "experimento_integrado/coerencia_treino_inferencia/CONTRATO_ENTRADAS.json",
+    "key": "case_contexts.C01",
+    "fixed_before_this_annotation": true,
+    "recentered": false,
+    "not_measurement_domain": true
+  },
+  "reference_provenance": {
+    "annotation_id": "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf",
+    "raw_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/revisao_operacional_v1/captura_parcial_v1/colecao/raw/b355f50b2d110d29639a12d1e4ed925df84c99b4e0307afc11c0d365cc8b540c.json",
+    "raw_sha256": "b355f50b2d110d29639a12d1e4ed925df84c99b4e0307afc11c0d365cc8b540c",
+    "receipt": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/revisao_operacional_v1/captura_parcial_v1/colecao/receipts/460a533fc5a34a70a27e11d23865ccdf_v1_b355f50b2d110d29639a12d1e4ed925df84c99b4e0307afc11c0d365cc8b540c.json",
+    "recognition": {
+      "id": "R0_C01_ESM1_68",
+      "path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/revisao_operacional_v1/recebidos/R0_C01_ESM1_68_d85438a7409248829f5b7e2ab8a02fd8.json",
+      "sha256": "3b88c542a81c288a171e668cfec77698297e5b37bda52103b87107e1e9de3b33"
+    },
+    "author": {
+      "name": "Leonardo Maximino Bernardo",
+      "exposure": "ESM1/ESM4 já exploradas; não é leitura cega nem aquisição independente. Recebi orientação de IA baseada no recorte histórico e no reconhecimento C01/68 já registrado. Metadados administrativos foram reutilizados e devem ser conferidos nesta sessão.",
+      "assistance": "Interface e orientação histórica por ChatGPT/Codex; metadados administrativos assistidos. Geometria manual da pessoa que confirma a versão; nenhuma proposta de pixels da IA."
+    },
+    "confirmation": {
+      "explicit": true,
+      "at_utc": "2026-10-20T14:56:06.883Z"
+    },
+    "evidence_class": "HUMAN_PROVIDED"
+  },
+  "status": "PREPARED_PARTIAL_SUPERVISION_NOT_NOMINAL_RELEASE",
+  "complete_contour": false,
+  "body_motion": null,
+  "event": null,
+  "transport_reference": null,
+  "total_occupancy_reference": null
+}

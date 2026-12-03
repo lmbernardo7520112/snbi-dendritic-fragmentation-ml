@@ -1,0 +1,68 @@
+test_absent_negatives_not_zero_and_unknown_not_false_positive (__main__.V2Contracts.test_absent_negatives_not_zero_and_unknown_not_false_positive) ... FAIL
+test_confusion_to_metrics_and_substitution_share_denominators (__main__.V2Contracts.test_confusion_to_metrics_and_substitution_share_denominators) ... FAIL
+test_default_mode_refuses_any_undocumented_checkpoint_load (__main__.V2Contracts.test_default_mode_refuses_any_undocumented_checkpoint_load) ... FAIL
+test_loss_separates_terms_and_excludes_invalid_and_unknown (__main__.V2Contracts.test_loss_separates_terms_and_excludes_invalid_and_unknown) ... FAIL
+test_macro_is_occasions_then_identities_then_groups (__main__.V2Contracts.test_macro_is_occasions_then_identities_then_groups) ... FAIL
+test_optional_IO_allows_documented_loads_but_never_forward (__main__.V2Contracts.test_optional_IO_allows_documented_loads_but_never_forward) ... FAIL
+test_single_class_loss_does_not_invent_absent_class_term (__main__.V2Contracts.test_single_class_loss_does_not_invent_absent_class_term) ... FAIL
+
+======================================================================
+FAIL: test_absent_negatives_not_zero_and_unknown_not_false_positive (__main__.V2Contracts.test_absent_negatives_not_zero_and_unknown_not_false_positive)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "local-anon://p-68b1a5d5a489187da9357c54/TRILHA3_214_REVISAO_V2_20261202_155520/tests/test_contratos_v2.py", line 18, in test_absent_negatives_not_zero_and_unknown_not_false_positive
+    self.assertTrue(hasattr(d,'metrics_from_confusion'))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_confusion_to_metrics_and_substitution_share_denominators (__main__.V2Contracts.test_confusion_to_metrics_and_substitution_share_denominators)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "local-anon://p-68b1a5d5a489187da9357c54/TRILHA3_214_REVISAO_V2_20261202_155520/tests/test_contratos_v2.py", line 10, in test_confusion_to_metrics_and_substitution_share_denominators
+    self.assertTrue(hasattr(d,'metrics_from_confusion'),'Canonical confusion metrics not implemented')
+AssertionError: False is not true : Canonical confusion metrics not implemented
+
+======================================================================
+FAIL: test_default_mode_refuses_any_undocumented_checkpoint_load (__main__.V2Contracts.test_default_mode_refuses_any_undocumented_checkpoint_load)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "local-anon://p-68b1a5d5a489187da9357c54/TRILHA3_214_REVISAO_V2_20261202_155520/tests/test_contratos_v2.py", line 49, in test_default_mode_refuses_any_undocumented_checkpoint_load
+    self.assertTrue(hasattr(d,'validate_execution_mode'))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_loss_separates_terms_and_excludes_invalid_and_unknown (__main__.V2Contracts.test_loss_separates_terms_and_excludes_invalid_and_unknown)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "local-anon://p-68b1a5d5a489187da9357c54/TRILHA3_214_REVISAO_V2_20261202_155520/tests/test_contratos_v2.py", line 33, in test_loss_separates_terms_and_excludes_invalid_and_unknown
+    self.assertTrue(hasattr(d,'loss_breakdown'))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_macro_is_occasions_then_identities_then_groups (__main__.V2Contracts.test_macro_is_occasions_then_identities_then_groups)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "local-anon://p-68b1a5d5a489187da9357c54/TRILHA3_214_REVISAO_V2_20261202_155520/tests/test_contratos_v2.py", line 25, in test_macro_is_occasions_then_identities_then_groups
+    self.assertTrue(hasattr(d,'grouped_macro'))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_optional_IO_allows_documented_loads_but_never_forward (__main__.V2Contracts.test_optional_IO_allows_documented_loads_but_never_forward)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "local-anon://p-68b1a5d5a489187da9357c54/TRILHA3_214_REVISAO_V2_20261202_155520/tests/test_contratos_v2.py", line 56, in test_optional_IO_allows_documented_loads_but_never_forward
+    self.assertTrue(hasattr(d,'validate_execution_mode'))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_single_class_loss_does_not_invent_absent_class_term (__main__.V2Contracts.test_single_class_loss_does_not_invent_absent_class_term)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "local-anon://p-68b1a5d5a489187da9357c54/TRILHA3_214_REVISAO_V2_20261202_155520/tests/test_contratos_v2.py", line 43, in test_single_class_loss_does_not_invent_absent_class_term
+    self.assertTrue(hasattr(d,'loss_breakdown'))
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+FAILED (failures=7)

@@ -1,0 +1,130 @@
+{
+  "version": "V2_PRE_SCORES_1_SOURCE_SCOPE_CLARIFIED",
+  "created_at": "2026-10-19T18:38:12.594718+00:00",
+  "domain": "ESM1/ESM4 Sn-Bi 2D editorial image frame; retrospective assisted instrument",
+  "exposure": "both acquisitions previously explored; ESM4 selected historical models; no independent test",
+  "units": "native pixels and px²;1frame nominal1.18s",
+  "segmentation_target": "visible object membership; ignore unknown/contacts; other solid negative of target not liquid",
+  "event_definition": "same identity, >=2 attached observations preceding separation and >=2 detached observations after, continuous temporal order; ambiguity/censor abstain",
+  "event_matching": "same acquisition/object, overlapping reference onset interval, one-to-one; extra detections duplicates",
+  "identity_reference": "must be provided separately from assigned track ID",
+  "motion_reference": "nominal local correspondence or identifiable body geometry; no assumption of rigidity from one point",
+  "occupancy": "separate union of structural solid on same support and interval",
+  "domains": {
+    "ORIGINAL_CENTRAL": [
+      257.20000000000005,
+      197.60000000000002,
+      1022.8000000000001,
+      784.4000000000001
+    ],
+    "DEV_LOWER_HALF": [
+      257.20000000000005,
+      491.00000000000006,
+      1022.8000000000001,
+      784.4000000000001
+    ]
+  },
+  "targets": {
+    "status": "PROPOSED_PENDING_EXPLICIT_DECISION",
+    "author_approved": false,
+    "dice_macro": 0.85,
+    "precision_events": 0.8,
+    "recall_events": 0.8,
+    "temporal_interval_frames": 1,
+    "Q_min_definition": "proposed one percentage point of projected occupancy of fixed domain per evaluated episode",
+    "Q_min_px2": {
+      "ORIGINAL_CENTRAL": 4492.5408,
+      "DEV_LOWER_HALF": 2246.2704
+    },
+    "epsilon_Q_px2": {
+      "ORIGINAL_CENTRAL": 1497.5136,
+      "DEV_LOWER_HALF": 748.7568
+    },
+    "justification": "purpose-based proposal independent of candidate model balances; partial reference pilot cannot yet estimate attainable uncertainty",
+    "epsilon_rule": "Q_min/3 proposed, not author tolerance",
+    "pilot_reference_capability": null,
+    "review_minutes_trajectory": 5,
+    "review_minutes_batch": 30,
+    "numeric_Q_values_scope": "ESM4/P01; no numeric tolerance approved for either source",
+    "other_source_target_status": "ESM1_PENDING_EXPLICIT_PROPOSAL_AND_DECISION_BEFORE_FINAL_EVALUATION"
+  },
+  "split": "whole acquisition conservatively holds all related/overlap groups together; ESM1TRAIN,ESM4VAL_INTERNAL;TESTabsent",
+  "temporal_policy": "B2drop center if any of t-2..t+2 is missing or outside acquisition/episode/split; no repeated-edge frames",
+  "preparer": "native488x488; image/127.5-1; prompt native distance/64 clipped1; reflection invalid for labels",
+  "training": {
+    "B1_channels": 3,
+    "B2_channels": 7,
+    "widths": [
+      16,
+      32,
+      64,
+      128
+    ],
+    "seed": 17,
+    "extra_seeds": [],
+    "init": "random; B0weights not initializer for retained units",
+    "loss": "balancedFG/BG BCE+maskedDice; mean per object/group",
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "epochs_max": 100,
+    "patience": 15,
+    "minutes_per_fit_max": 30,
+    "diagnostics_max": 2,
+    "updates_per_diagnostic": 40,
+    "corrective_recipes_max": 1,
+    "border_loss": null,
+    "logit_threshold": 0
+  },
+  "assistance": "initialization independent of held-reference labels; count subsequent corrections/time separately; rejected proposal retains accepted memory",
+  "reference_ready": {
+    "pertinent_faint_labels": false,
+    "events": false,
+    "body_motion": false,
+    "total_occupancy": false
+  },
+  "final_test_consumed": false,
+  "new_motion_fits_budget": 0,
+  "new_motion_reason": "no new geometric information; no repeated ECC",
+  "acceptance": "all objective components plus error and utility on declared domain; missing evaluation neverPASS",
+  "domains_legacy_numeric_scope": "ESM4/P01 only; use domains_by_source for acquisition lookup",
+  "domains_by_source": {
+    "ESM1": {
+      "ORIGINAL_CENTRAL": [
+        257.20000000000005,
+        204.4,
+        1022.8000000000001,
+        811.6
+      ],
+      "DEV_LOWER_HALF": [
+        257.20000000000005,
+        508.0,
+        1022.8000000000001,
+        811.6
+      ]
+    },
+    "ESM4": {
+      "ORIGINAL_CENTRAL": [
+        257.20000000000005,
+        197.60000000000002,
+        1022.8000000000001,
+        784.4000000000001
+      ],
+      "DEV_LOWER_HALF": [
+        257.20000000000005,
+        491.00000000000006,
+        1022.8000000000001,
+        784.4000000000001
+      ]
+    }
+  },
+  "source_clarification": {
+    "reason": "global domain values were ESM4; mapping source made explicit before any final evaluation",
+    "old_numeric_values_changed": false,
+    "training_configuration_changed": false,
+    "historical_domains_changed": false,
+    "source_files": [
+      "experimento_integrado/config/DOMINIOS.json",
+      "experimento_integrado/retomada_supervisao_transporte/DOMINIOS_CASOS.json"
+    ]
+  }
+}

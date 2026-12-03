@@ -1,0 +1,9 @@
+requisito,evidência/célula,tipo de execução,alcance/lacuna,documento auxiliar,classificacao
+Carregamento/tratamento,B-codigo (6); B-validade (8),RECÁLCULO NESTA EXECUÇÃO,dados reais;pixel/validade;escala física não reconciliada,registros/EXECUCAO_NOTEBOOK_V2.json,limitado ao alcance descrito; não é nota institucional
+Divisão e papéis,F-papeis (23); R-tabelas (19),EXPERIMENTO HISTÓRICO + conferência,treino e seleção próprios;reserva interna exposta,RECEITAS_EXPERIMENTAIS_V2.json,limitado ao alcance descrito; não é nota institucional
+Treinamento base/ajuste,F-curvas (24); G-didatico-resultados (34),EXPERIMENTO HISTÓRICO,treino real não repetido ao abrir;didático no próprio exemplo,registros/EXECUCAO_NOTEBOOK_V2.json,limitado ao alcance descrito; não é nota institucional
+Validação e teste,G-nominal (26); G-substituicoes (29),histórico + RECÁLCULO NESTA EXECUÇÃO,validação retrospectiva;teste independente não estabelecido,registros/EXECUCAO_NOTEBOOK_V2.json,limitado ao alcance descrito; não é nota institucional
+Perda e métricas,E-exemplo (21); G-substituicoes (29),RECÁLCULO NESTA EXECUÇÃO,perda sintética;contagens reais;suporte conhecido dirigido,registros/EXECUCAO_NOTEBOOK_V2.json,limitado ao alcance descrito; não é nota institucional
+Benchmarking/análise,G-fcs-recontagem (31); H-versoes (36),RECÁLCULO NESTA EXECUÇÃO,recontagem/reapresentação de benchmark histórico;sem novas redes,registros/EXECUCAO_NOTEBOOK_V2.json,limitado ao alcance descrito; não é nota institucional
+Salvaguarda/recarga,I-recibo (38); I-opcional (39),preparação v2 + DEMONSTRAÇÃO OPCIONAL,I/O seguro/estrito;sem forward;saídas não comparadas,registros/EXECUCAO_NOTEBOOK_V2.json,limitado ao alcance descrito; não é nota institucional
+Teste independente/objetivo físico,K-conclusao (48),ETAPA NÃO REALIZADA,sem teste independente ou transporte demonstrado;sem inventar partição,registros/EXECUCAO_NOTEBOOK_V2.json,limitado ao alcance descrito; não é nota institucional

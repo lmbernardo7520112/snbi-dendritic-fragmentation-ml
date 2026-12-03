@@ -1,0 +1,902 @@
+[
+  {
+    "planned_optimizer_update_1_based": 1,
+    "base_units": [
+      "C02_27_C02_AXIS",
+      "C02_27_C02_NEIGHBOR",
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR",
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT",
+      "C01_80_C01_UPPER_NEIGHBOR",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1"
+    ],
+    "base_weights": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.1
+    ],
+    "extra_control_units": [
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1",
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C02_27_C02_AXIS"
+    ],
+    "extra_supervision_units": [
+      "P01_ESPACIAL_82",
+      "P01_ESPACIAL_83",
+      "P01_ESPACIAL_91",
+      "P01_ESPACIAL_92"
+    ],
+    "extra_weights": [
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ],
+    "planned_physical_batch": 1,
+    "planned_train_presentations": 13
+  },
+  {
+    "planned_optimizer_update_1_based": 2,
+    "base_units": [
+      "C02_27_C02_AXIS",
+      "C02_27_C02_NEIGHBOR",
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR",
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT",
+      "C01_80_C01_UPPER_NEIGHBOR",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1"
+    ],
+    "base_weights": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.1
+    ],
+    "extra_control_units": [
+      "C02_27_C02_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1",
+      "C01_80_C01_UPPER_NEIGHBOR"
+    ],
+    "extra_supervision_units": [
+      "P01_ESPACIAL_82",
+      "P01_ESPACIAL_83",
+      "P01_ESPACIAL_91",
+      "P01_ESPACIAL_92"
+    ],
+    "extra_weights": [
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ],
+    "planned_physical_batch": 1,
+    "planned_train_presentations": 13
+  },
+  {
+    "planned_optimizer_update_1_based": 3,
+    "base_units": [
+      "C02_27_C02_AXIS",
+      "C02_27_C02_NEIGHBOR",
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR",
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT",
+      "C01_80_C01_UPPER_NEIGHBOR",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1"
+    ],
+    "base_weights": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.1
+    ],
+    "extra_control_units": [
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR",
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1"
+    ],
+    "extra_supervision_units": [
+      "P01_ESPACIAL_82",
+      "P01_ESPACIAL_83",
+      "P01_ESPACIAL_91",
+      "P01_ESPACIAL_92"
+    ],
+    "extra_weights": [
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ],
+    "planned_physical_batch": 1,
+    "planned_train_presentations": 13
+  },
+  {
+    "planned_optimizer_update_1_based": 4,
+    "base_units": [
+      "C02_27_C02_AXIS",
+      "C02_27_C02_NEIGHBOR",
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR",
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT",
+      "C01_80_C01_UPPER_NEIGHBOR",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1"
+    ],
+    "base_weights": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.1
+    ],
+    "extra_control_units": [
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C02_27_C02_AXIS",
+      "C02_27_C02_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT"
+    ],
+    "extra_supervision_units": [
+      "P01_ESPACIAL_82",
+      "P01_ESPACIAL_83",
+      "P01_ESPACIAL_91",
+      "P01_ESPACIAL_92"
+    ],
+    "extra_weights": [
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ],
+    "planned_physical_batch": 1,
+    "planned_train_presentations": 13
+  },
+  {
+    "planned_optimizer_update_1_based": 5,
+    "base_units": [
+      "C02_27_C02_AXIS",
+      "C02_27_C02_NEIGHBOR",
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR",
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT",
+      "C01_80_C01_UPPER_NEIGHBOR",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1"
+    ],
+    "base_weights": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.1
+    ],
+    "extra_control_units": [
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1",
+      "C01_80_C01_UPPER_NEIGHBOR",
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR"
+    ],
+    "extra_supervision_units": [
+      "P01_ESPACIAL_82",
+      "P01_ESPACIAL_83",
+      "P01_ESPACIAL_91",
+      "P01_ESPACIAL_92"
+    ],
+    "extra_weights": [
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ],
+    "planned_physical_batch": 1,
+    "planned_train_presentations": 13
+  },
+  {
+    "planned_optimizer_update_1_based": 6,
+    "base_units": [
+      "C02_27_C02_AXIS",
+      "C02_27_C02_NEIGHBOR",
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR",
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT",
+      "C01_80_C01_UPPER_NEIGHBOR",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1"
+    ],
+    "base_weights": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.1
+    ],
+    "extra_control_units": [
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1",
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C02_27_C02_AXIS"
+    ],
+    "extra_supervision_units": [
+      "P01_ESPACIAL_82",
+      "P01_ESPACIAL_83",
+      "P01_ESPACIAL_91",
+      "P01_ESPACIAL_92"
+    ],
+    "extra_weights": [
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ],
+    "planned_physical_batch": 1,
+    "planned_train_presentations": 13
+  },
+  {
+    "planned_optimizer_update_1_based": 7,
+    "base_units": [
+      "C02_27_C02_AXIS",
+      "C02_27_C02_NEIGHBOR",
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR",
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT",
+      "C01_80_C01_UPPER_NEIGHBOR",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1"
+    ],
+    "base_weights": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.1
+    ],
+    "extra_control_units": [
+      "C02_27_C02_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1",
+      "C01_80_C01_UPPER_NEIGHBOR"
+    ],
+    "extra_supervision_units": [
+      "P01_ESPACIAL_82",
+      "P01_ESPACIAL_83",
+      "P01_ESPACIAL_91",
+      "P01_ESPACIAL_92"
+    ],
+    "extra_weights": [
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ],
+    "planned_physical_batch": 1,
+    "planned_train_presentations": 13
+  },
+  {
+    "planned_optimizer_update_1_based": 8,
+    "base_units": [
+      "C02_27_C02_AXIS",
+      "C02_27_C02_NEIGHBOR",
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR",
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT",
+      "C01_80_C01_UPPER_NEIGHBOR",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1"
+    ],
+    "base_weights": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.1
+    ],
+    "extra_control_units": [
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR",
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1"
+    ],
+    "extra_supervision_units": [
+      "P01_ESPACIAL_82",
+      "P01_ESPACIAL_83",
+      "P01_ESPACIAL_91",
+      "P01_ESPACIAL_92"
+    ],
+    "extra_weights": [
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ],
+    "planned_physical_batch": 1,
+    "planned_train_presentations": 13
+  },
+  {
+    "planned_optimizer_update_1_based": 9,
+    "base_units": [
+      "C02_27_C02_AXIS",
+      "C02_27_C02_NEIGHBOR",
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR",
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT",
+      "C01_80_C01_UPPER_NEIGHBOR",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1"
+    ],
+    "base_weights": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.1
+    ],
+    "extra_control_units": [
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C02_27_C02_AXIS",
+      "C02_27_C02_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT"
+    ],
+    "extra_supervision_units": [
+      "P01_ESPACIAL_82",
+      "P01_ESPACIAL_83",
+      "P01_ESPACIAL_91",
+      "P01_ESPACIAL_92"
+    ],
+    "extra_weights": [
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ],
+    "planned_physical_batch": 1,
+    "planned_train_presentations": 13
+  },
+  {
+    "planned_optimizer_update_1_based": 10,
+    "base_units": [
+      "C02_27_C02_AXIS",
+      "C02_27_C02_NEIGHBOR",
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR",
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT",
+      "C01_80_C01_UPPER_NEIGHBOR",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1"
+    ],
+    "base_weights": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.1
+    ],
+    "extra_control_units": [
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1",
+      "C01_80_C01_UPPER_NEIGHBOR",
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR"
+    ],
+    "extra_supervision_units": [
+      "P01_ESPACIAL_82",
+      "P01_ESPACIAL_83",
+      "P01_ESPACIAL_91",
+      "P01_ESPACIAL_92"
+    ],
+    "extra_weights": [
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ],
+    "planned_physical_batch": 1,
+    "planned_train_presentations": 13
+  },
+  {
+    "planned_optimizer_update_1_based": 11,
+    "base_units": [
+      "C02_27_C02_AXIS",
+      "C02_27_C02_NEIGHBOR",
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR",
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT",
+      "C01_80_C01_UPPER_NEIGHBOR",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1"
+    ],
+    "base_weights": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.1
+    ],
+    "extra_control_units": [
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1",
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C02_27_C02_AXIS"
+    ],
+    "extra_supervision_units": [
+      "P01_ESPACIAL_82",
+      "P01_ESPACIAL_83",
+      "P01_ESPACIAL_91",
+      "P01_ESPACIAL_92"
+    ],
+    "extra_weights": [
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ],
+    "planned_physical_batch": 1,
+    "planned_train_presentations": 13
+  },
+  {
+    "planned_optimizer_update_1_based": 12,
+    "base_units": [
+      "C02_27_C02_AXIS",
+      "C02_27_C02_NEIGHBOR",
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR",
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT",
+      "C01_80_C01_UPPER_NEIGHBOR",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1"
+    ],
+    "base_weights": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.1
+    ],
+    "extra_control_units": [
+      "C02_27_C02_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1",
+      "C01_80_C01_UPPER_NEIGHBOR"
+    ],
+    "extra_supervision_units": [
+      "P01_ESPACIAL_82",
+      "P01_ESPACIAL_83",
+      "P01_ESPACIAL_91",
+      "P01_ESPACIAL_92"
+    ],
+    "extra_weights": [
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ],
+    "planned_physical_batch": 1,
+    "planned_train_presentations": 13
+  },
+  {
+    "planned_optimizer_update_1_based": 13,
+    "base_units": [
+      "C02_27_C02_AXIS",
+      "C02_27_C02_NEIGHBOR",
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR",
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT",
+      "C01_80_C01_UPPER_NEIGHBOR",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1"
+    ],
+    "base_weights": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.1
+    ],
+    "extra_control_units": [
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR",
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1"
+    ],
+    "extra_supervision_units": [
+      "P01_ESPACIAL_82",
+      "P01_ESPACIAL_83",
+      "P01_ESPACIAL_91",
+      "P01_ESPACIAL_92"
+    ],
+    "extra_weights": [
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ],
+    "planned_physical_batch": 1,
+    "planned_train_presentations": 13
+  },
+  {
+    "planned_optimizer_update_1_based": 14,
+    "base_units": [
+      "C02_27_C02_AXIS",
+      "C02_27_C02_NEIGHBOR",
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR",
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT",
+      "C01_80_C01_UPPER_NEIGHBOR",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1"
+    ],
+    "base_weights": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.1
+    ],
+    "extra_control_units": [
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C02_27_C02_AXIS",
+      "C02_27_C02_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT"
+    ],
+    "extra_supervision_units": [
+      "P01_ESPACIAL_82",
+      "P01_ESPACIAL_83",
+      "P01_ESPACIAL_91",
+      "P01_ESPACIAL_92"
+    ],
+    "extra_weights": [
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ],
+    "planned_physical_batch": 1,
+    "planned_train_presentations": 13
+  },
+  {
+    "planned_optimizer_update_1_based": 15,
+    "base_units": [
+      "C02_27_C02_AXIS",
+      "C02_27_C02_NEIGHBOR",
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR",
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT",
+      "C01_80_C01_UPPER_NEIGHBOR",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1"
+    ],
+    "base_weights": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.1
+    ],
+    "extra_control_units": [
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1",
+      "C01_80_C01_UPPER_NEIGHBOR",
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR"
+    ],
+    "extra_supervision_units": [
+      "P01_ESPACIAL_82",
+      "P01_ESPACIAL_83",
+      "P01_ESPACIAL_91",
+      "P01_ESPACIAL_92"
+    ],
+    "extra_weights": [
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ],
+    "planned_physical_batch": 1,
+    "planned_train_presentations": 13
+  },
+  {
+    "planned_optimizer_update_1_based": 16,
+    "base_units": [
+      "C02_27_C02_AXIS",
+      "C02_27_C02_NEIGHBOR",
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR",
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT",
+      "C01_80_C01_UPPER_NEIGHBOR",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1"
+    ],
+    "base_weights": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.1
+    ],
+    "extra_control_units": [
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1",
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C02_27_C02_AXIS"
+    ],
+    "extra_supervision_units": [
+      "P01_ESPACIAL_82",
+      "P01_ESPACIAL_83",
+      "P01_ESPACIAL_91",
+      "P01_ESPACIAL_92"
+    ],
+    "extra_weights": [
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ],
+    "planned_physical_batch": 1,
+    "planned_train_presentations": 13
+  },
+  {
+    "planned_optimizer_update_1_based": 17,
+    "base_units": [
+      "C02_27_C02_AXIS",
+      "C02_27_C02_NEIGHBOR",
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR",
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT",
+      "C01_80_C01_UPPER_NEIGHBOR",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1"
+    ],
+    "base_weights": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.1
+    ],
+    "extra_control_units": [
+      "C02_27_C02_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1",
+      "C01_80_C01_UPPER_NEIGHBOR"
+    ],
+    "extra_supervision_units": [
+      "P01_ESPACIAL_82",
+      "P01_ESPACIAL_83",
+      "P01_ESPACIAL_91",
+      "P01_ESPACIAL_92"
+    ],
+    "extra_weights": [
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ],
+    "planned_physical_batch": 1,
+    "planned_train_presentations": 13
+  },
+  {
+    "planned_optimizer_update_1_based": 18,
+    "base_units": [
+      "C02_27_C02_AXIS",
+      "C02_27_C02_NEIGHBOR",
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR",
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT",
+      "C01_80_C01_UPPER_NEIGHBOR",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1"
+    ],
+    "base_weights": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.1
+    ],
+    "extra_control_units": [
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR",
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1"
+    ],
+    "extra_supervision_units": [
+      "P01_ESPACIAL_82",
+      "P01_ESPACIAL_83",
+      "P01_ESPACIAL_91",
+      "P01_ESPACIAL_92"
+    ],
+    "extra_weights": [
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ],
+    "planned_physical_batch": 1,
+    "planned_train_presentations": 13
+  },
+  {
+    "planned_optimizer_update_1_based": 19,
+    "base_units": [
+      "C02_27_C02_AXIS",
+      "C02_27_C02_NEIGHBOR",
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR",
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT",
+      "C01_80_C01_UPPER_NEIGHBOR",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1"
+    ],
+    "base_weights": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.1
+    ],
+    "extra_control_units": [
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C02_27_C02_AXIS",
+      "C02_27_C02_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT"
+    ],
+    "extra_supervision_units": [
+      "P01_ESPACIAL_82",
+      "P01_ESPACIAL_83",
+      "P01_ESPACIAL_91",
+      "P01_ESPACIAL_92"
+    ],
+    "extra_weights": [
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ],
+    "planned_physical_batch": 1,
+    "planned_train_presentations": 13
+  },
+  {
+    "planned_optimizer_update_1_based": 20,
+    "base_units": [
+      "C02_27_C02_AXIS",
+      "C02_27_C02_NEIGHBOR",
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR",
+      "C01_68_C01_ATTACHED_REMNANT",
+      "C01_68_C01_UPPER_NEIGHBOR",
+      "C01_80_C01_ATTACHED_REMNANT",
+      "C01_80_C01_UPPER_NEIGHBOR",
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1"
+    ],
+    "base_weights": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.1
+    ],
+    "extra_control_units": [
+      "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1",
+      "C01_80_C01_UPPER_NEIGHBOR",
+      "C02_40_C02_AXIS",
+      "C02_40_C02_NEIGHBOR"
+    ],
+    "extra_supervision_units": [
+      "P01_ESPACIAL_82",
+      "P01_ESPACIAL_83",
+      "P01_ESPACIAL_91",
+      "P01_ESPACIAL_92"
+    ],
+    "extra_weights": [
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ],
+    "planned_physical_batch": 1,
+    "planned_train_presentations": 13
+  }
+]

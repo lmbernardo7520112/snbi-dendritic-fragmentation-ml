@@ -1,0 +1,2 @@
+# Preserve public-derived bytes, including CSV CRLF.
+experimentacao_v2_publica_anon1/** -text

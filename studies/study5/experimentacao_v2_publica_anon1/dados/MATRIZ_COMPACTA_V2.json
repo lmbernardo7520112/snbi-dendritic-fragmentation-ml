@@ -1,0 +1,50 @@
+[
+  {
+    "requisito": "Carregamento/tratamento",
+    "evidência/célula": "B-codigo (6); B-validade (8)",
+    "tipo de execução": "RECÁLCULO NESTA EXECUÇÃO",
+    "alcance/lacuna": "dados reais;pixel/validade;escala física não reconciliada"
+  },
+  {
+    "requisito": "Divisão e papéis",
+    "evidência/célula": "F-papeis (23); R-tabelas (19)",
+    "tipo de execução": "EXPERIMENTO HISTÓRICO + conferência",
+    "alcance/lacuna": "treino e seleção próprios;reserva interna exposta"
+  },
+  {
+    "requisito": "Treinamento base/ajuste",
+    "evidência/célula": "F-curvas (24); G-didatico-resultados (34)",
+    "tipo de execução": "EXPERIMENTO HISTÓRICO",
+    "alcance/lacuna": "treino real não repetido ao abrir;didático no próprio exemplo"
+  },
+  {
+    "requisito": "Validação e teste",
+    "evidência/célula": "G-nominal (26); G-substituicoes (29)",
+    "tipo de execução": "histórico + RECÁLCULO NESTA EXECUÇÃO",
+    "alcance/lacuna": "validação retrospectiva;teste independente não estabelecido"
+  },
+  {
+    "requisito": "Perda e métricas",
+    "evidência/célula": "E-exemplo (21); G-substituicoes (29)",
+    "tipo de execução": "RECÁLCULO NESTA EXECUÇÃO",
+    "alcance/lacuna": "perda sintética;contagens reais;suporte conhecido dirigido"
+  },
+  {
+    "requisito": "Benchmarking/análise",
+    "evidência/célula": "G-fcs-recontagem (31); H-versoes (36)",
+    "tipo de execução": "RECÁLCULO NESTA EXECUÇÃO",
+    "alcance/lacuna": "recontagem/reapresentação de benchmark histórico;sem novas redes"
+  },
+  {
+    "requisito": "Salvaguarda/recarga",
+    "evidência/célula": "I-recibo (38); I-opcional (39)",
+    "tipo de execução": "preparação v2 + DEMONSTRAÇÃO OPCIONAL",
+    "alcance/lacuna": "I/O seguro/estrito;sem forward;saídas não comparadas"
+  },
+  {
+    "requisito": "Teste independente/objetivo físico",
+    "evidência/célula": "K-conclusao (48)",
+    "tipo de execução": "ETAPA NÃO REALIZADA",
+    "alcance/lacuna": "sem teste independente ou transporte demonstrado;sem inventar partição"
+  }
+]

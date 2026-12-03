@@ -1,0 +1,37 @@
+{
+  "synthetic": true,
+  "probabilities": [
+    0.8,
+    0.2,
+    0.999,
+    0.01
+  ],
+  "labels": [
+    1,
+    0,
+    -1,
+    1
+  ],
+  "valid": [
+    true,
+    true,
+    true,
+    false
+  ],
+  "terms": {
+    "total": 0.4231434513142598,
+    "bce": 0.22314355131420974,
+    "bce_positive": 0.2231435513142097,
+    "bce_negative": 0.22314355131420976,
+    "soft_dice": 0.8000000999999499,
+    "one_minus_soft_dice": 0.19999990000005008,
+    "epsilon": 1e-06,
+    "present_classes": [
+      0,
+      1
+    ],
+    "known": 2,
+    "unknown_ignored": 1,
+    "invalid_ignored": 1
+  }
+}

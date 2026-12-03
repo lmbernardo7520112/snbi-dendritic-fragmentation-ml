@@ -1,0 +1,142 @@
+{
+  "ESM1": {
+    "width": 1278,
+    "height": 1018,
+    "established": true,
+    "excluded_boxes": [
+      {
+        "box": [
+          24,
+          6,
+          294,
+          56
+        ],
+        "reason": "inscricao_temporal",
+        "origin": "INSPECAO_IA_PNGS_M0_E_CARACTERIZACAO_EDITORIAL; evidencias/mascaras.json"
+      },
+      {
+        "box": [
+          852,
+          906,
+          1223,
+          932
+        ],
+        "reason": "barra_escala",
+        "origin": "INSPECAO_IA_PNGS_M0_E_CARACTERIZACAO_EDITORIAL; evidencias/mascaras.json"
+      },
+      {
+        "box": [
+          944,
+          931,
+          1134,
+          986
+        ],
+        "reason": "legenda_escala",
+        "origin": "INSPECAO_IA_PNGS_M0_E_CARACTERIZACAO_EDITORIAL; evidencias/mascaras.json"
+      },
+      {
+        "box": [
+          0,
+          0,
+          1278,
+          2
+        ],
+        "reason": "linha_editorial_superior",
+        "origin": "INSPECAO_IA_PNGS_M0_E_CARACTERIZACAO_EDITORIAL; evidencias/mascaras.json"
+      },
+      {
+        "box": [
+          0,
+          0,
+          2,
+          1018
+        ],
+        "reason": "linha_editorial_esquerda",
+        "origin": "INSPECAO_IA_PNGS_M0_E_CARACTERIZACAO_EDITORIAL; evidencias/mascaras.json"
+      },
+      {
+        "box": [
+          0,
+          1014,
+          1278,
+          1018
+        ],
+        "reason": "envelope_margem_inferior",
+        "origin": "INSPECAO_IA_PNGS_M0_E_CARACTERIZACAO_EDITORIAL; evidencias/mascaras.json"
+      }
+    ],
+    "valid_pixels": 1257906,
+    "excluded_pixels": 43098,
+    "valid_fraction": 0.9668732763312027
+  },
+  "ESM4": {
+    "width": 1278,
+    "height": 1012,
+    "established": true,
+    "excluded_boxes": [
+      {
+        "box": [
+          24,
+          6,
+          294,
+          56
+        ],
+        "reason": "inscricao_temporal",
+        "origin": "INSPECAO_IA_PNGS_M0_E_CARACTERIZACAO_EDITORIAL; evidencias/mascaras.json"
+      },
+      {
+        "box": [
+          852,
+          906,
+          1223,
+          932
+        ],
+        "reason": "barra_escala",
+        "origin": "INSPECAO_IA_PNGS_M0_E_CARACTERIZACAO_EDITORIAL; evidencias/mascaras.json"
+      },
+      {
+        "box": [
+          944,
+          931,
+          1134,
+          986
+        ],
+        "reason": "legenda_escala",
+        "origin": "INSPECAO_IA_PNGS_M0_E_CARACTERIZACAO_EDITORIAL; evidencias/mascaras.json"
+      },
+      {
+        "box": [
+          0,
+          0,
+          1278,
+          2
+        ],
+        "reason": "linha_editorial_superior",
+        "origin": "INSPECAO_IA_PNGS_M0_E_CARACTERIZACAO_EDITORIAL; evidencias/mascaras.json"
+      },
+      {
+        "box": [
+          0,
+          0,
+          2,
+          1012
+        ],
+        "reason": "linha_editorial_esquerda",
+        "origin": "INSPECAO_IA_PNGS_M0_E_CARACTERIZACAO_EDITORIAL; evidencias/mascaras.json"
+      },
+      {
+        "box": [
+          0,
+          980,
+          1278,
+          1012
+        ],
+        "reason": "envelope_margem_inferior",
+        "origin": "INSPECAO_IA_PNGS_M0_E_CARACTERIZACAO_EDITORIAL; evidencias/mascaras.json"
+      }
+    ],
+    "valid_pixels": 1215662,
+    "excluded_pixels": 77674,
+    "valid_fraction": 0.9399429073342117
+  }
+}

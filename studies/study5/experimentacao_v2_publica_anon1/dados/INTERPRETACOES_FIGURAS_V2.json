@@ -1,0 +1,82 @@
+{
+  "01_panorama.png": {
+    "execution_type": "RECÁLCULO NESTA EXECUÇÃO",
+    "text": "O painel reúne três casos e duas aquisições, em coordenadas nativas. Comparar suas peculiaridades é válido; somar frames ou pixels como se fossem ensaios independentes não é. Os originais localizam perguntas, sem adjudicar identidade ou evento."
+  },
+  "02_carga_diferenca.png": {
+    "execution_type": "RECÁLCULO NESTA EXECUÇÃO",
+    "text": "A diferença com sinal destaca mudança radiométrica entre68 e69, com a mesma escala de exibição nos originais. Ela demonstra tratamento correto do tipo numérico; não fornece, por si só, um vetor de movimento ou correspondência material."
+  },
+  "03_g01_validade.png": {
+    "execution_type": "RECÁLCULO NESTA EXECUÇÃO",
+    "text": "O contexto histórico contém16.592 pixels refletidos fora do PNG e976 inválidos editoriais dentro;220.576 são válidos. A reflexão mantém contexto computacional, sem criar observação. A censura pelo topo não identifica uma terminação física; G01/40 é dado exposto, não teste independente."
+  },
+  "04_referencias_c01.png": {
+    "execution_type": "RECÁLCULO NESTA EXECUÇÃO",
+    "text": "A união preserva607 positivos e acrescenta exatamente690, totalizando1.297, sem alterar a validade. É uma revisão humana de referência, não uma mudança do modelo. O exterior permanece desconhecido e a origem temporal da porção continua separada."
+  },
+  "05_referencia_p01.png": {
+    "execution_type": "RECÁLCULO NESTA EXECUÇÃO",
+    "text": "P01/65 tem1.180 positivos e65 negativos dirigidos no seu próprio suporte. Verde e rosa são decisões de pertencimento ao alvo; azul é desconhecido. A referência parcial permite avaliações condicionais, sem converter outra dendrita ou unknown em líquido e sem misturar denominadores com C01."
+  },
+  "06_canais_reais.png": {
+    "execution_type": "RECÁLCULO NESTA EXECUÇÃO",
+    "text": "O tensor real B2 contém cinco intensidades e dois mapas de distância; B1 usa a intensidade central e os mesmos tipos de mapas. Comparar essas representações esclarece a entrada; não demonstra que B2 rastreie uma identidade. Os dados são preparados históricos, sem novo forward."
+  },
+  "07_arquitetura.png": {
+    "execution_type": "EXPERIMENTO HISTÓRICO",
+    "text": "O diagrama resume a implementação literal do encoder–decoder e suas concatenações. B1 e B2 diferem no número de canais de entrada; a representação temporal é empilhada numa rede2D. As formas são históricas/derivadas da arquitetura; não foram medidas com um forward novo."
+  },
+  "08_raw_selected_sam.png": {
+    "execution_type": "RECÁLCULO NESTA EXECUÇÃO",
+    "text": "Raw e selected têm semânticas diferentes; selected depende da componente que contém o prompt. SAM usa outro contexto e informação de entrada. Comparar recuperação no suporte conhecido é possível, mas estas máscaras e o score interno não autorizam ranking global nem superioridade de contorno."
+  },
+  "09_papeis.png": {
+    "execution_type": "RECÁLCULO NESTA EXECUÇÃO",
+    "text": "Os contextos B2 da reserva e da intervenção F/C/S não se sobrepõem nesta campanha. Essa disjunção é verificável, mas não apaga a exposição histórica das imagens, referências e resultados; a reserva não se torna teste independente."
+  },
+  "10_curvas_reais.png": {
+    "execution_type": "EXPERIMENTO HISTÓRICO",
+    "text": "A perda de treino segue caindo enquanto a validação se afasta dos mínimos que selecionaram as épocas6 e44. Esse padrão é compatível com sobreajuste, sem identificar uma causa exclusiva. A seleção retrospectiva usou poucos suportes dirigidos e expostos; perder menos no treino não demonstra generalização."
+  },
+  "11_fcs_ganho_falha.png": {
+    "execution_type": "RECÁLCULO NESTA EXECUÇÃO",
+    "text": "No raw, S recupera{B1_S_hit}/{B1_S_positive} positivos em B1 e{B2_S_hit}/{B2_S_positive} em B2. Os dois incluem{B1_S_negative_included}/{B1_S_negative_total} e{B2_S_negative_included}/{B2_S_negative_total} negativos dirigidos, respectivamente; F/C incluem0/65. A comparação delimitada é entre candidatos com receita e orçamento selados. Ambos falham no critério completo; a proteção de selected também falha. Recuperação positiva isolada não promove S."
+  },
+  "12_fcs_imagem_dificil.png": {
+    "execution_type": "RECÁLCULO NESTA EXECUÇÃO",
+    "text": "No exemplo65, a expansão raw de S atinge os negativos conhecidos em rosa. Esta é uma evidência espacial dirigida da falha de proteção, não uma medida de falsos positivos em todo o exterior desconhecido. A reserva continua exposta e não há conclusão física."
+  },
+  "13_ajuste_didatico.png": {
+    "execution_type": "RECÁLCULO NESTA EXECUÇÃO",
+    "text": "No próprio P01/65, a recuperação passa{antes_positive_hit}/{antes_positive_total}→{depois_update10_positive_hit}/{depois_update10_positive_total}; inclusões negativas{antes_negative_included}/{antes_negative_total}→{depois_update10_negative_included}/{depois_update10_negative_total}; unknown previsto{antes_unknown_predicted}→{depois_update10_unknown_predicted}. A perda final{final_loss:.6f} é menor que a inicial{initial_loss:.6f}, ambas recalculadas dos logits preservados, mas maior que{pre_final_loss:.6f} registrada antes do último passo. É adaptação no dado ajustado, sem validação independente ou causa isolada da expansão."
+  },
+  "14_sequencia_c01.png": {
+    "execution_type": "RECÁLCULO NESTA EXECUÇÃO",
+    "text": "Os originais são mostrados em enquadramento e escala comparáveis, sem uma trajetória propagada. A terminação67 permanece indeterminada;68/69 têm limites e associação assistida já aceitos. A sequência permite localizar a dificuldade, não converter “flutuar” em movimento material medido."
+  },
+  "15_controle_artificial.png": {
+    "execution_type": "RECÁLCULO NESTA EXECUÇÃO",
+    "text": "A transformação artificial(2,−1) tem verdade definida num suporte explícito e permite recalcular EPE dos campos salvos. Esse controle testa comportamento sob uma transformação conhecida; não fornece acurácia das radiografias reais ou das regiões com correspondência indefinida."
+  },
+  "16_intervalos_escala_comum.png": {
+    "execution_type": "RECÁLCULO NESTA EXECUÇÃO",
+    "text": "O conjunto relativo[−34,+36]×[−46,+30]px/intervalo contém zero e ambos os sentidos em cada eixo. A referência R_B incerta amplia, não estreita, o conjunto de T. A direção relativa não é resolvida nesta precisão; zero incluído não demonstra imobilidade e a aritmética não demonstra desprendimento ou transporte."
+  },
+  "17_limites_humanos_ja_aceitos.png": {
+    "execution_type": "RECÁLCULO NESTA EXECUÇÃO",
+    "text": "As linhas magenta reapresentam limites humanos aceitos de posição, com origem assistida preservada, ao lado dos originais. Não são máscaras ou centros exatos. Mudanças de forma de T/R_B e confusão de T69 continuam limitando a interpretação física; não se solicitam novos aceites."
+  },
+  "18_contagens_suporte_nominal.png": {
+    "execution_type": "RECÁLCULO NESTA EXECUÇÃO",
+    "text": "O exemplo G01/40 mostra como previsão, referência e validade geram TP,FP,FN,TN apenas onde há rótulo conhecido válido. Sua contagem local não deve ser confundida com o total retrospectivo de quatro unidades. Azul/invalidade não entram como negativos; as tabelas seguintes agregam as quatro unidades e preservam identidades/grupos."
+  },
+  "A_REJEITADA_B_PROPOSTA_NA_CRIACAO.png": {
+    "execution_type": "EXPERIMENTO HISTÓRICO",
+    "text": "Esta figura é preservada do instante em que B ainda era proposta. A declaração posterior confirmou B apenas como localização aproximada no65; A permanece rejeitada. A correção melhora a especificação do alvo, sem adjudicar todos os pixels da elipse, alterar prompts antigos ou provar origem material."
+  },
+  "ESM1_68_69_forward_comparacao.png": {
+    "execution_type": "EXPERIMENTO HISTÓRICO",
+    "text": "Os campos primários já calculados divergem e passam por filtros operacionais de suporte,textura e ida–volta. A ROI desta figura tem66.000 pixels; ela não é o suporte V2 ou a ROI do controle artificial. Setas ampliadas são visualização, não medidas físicas; EPE real e acurácia permanecem não estabelecidos."
+  }
+}
