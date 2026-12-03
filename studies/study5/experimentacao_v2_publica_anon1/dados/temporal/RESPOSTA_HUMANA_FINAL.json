@@ -1,0 +1,895 @@
+{
+  "schema": "study5.C01.68_69.review.v1",
+  "mission_id": "C01_REVISAO_68_69_20261201_183921",
+  "images": [
+    {
+      "frame": 68,
+      "sha256": "27d7bfe182ce98aca788444935a2f8de4e3ab6ecb1f4b506aa11bbf962797a25"
+    },
+    {
+      "frame": 69,
+      "sha256": "1367b6b6e78e40d10f2c44cf8c637ac95b414820a23ed6bd2b5ea4da55f0e929"
+    }
+  ],
+  "history": [
+    {
+      "id": "1ae40440-b60e-45d9-a805-214b36bebfb1",
+      "feature": "T",
+      "recorded_at": "2026-12-01T22:13:48.021Z",
+      "actor": "human_ui_declared",
+      "suggestions_seen": [],
+      "response": {
+        "T": {
+          "comparability": "yes",
+          "detail": "No frame 69, reconheço a extremidade inferior da porção candidata pelo seu formato alongado e bastante afunilado, formando uma cauda extensa e tênue. Esse formato sustenta minha leitura de uma terminação comparável à reconhecida no frame 68. A indicação refere-se ao reconhecimento visual da feição; sua posição precisa ainda deve ser delimitada.",
+          "shape_change": "yes",
+          "localizability": {
+            "68": "delimited",
+            "69": "delimited"
+          },
+          "confusion": {
+            "68": "no",
+            "69": "yes"
+          },
+          "locations": {
+            "68": {
+              "frame": 68,
+              "image_sha256": "27d7bfe182ce98aca788444935a2f8de4e3ab6ecb1f4b506aa11bbf962797a25",
+              "point": null,
+              "bounds": null,
+              "bounds_accepted": false
+            },
+            "69": {
+              "frame": 69,
+              "image_sha256": "1367b6b6e78e40d10f2c44cf8c637ac95b414820a23ed6bd2b5ea4da55f0e929",
+              "point": null,
+              "bounds": null,
+              "bounds_accepted": false
+            }
+          }
+        },
+        "R_B": {
+          "comparability": null,
+          "detail": null,
+          "shape_change": null,
+          "localizability": {
+            "68": null,
+            "69": null
+          },
+          "confusion": {
+            "68": null,
+            "69": null
+          },
+          "locations": {
+            "68": {
+              "frame": 68,
+              "image_sha256": "27d7bfe182ce98aca788444935a2f8de4e3ab6ecb1f4b506aa11bbf962797a25",
+              "point": null,
+              "bounds": null,
+              "bounds_accepted": false
+            },
+            "69": {
+              "frame": 69,
+              "image_sha256": "1367b6b6e78e40d10f2c44cf8c637ac95b414820a23ed6bd2b5ea4da55f0e929",
+              "point": null,
+              "bounds": null,
+              "bounds_accepted": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "3ea4cf4b-7688-4454-b31d-4343085e0554",
+      "feature": "T",
+      "recorded_at": "2026-12-02T02:50:48.226Z",
+      "actor": "human_ui_declared",
+      "suggestions_seen": [
+        "CHAT_T68_PROPOSTA_01",
+        "CHAT_T69_PROPOSTA_01"
+      ],
+      "response": {
+        "T": {
+          "comparability": "yes",
+          "detail": "No frame 69, reconheço a extremidade inferior da porção candidata pelo seu formato alongado e bastante afunilado, formando uma cauda extensa e tênue. Esse formato sustenta minha leitura de uma terminação comparável à reconhecida no frame 68. A indicação refere-se ao reconhecimento visual da feição; sua posição precisa ainda deve ser delimitada.",
+          "shape_change": "yes",
+          "localizability": {
+            "68": "delimited",
+            "69": "delimited"
+          },
+          "confusion": {
+            "68": "no",
+            "69": "yes"
+          },
+          "locations": {
+            "68": {
+              "frame": 68,
+              "image_sha256": "27d7bfe182ce98aca788444935a2f8de4e3ab6ecb1f4b506aa11bbf962797a25",
+              "point": null,
+              "bounds": [
+                1052,
+                696,
+                1066,
+                710
+              ],
+              "bounds_accepted": true,
+              "assistance": {
+                "origin": "AI_PROPOSAL_REVIEWED_AND_ACCEPTED_BY_USER",
+                "proposal_id": "CHAT_T68_PROPOSTA_01",
+                "original_proposal_bounds": [
+                  1052,
+                  696,
+                  1066,
+                  710
+                ],
+                "bound_convention": "inclusive native pixel-centre indices [xmin,ymin,xmax,ymax]",
+                "accepted_at": "2026-12-02T02:50:12.157Z",
+                "independence_established": false
+              }
+            },
+            "69": {
+              "frame": 69,
+              "image_sha256": "1367b6b6e78e40d10f2c44cf8c637ac95b414820a23ed6bd2b5ea4da55f0e929",
+              "point": null,
+              "bounds": null,
+              "bounds_accepted": false
+            }
+          }
+        },
+        "R_B": {
+          "comparability": null,
+          "detail": null,
+          "shape_change": null,
+          "localizability": {
+            "68": null,
+            "69": null
+          },
+          "confusion": {
+            "68": null,
+            "69": null
+          },
+          "locations": {
+            "68": {
+              "frame": 68,
+              "image_sha256": "27d7bfe182ce98aca788444935a2f8de4e3ab6ecb1f4b506aa11bbf962797a25",
+              "point": null,
+              "bounds": null,
+              "bounds_accepted": false
+            },
+            "69": {
+              "frame": 69,
+              "image_sha256": "1367b6b6e78e40d10f2c44cf8c637ac95b414820a23ed6bd2b5ea4da55f0e929",
+              "point": null,
+              "bounds": null,
+              "bounds_accepted": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "ef7471a9-9827-4c76-9bbb-34fb776698f0",
+      "feature": "T",
+      "recorded_at": "2026-12-02T02:57:55.571Z",
+      "actor": "human_ui_declared",
+      "suggestions_seen": [
+        "CHAT_T69_PROPOSTA_01"
+      ],
+      "response": {
+        "T": {
+          "comparability": "yes",
+          "detail": "No frame 69, reconheço a extremidade inferior da porção candidata pelo seu formato alongado e bastante afunilado, formando uma cauda extensa e tênue. Esse formato sustenta minha leitura de uma terminação comparável à reconhecida no frame 68. A indicação refere-se ao reconhecimento visual da feição; sua posição precisa ainda deve ser delimitada.",
+          "shape_change": "yes",
+          "localizability": {
+            "68": "delimited",
+            "69": "delimited"
+          },
+          "confusion": {
+            "68": "no",
+            "69": "yes"
+          },
+          "locations": {
+            "68": {
+              "frame": 68,
+              "image_sha256": "27d7bfe182ce98aca788444935a2f8de4e3ab6ecb1f4b506aa11bbf962797a25",
+              "point": null,
+              "bounds": [
+                1052,
+                696,
+                1066,
+                710
+              ],
+              "bounds_accepted": true,
+              "assistance": {
+                "origin": "AI_PROPOSAL_REVIEWED_AND_ACCEPTED_BY_USER",
+                "proposal_id": "CHAT_T68_PROPOSTA_01",
+                "original_proposal_bounds": [
+                  1052,
+                  696,
+                  1066,
+                  710
+                ],
+                "bound_convention": "inclusive native pixel-centre indices [xmin,ymin,xmax,ymax]",
+                "accepted_at": "2026-12-02T02:50:12.157Z",
+                "independence_established": false
+              }
+            },
+            "69": {
+              "frame": 69,
+              "image_sha256": "1367b6b6e78e40d10f2c44cf8c637ac95b414820a23ed6bd2b5ea4da55f0e929",
+              "point": null,
+              "bounds": [
+                1050,
+                689,
+                1069,
+                710
+              ],
+              "bounds_accepted": true,
+              "assistance": {
+                "origin": "AI_PROPOSAL_ADJUSTED_BY_USER",
+                "proposal_id": "CHAT_T69_PROPOSTA_01",
+                "original_proposal_bounds": [
+                  1050,
+                  699,
+                  1069,
+                  720
+                ],
+                "bound_convention": "inclusive native pixel-centre indices [xmin,ymin,xmax,ymax]",
+                "adjustment_native_xy": [
+                  0,
+                  -10
+                ],
+                "adjustment_source": "human approximate upward request;agent prepared exact display translation",
+                "human_message_sha256": "48ed0e5e8732e5e8288da3494953d75c6e66708765ab38354dcb6f6977d2a095",
+                "human_acceptance_of_adjusted_bounds": false,
+                "independence_established": false,
+                "accepted_at": "2026-12-02T02:57:51.951Z"
+              }
+            }
+          }
+        },
+        "R_B": {
+          "comparability": null,
+          "detail": null,
+          "shape_change": null,
+          "localizability": {
+            "68": null,
+            "69": null
+          },
+          "confusion": {
+            "68": null,
+            "69": null
+          },
+          "locations": {
+            "68": {
+              "frame": 68,
+              "image_sha256": "27d7bfe182ce98aca788444935a2f8de4e3ab6ecb1f4b506aa11bbf962797a25",
+              "point": null,
+              "bounds": null,
+              "bounds_accepted": false
+            },
+            "69": {
+              "frame": 69,
+              "image_sha256": "1367b6b6e78e40d10f2c44cf8c637ac95b414820a23ed6bd2b5ea4da55f0e929",
+              "point": null,
+              "bounds": null,
+              "bounds_accepted": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "2a4582e5-6a17-4e35-a7da-88a6e14a35de",
+      "feature": "T",
+      "recorded_at": "2026-12-02T03:03:16.949Z",
+      "actor": "human_ui_declared",
+      "suggestions_seen": [
+        "CHAT_T69_PROPOSTA_01"
+      ],
+      "response": {
+        "T": {
+          "comparability": "yes",
+          "detail": "No frame 69, reconheço a extremidade inferior da porção candidata pelo seu formato alongado e bastante afunilado, formando uma cauda extensa e tênue. Esse formato sustenta minha leitura de uma terminação comparável à reconhecida no frame 68. A indicação refere-se ao reconhecimento visual da feição; sua posição precisa ainda deve ser delimitada.",
+          "shape_change": "yes",
+          "localizability": {
+            "68": "delimited",
+            "69": "delimited"
+          },
+          "confusion": {
+            "68": "no",
+            "69": "yes"
+          },
+          "locations": {
+            "68": {
+              "frame": 68,
+              "image_sha256": "27d7bfe182ce98aca788444935a2f8de4e3ab6ecb1f4b506aa11bbf962797a25",
+              "point": null,
+              "bounds": [
+                1052,
+                696,
+                1066,
+                710
+              ],
+              "bounds_accepted": true,
+              "assistance": {
+                "origin": "AI_PROPOSAL_REVIEWED_AND_ACCEPTED_BY_USER",
+                "proposal_id": "CHAT_T68_PROPOSTA_01",
+                "original_proposal_bounds": [
+                  1052,
+                  696,
+                  1066,
+                  710
+                ],
+                "bound_convention": "inclusive native pixel-centre indices [xmin,ymin,xmax,ymax]",
+                "accepted_at": "2026-12-02T02:50:12.157Z",
+                "independence_established": false
+              }
+            },
+            "69": {
+              "frame": 69,
+              "image_sha256": "1367b6b6e78e40d10f2c44cf8c637ac95b414820a23ed6bd2b5ea4da55f0e929",
+              "point": null,
+              "bounds": [
+                1050,
+                685,
+                1069,
+                706
+              ],
+              "bounds_accepted": true,
+              "assistance": {
+                "origin": "AI_PROPOSAL_ADJUSTED_BY_USER",
+                "proposal_id": "CHAT_T69_PROPOSTA_01",
+                "original_proposal_bounds": [
+                  1050,
+                  699,
+                  1069,
+                  720
+                ],
+                "previous_accepted_bounds": [
+                  1050,
+                  689,
+                  1069,
+                  710
+                ],
+                "bound_convention": "inclusive native pixel-centre indices [xmin,ymin,xmax,ymax]",
+                "display_refinement_native_xy": [
+                  0,
+                  -4
+                ],
+                "total_display_translation_native_xy": [
+                  0,
+                  -14
+                ],
+                "adjustment_source": "agent technical display refinement after human approximate3–5px upward guidance",
+                "human_message_sha256": "b754d43a3d7c54a7bda2c3fdd326a2e5f3ca6175589879463f5e55fe222d8d90",
+                "pending_at_creation": true,
+                "independence_established": false,
+                "accepted_at": "2026-12-02T03:03:11.747Z"
+              }
+            }
+          }
+        },
+        "R_B": {
+          "comparability": null,
+          "detail": null,
+          "shape_change": null,
+          "localizability": {
+            "68": null,
+            "69": null
+          },
+          "confusion": {
+            "68": null,
+            "69": null
+          },
+          "locations": {
+            "68": {
+              "frame": 68,
+              "image_sha256": "27d7bfe182ce98aca788444935a2f8de4e3ab6ecb1f4b506aa11bbf962797a25",
+              "point": null,
+              "bounds": null,
+              "bounds_accepted": false
+            },
+            "69": {
+              "frame": 69,
+              "image_sha256": "1367b6b6e78e40d10f2c44cf8c637ac95b414820a23ed6bd2b5ea4da55f0e929",
+              "point": null,
+              "bounds": null,
+              "bounds_accepted": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "e3069d16-a26d-4355-8011-c459feb3260f",
+      "feature": "R_B",
+      "recorded_at": "2026-12-02T12:13:54.096Z",
+      "actor": "human_ui_declared",
+      "suggestions_seen": [
+        "CHAT_RB68_GUIDE_REUSE_01",
+        "CHAT_RB69_GUIDE_REUSE_01"
+      ],
+      "response": {
+        "T": {
+          "comparability": "yes",
+          "detail": "No frame 69, reconheço a extremidade inferior da porção candidata pelo seu formato alongado e bastante afunilado, formando uma cauda extensa e tênue. Esse formato sustenta minha leitura de uma terminação comparável à reconhecida no frame 68. A indicação refere-se ao reconhecimento visual da feição; sua posição precisa ainda deve ser delimitada.",
+          "shape_change": "yes",
+          "localizability": {
+            "68": "delimited",
+            "69": "delimited"
+          },
+          "confusion": {
+            "68": "no",
+            "69": "yes"
+          },
+          "locations": {
+            "68": {
+              "frame": 68,
+              "image_sha256": "27d7bfe182ce98aca788444935a2f8de4e3ab6ecb1f4b506aa11bbf962797a25",
+              "point": null,
+              "bounds": [
+                1052,
+                696,
+                1066,
+                710
+              ],
+              "bounds_accepted": true,
+              "assistance": {
+                "origin": "AI_PROPOSAL_REVIEWED_AND_ACCEPTED_BY_USER",
+                "proposal_id": "CHAT_T68_PROPOSTA_01",
+                "original_proposal_bounds": [
+                  1052,
+                  696,
+                  1066,
+                  710
+                ],
+                "bound_convention": "inclusive native pixel-centre indices [xmin,ymin,xmax,ymax]",
+                "accepted_at": "2026-12-02T02:50:12.157Z",
+                "independence_established": false
+              }
+            },
+            "69": {
+              "frame": 69,
+              "image_sha256": "1367b6b6e78e40d10f2c44cf8c637ac95b414820a23ed6bd2b5ea4da55f0e929",
+              "point": null,
+              "bounds": [
+                1050,
+                685,
+                1069,
+                706
+              ],
+              "bounds_accepted": true,
+              "assistance": {
+                "origin": "AI_PROPOSAL_ADJUSTED_BY_USER",
+                "proposal_id": "CHAT_T69_PROPOSTA_01",
+                "original_proposal_bounds": [
+                  1050,
+                  699,
+                  1069,
+                  720
+                ],
+                "previous_accepted_bounds": [
+                  1050,
+                  689,
+                  1069,
+                  710
+                ],
+                "bound_convention": "inclusive native pixel-centre indices [xmin,ymin,xmax,ymax]",
+                "display_refinement_native_xy": [
+                  0,
+                  -4
+                ],
+                "total_display_translation_native_xy": [
+                  0,
+                  -14
+                ],
+                "adjustment_source": "agent technical display refinement after human approximate3–5px upward guidance",
+                "human_message_sha256": "b754d43a3d7c54a7bda2c3fdd326a2e5f3ca6175589879463f5e55fe222d8d90",
+                "pending_at_creation": true,
+                "independence_established": false,
+                "accepted_at": "2026-12-02T03:03:11.747Z"
+              }
+            }
+          }
+        },
+        "R_B": {
+          "comparability": "yes",
+          "detail": "Na região delimitada, reconheço uma mancha de pixels mais claros sobre o tronco, junto à raiz aparente do braço B. No frame 68, essa mancha apresenta um contorno arredondado, semelhante a um pequeno morro. No frame 69, reconheço uma feição comparável pela localização e pelo contraste com a vizinhança, mas ela aparenta ocupar uma extensão maior na imagem, com alteração do contorno. Essa combinação de localização, brilho relativo e configuração sustenta minha associação visual entre os dois frames, embora a forma não permaneça exatamente igual. Minha hipótese é que o aumento aparente esteja relacionado ao crescimento durante a solidificação; essa interpretação não constitui uma confirmação da causa física.",
+          "shape_change": "yes",
+          "localizability": {
+            "68": "delimited",
+            "69": "delimited"
+          },
+          "confusion": {
+            "68": "no",
+            "69": "no"
+          },
+          "locations": {
+            "68": {
+              "frame": 68,
+              "image_sha256": "27d7bfe182ce98aca788444935a2f8de4e3ab6ecb1f4b506aa11bbf962797a25",
+              "point": null,
+              "bounds": [
+                1005,
+                807,
+                1022,
+                825
+              ],
+              "bounds_accepted": true,
+              "assistance": {
+                "origin": "AI_GUIDE_REVIEWED_AND_ACCEPTED_AS_LOCATION_BOUNDS",
+                "proposal_id": "CHAT_RB68_GUIDE_REUSE_01",
+                "original_candidate_bounds": [
+                  1005,
+                  807,
+                  1022,
+                  825
+                ],
+                "bound_convention": "inclusive native pixel-centre indices [xmin,ymin,xmax,ymax]",
+                "accepted_at": "2026-12-02T12:13:47.902Z",
+                "independence_established": false
+              }
+            },
+            "69": {
+              "frame": 69,
+              "image_sha256": "1367b6b6e78e40d10f2c44cf8c637ac95b414820a23ed6bd2b5ea4da55f0e929",
+              "point": null,
+              "bounds": [
+                1003,
+                805,
+                1023,
+                828
+              ],
+              "bounds_accepted": true,
+              "assistance": {
+                "origin": "AI_GUIDE_REVIEWED_AND_ACCEPTED_AS_LOCATION_BOUNDS",
+                "proposal_id": "CHAT_RB69_GUIDE_REUSE_01",
+                "original_candidate_bounds": [
+                  1003,
+                  805,
+                  1023,
+                  828
+                ],
+                "bound_convention": "inclusive native pixel-centre indices [xmin,ymin,xmax,ymax]",
+                "accepted_at": "2026-12-02T12:13:49.367Z",
+                "independence_established": false
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "draft": {
+    "T": {
+      "comparability": "yes",
+      "detail": "No frame 69, reconheço a extremidade inferior da porção candidata pelo seu formato alongado e bastante afunilado, formando uma cauda extensa e tênue. Esse formato sustenta minha leitura de uma terminação comparável à reconhecida no frame 68. A indicação refere-se ao reconhecimento visual da feição; sua posição precisa ainda deve ser delimitada.",
+      "shape_change": "yes",
+      "localizability": {
+        "68": "delimited",
+        "69": "delimited"
+      },
+      "confusion": {
+        "68": "no",
+        "69": "yes"
+      },
+      "locations": {
+        "68": {
+          "frame": 68,
+          "image_sha256": "27d7bfe182ce98aca788444935a2f8de4e3ab6ecb1f4b506aa11bbf962797a25",
+          "point": null,
+          "bounds": [
+            1052,
+            696,
+            1066,
+            710
+          ],
+          "bounds_accepted": true,
+          "assistance": {
+            "origin": "AI_PROPOSAL_REVIEWED_AND_ACCEPTED_BY_USER",
+            "proposal_id": "CHAT_T68_PROPOSTA_01",
+            "original_proposal_bounds": [
+              1052,
+              696,
+              1066,
+              710
+            ],
+            "bound_convention": "inclusive native pixel-centre indices [xmin,ymin,xmax,ymax]",
+            "accepted_at": "2026-12-02T02:50:12.157Z",
+            "independence_established": false
+          }
+        },
+        "69": {
+          "frame": 69,
+          "image_sha256": "1367b6b6e78e40d10f2c44cf8c637ac95b414820a23ed6bd2b5ea4da55f0e929",
+          "point": null,
+          "bounds": [
+            1050,
+            685,
+            1069,
+            706
+          ],
+          "bounds_accepted": true,
+          "assistance": {
+            "origin": "AI_PROPOSAL_ADJUSTED_BY_USER",
+            "proposal_id": "CHAT_T69_PROPOSTA_01",
+            "original_proposal_bounds": [
+              1050,
+              699,
+              1069,
+              720
+            ],
+            "previous_accepted_bounds": [
+              1050,
+              689,
+              1069,
+              710
+            ],
+            "bound_convention": "inclusive native pixel-centre indices [xmin,ymin,xmax,ymax]",
+            "display_refinement_native_xy": [
+              0,
+              -4
+            ],
+            "total_display_translation_native_xy": [
+              0,
+              -14
+            ],
+            "adjustment_source": "agent technical display refinement after human approximate3–5px upward guidance",
+            "human_message_sha256": "b754d43a3d7c54a7bda2c3fdd326a2e5f3ca6175589879463f5e55fe222d8d90",
+            "pending_at_creation": true,
+            "independence_established": false,
+            "accepted_at": "2026-12-02T03:03:11.747Z"
+          }
+        }
+      }
+    },
+    "R_B": {
+      "comparability": "yes",
+      "detail": "Na região delimitada, reconheço uma mancha de pixels mais claros sobre o tronco, junto à raiz aparente do braço B. No frame 68, essa mancha apresenta um contorno arredondado, semelhante a um pequeno morro. No frame 69, reconheço uma feição comparável pela localização e pelo contraste com a vizinhança, mas ela aparenta ocupar uma extensão maior na imagem, com alteração do contorno. Essa combinação de localização, brilho relativo e configuração sustenta minha associação visual entre os dois frames, embora a forma não permaneça exatamente igual. Minha hipótese é que o aumento aparente esteja relacionado ao crescimento durante a solidificação; essa interpretação não constitui uma confirmação da causa física.",
+      "shape_change": "yes",
+      "localizability": {
+        "68": "delimited",
+        "69": "delimited"
+      },
+      "confusion": {
+        "68": "no",
+        "69": "no"
+      },
+      "locations": {
+        "68": {
+          "frame": 68,
+          "image_sha256": "27d7bfe182ce98aca788444935a2f8de4e3ab6ecb1f4b506aa11bbf962797a25",
+          "point": null,
+          "bounds": [
+            1005,
+            807,
+            1022,
+            825
+          ],
+          "bounds_accepted": true,
+          "assistance": {
+            "origin": "AI_GUIDE_REVIEWED_AND_ACCEPTED_AS_LOCATION_BOUNDS",
+            "proposal_id": "CHAT_RB68_GUIDE_REUSE_01",
+            "original_candidate_bounds": [
+              1005,
+              807,
+              1022,
+              825
+            ],
+            "bound_convention": "inclusive native pixel-centre indices [xmin,ymin,xmax,ymax]",
+            "accepted_at": "2026-12-02T12:13:47.902Z",
+            "independence_established": false
+          }
+        },
+        "69": {
+          "frame": 69,
+          "image_sha256": "1367b6b6e78e40d10f2c44cf8c637ac95b414820a23ed6bd2b5ea4da55f0e929",
+          "point": null,
+          "bounds": [
+            1003,
+            805,
+            1023,
+            828
+          ],
+          "bounds_accepted": true,
+          "assistance": {
+            "origin": "AI_GUIDE_REVIEWED_AND_ACCEPTED_AS_LOCATION_BOUNDS",
+            "proposal_id": "CHAT_RB69_GUIDE_REUSE_01",
+            "original_candidate_bounds": [
+              1003,
+              805,
+              1023,
+              828
+            ],
+            "bound_convention": "inclusive native pixel-centre indices [xmin,ymin,xmax,ymax]",
+            "accepted_at": "2026-12-02T12:13:49.367Z",
+            "independence_established": false
+          }
+        }
+      }
+    }
+  },
+  "scientific_measurements": null,
+  "assistance_provenance": {
+    "schema": "study5.ai.localization.proposals.v1",
+    "status": "PROPOSTAS_IA_PENDENTES_NAO_SAO_LIMITES_HUMANOS",
+    "source_human_export_sha256": "e5df19c916c9229fcc91af671e0b824196231a151d6d2b3a27f25f4894416e68",
+    "origin": "IA deste chat; inspeção visual dos originais após exposição ao histórico e às guias anteriores",
+    "bound_convention": "inclusive native pixel-centre indices [xmin,ymin,xmax,ymax]",
+    "method": "Estimativas visuais amplas para iniciar conferência; não calibradas, não baseadas em fluxo ou nova segmentação.",
+    "limitations": "A ponta é tênue. No69 a IA não resolve uma terminação unívoca. A região candidata não demonstra que a ponta esteja contida; requer conferência humana e pode ser rejeitada.",
+    "new_scientific_measurements": null,
+    "items": [
+      {
+        "id": "CHAT_T68_PROPOSTA_01",
+        "frame": 68,
+        "bounds": [
+          1052,
+          696,
+          1066,
+          710
+        ],
+        "confirmed": false
+      },
+      {
+        "id": "CHAT_T69_PROPOSTA_01",
+        "frame": 69,
+        "bounds": [
+          1050,
+          699,
+          1069,
+          720
+        ],
+        "confirmed": false
+      }
+    ]
+  },
+  "assistance_context": {
+    "edition_id": "STUDY5_T69_GUIDE_REFINEMENT_20261202_000034",
+    "source_package_sha256": "07bac1aaa414e8b831142fa3957b26f155a1eddaa4d3bf34a318a926c545e549",
+    "source_human_export_sha256": "e5df19c916c9229fcc91af671e0b824196231a151d6d2b3a27f25f4894416e68",
+    "official_instrument": "C01_REVISAO_68_69_20261201_183921",
+    "official_receipt": "C01_RECEBIMENTO_REVISAO_68_69_20261201_192014",
+    "storage_key": "C01_REVISAO_68_69_20261201_183921:T69-refinement-up4-20261202-000034",
+    "source_assisted_export_sha256": "3d6cc98d7638a690aaea0f4dfa051debd173990bdeb4649dfd58efa910ff84e1"
+  },
+  "assistance_state": {
+    "candidates": {
+      "68": null,
+      "69": null
+    },
+    "events": [
+      {
+        "type": "LIMITS_EXPLICITLY_ACCEPTED",
+        "frame": 69,
+        "bounds": [
+          1050,
+          685,
+          1069,
+          706
+        ],
+        "origin": "AI_PROPOSAL_ADJUSTED_BY_USER",
+        "proposal_id": "CHAT_T69_PROPOSTA_01",
+        "at": "2026-12-02T03:03:11.748Z"
+      }
+    ]
+  },
+  "rb_assistance": {
+    "edition": "C01_RB_ASSISTENCIA_CHAT_20261202_V1",
+    "source_human_sha256": "5739195f98d503447f7293daec6ea8eefa695e33318308a1f8e4257e5a236c82",
+    "proposals": {
+      "schema": "study5.rb.pending.proposals.v1",
+      "source_human_export_sha256": "5739195f98d503447f7293daec6ea8eefa695e33318308a1f8e4257e5a236c82",
+      "status": "PENDING_EXPLICIT_HUMAN_REVIEW",
+      "bound_convention": "inclusive native pixel-centre indices [xmin,ymin,xmax,ymax]",
+      "method": "Reuse of historical search windows as unapproved starting candidates; no image matching or optical-flow consultation.",
+      "warning": "Search windows do not establish uncertainty bounds. Human review must decide whether each candidate contains the plausible positions of the SAME local feature; otherwise redraw or abstain.",
+      "blind": false,
+      "calibrated": false,
+      "human_answers_prefilled": false,
+      "items": [
+        {
+          "id": "CHAT_RB68_GUIDE_REUSE_01",
+          "frame": 68,
+          "candidate_bounds": [
+            1005,
+            807,
+            1022,
+            825
+          ],
+          "historical_guide_box_halfopen": [
+            1005,
+            807,
+            1023,
+            826
+          ],
+          "historical_guide_id": "RB68_HISTORICA",
+          "historical_origin": "IA com ajuste histórico+6x, guia aproximada aceita",
+          "historical_status": "approximate_human_location_preserved",
+          "bounds_accepted": false,
+          "conversion": "Same pixel-cell coverage only: [x0,y0,x1,y1) -> [x0,y0,x1-1,y1-1]. This conversion conveys no human acceptance.",
+          "limitation": "IA does not identify a unique material junction or an exact stable point in this low-contrast patch."
+        },
+        {
+          "id": "CHAT_RB69_GUIDE_REUSE_01",
+          "frame": 69,
+          "candidate_bounds": [
+            1003,
+            805,
+            1023,
+            828
+          ],
+          "historical_guide_box_halfopen": [
+            1003,
+            805,
+            1024,
+            829
+          ],
+          "historical_guide_id": "RB69_IA_01",
+          "historical_origin": "IA;inspeção original da região de ramificação junto ao tronco",
+          "historical_status": "pending_human_review",
+          "bounds_accepted": false,
+          "conversion": "Same pixel-cell coverage only: [x0,y0,x1,y1) -> [x0,y0,x1-1,y1-1]. This conversion conveys no human acceptance.",
+          "limitation": "IA does not identify a unique material junction or an exact stable point in this low-contrast patch."
+        }
+      ]
+    },
+    "source": "IA; guias históricas reapresentadas para revisão humana explícita",
+    "new_scientific_measurements": null
+  },
+  "rb_state": {
+    "candidates": {
+      "68": null,
+      "69": null
+    },
+    "events": [
+      {
+        "type": "IA_PROPOSAL_DISPLAYED",
+        "at": "2026-12-02T11:53:36.291Z",
+        "frame": 68,
+        "proposal_id": "CHAT_RB68_GUIDE_REUSE_01"
+      },
+      {
+        "type": "IA_PROPOSAL_DISPLAYED",
+        "at": "2026-12-02T11:54:06.384Z",
+        "frame": 69,
+        "proposal_id": "CHAT_RB69_GUIDE_REUSE_01"
+      },
+      {
+        "type": "IA_PROPOSAL_DISPLAYED",
+        "at": "2026-12-02T11:54:30.374Z",
+        "frame": 69,
+        "proposal_id": "CHAT_RB69_GUIDE_REUSE_01"
+      },
+      {
+        "type": "LIMITS_EXPLICITLY_ACCEPTED",
+        "at": "2026-12-02T12:13:47.903Z",
+        "frame": 68,
+        "bounds": [
+          1005,
+          807,
+          1022,
+          825
+        ],
+        "origin": "AI_GUIDE_REUSED_PENDING_REVIEW"
+      },
+      {
+        "type": "LIMITS_EXPLICITLY_ACCEPTED",
+        "at": "2026-12-02T12:13:49.367Z",
+        "frame": 69,
+        "bounds": [
+          1003,
+          805,
+          1023,
+          828
+        ],
+        "origin": "AI_GUIDE_REUSED_PENDING_REVIEW"
+      }
+    ],
+    "seen": [
+      "CHAT_RB68_GUIDE_REUSE_01",
+      "CHAT_RB69_GUIDE_REUSE_01"
+    ]
+  }
+}

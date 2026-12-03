@@ -1,0 +1,137 @@
+{
+  "model": "B1 historica congelada",
+  "parent_sha256": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b",
+  "forwards": 3,
+  "optimizer_updates": 0,
+  "seconds": 0.5233197540001129,
+  "rows": [
+    {
+      "frame": 65,
+      "source": "ESM1",
+      "seconds": 0.14851796099901549,
+      "context": [
+        816,
+        457,
+        1304,
+        945
+      ],
+      "positive": [
+        [
+          1058,
+          700
+        ]
+      ],
+      "negative": [],
+      "input_hash": "ccb54981dc9568d260e8857ec97b0c2974cbffceaabb0a881642c4a372e2009a",
+      "raw_area": 9191,
+      "selected_area": 6901,
+      "component_touches_edge": false,
+      "component_invalid_overlap": false
+    },
+    {
+      "frame": 68,
+      "source": "ESM1",
+      "seconds": 0.1194297070014727,
+      "context": [
+        816,
+        457,
+        1304,
+        945
+      ],
+      "positive": [
+        [
+          1058,
+          700
+        ]
+      ],
+      "negative": [],
+      "input_hash": "52bc1328abce4b824d01397b613bad5155bf4f47d635cef44b33f61a052cfdbb",
+      "raw_area": 9271,
+      "selected_area": 6892,
+      "component_touches_edge": false,
+      "component_invalid_overlap": false
+    },
+    {
+      "frame": 70,
+      "source": "ESM1",
+      "seconds": 0.12343503800002509,
+      "context": [
+        816,
+        457,
+        1304,
+        945
+      ],
+      "positive": [
+        [
+          1058,
+          700
+        ]
+      ],
+      "negative": [],
+      "input_hash": "ae4e6db1723cfce7acf694fda2a7dea208c206241918a5b4a0d5b520ed565fb3",
+      "raw_area": 9244,
+      "selected_area": 6923,
+      "component_touches_edge": false,
+      "component_invalid_overlap": false
+    }
+  ],
+  "activation_shapes": {
+    "enc.0": [
+      1,
+      16,
+      488,
+      488
+    ],
+    "enc.1": [
+      1,
+      32,
+      244,
+      244
+    ],
+    "enc.2": [
+      1,
+      64,
+      122,
+      122
+    ],
+    "enc.3": [
+      1,
+      128,
+      61,
+      61
+    ],
+    "dec.0": [
+      1,
+      64,
+      122,
+      122
+    ],
+    "dec.1": [
+      1,
+      32,
+      244,
+      244
+    ],
+    "dec.2": [
+      1,
+      16,
+      488,
+      488
+    ],
+    "head.0": [
+      1,
+      1,
+      488,
+      488
+    ]
+  },
+  "config_sha256": "04ed7bce13844de383b044d84f72ebfcc6eecef8203177a21fe25e8736d7985a",
+  "artifacts": {
+    "resultados/B1_C01_65.npz": "cf298d90250fadc85f3021bc7b29407296324e261f640c23dace55ae8a7eccc9",
+    "resultados/B1_C01_68.npz": "bbfdbbd19156dd34ea0174367abde2e5696f5aee22ef6e51bb991b46a0de176b",
+    "resultados/B1_C01_70.npz": "39aebe1771ba0bd1e73f1632f06dba02d24c718d8540938aa947377549e4ba35"
+  },
+  "peak_process_rss_MiB": 578.99609375,
+  "scientific_code_ast_sha256": "d09cf4d5bc31d408eab682aaf7cd2504b8daf1948b2c0e11a7b7f55ad8d611fd",
+  "scientific_code_binding_provenance": "Derived after run by AST comparison against registros/aula_EXECUTADA_ORIGINAL.py; original and final scientific functions identical. Not claimed as original runtime telemetry."
+}

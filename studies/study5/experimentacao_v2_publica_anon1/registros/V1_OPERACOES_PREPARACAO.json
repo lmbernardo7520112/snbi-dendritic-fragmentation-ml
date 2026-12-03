@@ -1,0 +1,25 @@
+{
+  "scope": "this notebook preparation, separate from scientific history and each replay session",
+  "checkpoint_safe_loads": 2,
+  "checkpoint_strict_architecture_loads": 2,
+  "checkpoint_copies_saved": 1,
+  "tensors_compared": 64,
+  "neural_forwards": 0,
+  "backwards": 0,
+  "optimizer_updates": 0,
+  "new_flow_fields": 0,
+  "new_ECC": 0,
+  "new_inferences": 0,
+  "new_training": 0,
+  "new_scientific_segmentation": 0,
+  "transport_calculations": 0,
+  "CVAT_writes": 0,
+  "allowed_non_neural_operations": [
+    "historical-array metric recount",
+    "reference-version union verification",
+    "signed intensity differences and native crops",
+    "existing-flow diagnostics and synthetic-control EPE recount",
+    "published interval arithmetic replay",
+    "figures, fresh-kernel execution and portable validation"
+  ]
+}

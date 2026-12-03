@@ -1,0 +1,50 @@
+{
+  "scientific_scope": "STUDY5_FCS_LOCAL_1",
+  "updates": 20,
+  "final_selection": "FIXED_UPDATE_20",
+  "budget": {
+    "candidates": 4,
+    "training_forwards": 1040,
+    "optimizer_updates": 80,
+    "reserve_forwards": 16,
+    "total_new_forwards": 1056
+  },
+  "parent_checkpoints": {
+    "B1": {
+      "path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/best.pt",
+      "sha256": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b"
+    },
+    "B2": {
+      "path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/best.pt",
+      "sha256": "0297bde9b885de5cc55df0d88d24993aa4c15a00b0e00816b987043da0bc2258"
+    }
+  },
+  "frozen_metrics_path": "CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/FECHAMENTO_E_PREPARACAO_ENSAIO_20261111_091204/tabelas/COMPARACAO_POR_FRAME.json",
+  "roles": "MANIFESTO_PAPEIS_ENSAIO.json",
+  "grid": "GRADE_UPDATES_PLANEJADA.json",
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "scheduler": null,
+    "gradient_clipping": null,
+    "reset_all_states_in_both_candidates": true,
+    "why_reset": "best.pt n\u00e3o fornece estado de otimizador contempor\u00e2neo selecionado; n\u00e3o combinar pesosbest com otimizadorlast"
+  },
+  "retry": "NONE_REQUIRES_NEW_REVIEW_AND_AUTHORIZATION",
+  "threshold_logit": 0,
+  "selection_connectivity": 8,
+  "raw_primary": true,
+  "selected_mandatory": true,
+  "automatic_integration": false,
+  "training_authorized": false,
+  "parent_fingerprints": {
+    "B1": "ab0b377f86daf403548b1704a29a2917e7369556d65b6b281d78f9d4f9b32383",
+    "B2": "628e706d6c49189c404aff3e5a99956e0923304ab780b703e0e0675692d86c9d"
+  }
+}

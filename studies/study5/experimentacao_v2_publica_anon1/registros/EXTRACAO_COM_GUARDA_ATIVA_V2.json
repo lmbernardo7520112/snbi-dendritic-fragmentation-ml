@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "method": "ZIP extraction by stdlib subprocess with replay guard active in parent; extracted checkpoint SHA verified by stdlib child",
+  "temporary_directory": "/tmp/study5_guard_zip_v2_6mjo6gcj",
+  "optional_zip_sha256": "54bdafe714ee5f06d2ead01455a2e0f8e6cfea8a04fac8106365e99de4d6c7a4",
+  "checkpoint_sha256": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b",
+  "PyTorch_imported": false,
+  "checkpoint_deserializations": 0,
+  "neural_forwards": 0,
+  "remote_Colab_verified": false
+}

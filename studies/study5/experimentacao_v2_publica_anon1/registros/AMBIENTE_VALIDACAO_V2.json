@@ -1,0 +1,10 @@
+{
+  "method": "new venv;read-only existing distributions via .pth;new Jupyter kernel",
+  "distribution_paths": [
+    "local-anon://p-7548d80af0a85a0566743659",
+    "local-anon://p-334273c3552fdeac3c025382",
+    "local-anon://p-569c3fc567b2742835a28c78"
+  ],
+  "clean_installation": false,
+  "remote_Colab_verified": false
+}

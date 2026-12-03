@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "phase": "PREPARACAO_V2_IO_OPCIONAL",
+  "utc": "2026-12-02T18:59:26.651341+00:00",
+  "observed": {
+    "restricted_cpu_loads": 2,
+    "strict_architecture_loads": 2,
+    "checkpoint_saves": 1,
+    "neural_forward_attempts": 0,
+    "backward_attempts": 0,
+    "optimizer_construction_attempts": 0
+  },
+  "checkpoint_load_paths": [
+    "/tmp/study5_214_pesos_v2_extraido_008_a3f_/pesos_opcionais/B1_historica.pt",
+    "local-anon://p-2eaaf984bed9a0510441dc5e"
+  ],
+  "verifier_sha256": "04fa78d6b12f9a5d19d2cc7aa6839c0bb26a766cdea65d29b76b2de94ee83ff6",
+  "executable": "local-anon://p-73e17cf5821b82396fb02388",
+  "neural_forwards": 0,
+  "backwards": 0,
+  "optimizer_steps": 0,
+  "limitation": "Only state_dict I/O was tested; no output equivalence or notebook execution claim."
+}

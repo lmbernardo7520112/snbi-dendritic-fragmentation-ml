@@ -1,0 +1,13 @@
+{
+  "mode": "Python3 stdlib; auditoria de registros e código textual, sem importar torch",
+  "recipes": 9,
+  "fields_with_provenance": 264,
+  "original_files_unchanged_and_portable_copies_equal": 28,
+  "csv_rows_match_json": true,
+  "missing_values_have_search_scope": true,
+  "fcs_unit_weight_pairs_per_candidate_verified": 260,
+  "checkpoint_loads": 0,
+  "forwards": 0,
+  "backwards": 0,
+  "optimizer_steps": 0
+}

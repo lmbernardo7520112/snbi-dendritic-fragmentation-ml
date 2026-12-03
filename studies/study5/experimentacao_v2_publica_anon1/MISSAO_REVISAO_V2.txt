@@ -1,0 +1,545 @@
+MISSÃO — REVISÃO DIDÁTICA E TÉCNICA DO NOTEBOOK STUDY5 / TRILHA 3 / 2.1.4
+
+Atue no repositório oficial:
+
+local-anon://p-68b1a5d5a489187da9357c54
+
+Produza uma versão v2 do notebook:
+Study5_Experimentacao_Trilha3_2_1_4_v1.ipynb
+
+Localize a entrega oficial e seu pacote pelos nomes e manifestos existentes. Não presuma que uma cópia em Downloads seja a versão oficial. Confirme a correspondência entre notebook, pacote, código auxiliar, configurações e resultados.
+
+A missão é melhorar a entrega existente, preservando sua trajetória científica e seus resultados. Não reconstruir o estudo nem substituir o notebook por uma apresentação genérica de segmentação.
+
+A entrega primordial será um notebook didático, com saídas incorporadas, acompanhado de pacote portátil e evidências de validação.
+
+────────────────────────────────────────────────────────────
+1. OBJETIVO E REQUISITO CURRICULAR
+────────────────────────────────────────────────────────────
+
+O notebook deve demonstrar, com alcances explicitamente identificados:
+
+“Pipeline: carregamento e tratamento de dados, divisão do dataset, carregamento de modelo pré-treinado ou de modelo não inicializado. Treinamento, validação e teste com métricas relevantes. Salvaguarda e carregamento de modelos. Comparativo entre modelos. Análise e organização dos resultados. Definição da função de perda e das métricas pertinentes.”
+
+A apresentação deve permitir que Leonardo explique:
+
+- quais dados entram em cada experimento;
+- como os modelos foram treinados;
+- qual erro foi minimizado;
+- como as métricas foram calculadas;
+- o que melhorou e o que piorou;
+- quais resultados são históricos e quais operações ocorrem ao abrir a v2;
+- quais conclusões científicas são sustentadas;
+- quais requisitos permanecem atendidos apenas com limitações.
+
+Não atribua nota institucional nem declare atendimento integral automático.
+
+A ausência de transporte demonstrado não invalida uma entrega sobre experimentação em segmentação. Entretanto, segmentação, correspondência, desprendimento, taxa de eventos e transporte devem continuar sendo questões distintas.
+
+────────────────────────────────────────────────────────────
+2. ESCOPO AUTORIZADO E PRESERVAÇÃO
+────────────────────────────────────────────────────────────
+
+Esta missão abrange:
+
+- leitura e auditoria dos insumos existentes;
+- criação aditiva da v2;
+- recontagem de métricas sobre produtos preservados;
+- melhoria de textos, tabelas, figuras e explicações;
+- organização do pacote portátil;
+- preparação do pacote opcional de pesos;
+- verificação delimitada de salvamento e recarga segura;
+- testes e execução do notebook em ambiente isolado.
+
+Não executar:
+
+- treinamento ou fine-tuning científico novo;
+- novas inferências ou campos de fluxo;
+- alterações em limiares, prompts ou receitas históricas;
+- novas anotações ou aceites humanos;
+- escrita no CVAT;
+- promoção de checkpoint;
+- cálculo novo de transporte;
+- reabertura de T67, T68/T69 ou R_B.
+
+Preservar integralmente:
+
+- notebook e ZIP v1;
+- pesos e resultados históricos;
+- referências C01 V1 e V2;
+- V2 com 1.297 positivos;
+- decisões humanas e suas versões;
+- resultado C histórico;
+- conclusões intervalares já publicadas;
+- desconhecidos e validade editorial.
+
+O estado DEPENDENCIA_EXPERIMENTAL_EXPLICITA permanece proporcional às dependências científicas existentes. Não utilizá-lo para bloquear trabalho editorial ou analítico já autorizado.
+
+Não solicitar confirmação para tarefas reversíveis necessárias a esta revisão. Se faltar um insumo essencial, concluir as partes independentes e identificar exatamente o arquivo faltante e seu impacto.
+
+────────────────────────────────────────────────────────────
+3. MÉTODO DE DESENVOLVIMENTO E GOVERNANÇA
+────────────────────────────────────────────────────────────
+
+Aplicar Domain Driven Development e Specification Driven Development de forma proporcional:
+
+1. Identificar os conceitos do domínio:
+   experimento, modelo, produto, referência, suporte conhecido,
+   validade, papel dos dados, checkpoint, execução e métrica.
+
+2. Especificar critérios de aceitação antes de editar.
+
+3. Separar:
+   - funções de cálculo;
+   - leitura e validação de artefatos;
+   - apresentação didática;
+   - operação opcional de checkpoint.
+
+4. Manter uma implementação canônica das métricas.
+   Evitar fórmulas divergentes entre notebook e auxiliares.
+
+5. Acrescentar testes relevantes para os novos contratos.
+   Não inflar a suíte com testes que apenas reproduzam a implementação.
+
+6. Fazer revisão adversarial final sobre:
+   denominadores, exposição dos dados, agregações, diferenças entre
+   experimentos e alegações de atendimento curricular.
+
+Verificar o Git existente. Se estiver funcional, usar branch de revisão e commits profissionais, pequenos e coerentes. Se os metadados continuarem indisponíveis, documentar o impedimento e entregar inventário e hashes. Não inicializar, reconstruir ou simular histórico Git.
+
+────────────────────────────────────────────────────────────
+4. MELHORIA 1 — RECEITA EXPERIMENTAL CONSOLIDADA
+────────────────────────────────────────────────────────────
+
+Criar uma seção que reúna as receitas efetivamente executadas:
+
+- B1 nominal;
+- B2 nominal;
+- F/C/S;
+- fine-tuning didático de dez atualizações.
+
+Derivar os valores de configurações, código e recibos reais.
+Não completar lacunas por memória, convenção ou suposição.
+
+Incluir:
+
+- arquitetura e canais;
+- origem dos pesos e inicialização;
+- otimizador;
+- taxa de aprendizagem;
+- weight decay e demais parâmetros relevantes;
+- batch físico e eventual acumulação de gradientes;
+- épocas, atualizações e forwards;
+- congelamento de parâmetros;
+- composição e ponderação dos exemplos;
+- seleção de checkpoint;
+- regra de parada;
+- seed e determinismo, quando registrados;
+- dados de treino, seleção e avaliação;
+- exposição prévia e limitações.
+
+Não confundir época com atualização nem misturar contadores de campanhas diferentes.
+
+Apresentar uma tabela-resumo legível, preferencialmente com parâmetros nas linhas e experimentos nas colunas. Detalhes extensos devem ir para fichas complementares e CSV/JSON.
+
+Não criar uma tabela que exija rolagem horizontal prolongada.
+
+Cada valor deve ter proveniência verificável. Quando algo não estiver documentado, escrever “não localizado nos registros consultados” e indicar o alcance da busca.
+
+────────────────────────────────────────────────────────────
+5. MELHORIA 2 — PERDA EXPLICADA E CALCULADA
+────────────────────────────────────────────────────────────
+
+Preservar e melhorar a seção correspondente às células 18–19 da v1.
+
+Explicar a perda realmente utilizada:
+
+L = BCE média por classe presente + (1 − Dice suave)
+
+Mostrar:
+
+- o código literal da função histórica;
+- a fórmula correspondente;
+- o significado de logits, sigmoid e probabilidades;
+- as classes pertence/não pertence;
+- por que unknown não é uma classe negativa;
+- a exclusão dos pixels inválidos;
+- como a ponderação entre exemplos difere da ponderação entre pixels.
+
+Manter o exemplo sintético explicitamente identificado como sintético.
+
+Corrigir a tabela atual:
+a perda total não pode estar sob uma coluna intitulada
+“contribuição BCE”.
+
+Exibir separadamente:
+
+- BCE positiva;
+- BCE negativa;
+- BCE média;
+- Dice suave;
+- 1 − Dice suave;
+- perda total.
+
+No exemplo existente, os valores aproximados são:
+BCE média = 0,223144;
+Dice suave = 0,800000;
+perda total = 0,423143.
+
+Recalculá-los, não inseri-los apenas como texto fixo.
+
+Esclarecer que:
+- perda não é acurácia;
+- Dice suave da perda não equivale automaticamente ao Dice binário;
+- diminuir a perda de treino não garante generalização;
+- softmax não é, isoladamente, uma função de perda.
+
+────────────────────────────────────────────────────────────
+6. MELHORIA 3 — MÉTRICAS COM CONTAGENS REAIS
+────────────────────────────────────────────────────────────
+
+Criar uma demonstração completa:
+
+máscara + referência + validade
+→ TP, FP, FN e TN
+→ fórmula
+→ substituição numérica
+→ resultado
+→ interpretação.
+
+Definir os quatro tipos de contagem em linguagem acessível.
+
+Usar as contagens reais do benchmark nominal retrospectivo,
+recalculadas a partir dos arrays.
+
+Valores encontrados na auditoria anterior, apenas como referências
+de reconciliação:
+
+B1:
+TP = 2745
+FP = 3094
+FN = 2012
+TN = 32185
+
+B2:
+TP = 2678
+FP = 1335
+FN = 2079
+TN = 33944
+
+Exemplo esperado:
+
+IoU_B1 = 2745 / (2745 + 3094 + 2012)
+        ≈ 0,349637
+
+Se os valores recontados divergirem, investigar fontes, versões,
+produtos e suportes. Não ajustar código ou dados para forçar
+coincidência.
+
+Exibir conjuntamente:
+
+- TP, FP, FN e TN;
+- recuperação positiva;
+- inclusão nos negativos conhecidos;
+- Dice micro;
+- Dice macro histórico;
+- IoU micro;
+- precisão e acurácia condicionais, em posição secundária;
+- cobertura da referência;
+- quantidade prevista em unknown.
+
+Preservar a agregação macro histórica:
+ocasiões → identidades → grupos.
+Não substituí-la por média simples de frames.
+
+Explicar:
+
+- micro agrega contagens;
+- macro segue os agrupamentos declarados;
+- ausência de negativos produz métrica negativa não estimável;
+- unknown previsto não é FP comprovado;
+- alta acurácia pode ser influenciada pela composição do suporte;
+- métricas condicionais não estimam qualidade de toda a imagem.
+
+Os 40.036 pixels conhecidos em 917.440 ocorrências válidas devem
+ser apresentados como aproximadamente 4,36% desse suporte de
+avaliação, sem tratá-los como pixels únicos ou ensaios independentes.
+
+Não adicionar MSE, RMSE, R² ou AUC apenas para preencher uma lista.
+Usar métricas pertinentes e justificar as ausências.
+
+────────────────────────────────────────────────────────────
+7. MELHORIA 4 — EXPLICAR CADA RESULTADO JUNTO À FIGURA
+────────────────────────────────────────────────────────────
+
+Após cada figura principal, incluir um parágrafo curto:
+
+1. O que foi observado?
+2. Qual comparação é válida?
+3. O que o resultado permite concluir?
+4. Qual limitação permanece?
+
+A interpretação deve estar no notebook, não depender apenas da fala.
+
+A) Curvas B1/B2
+Explicar treino versus validação, escolha do melhor checkpoint e
+divergência entre as curvas. Discutir sobreajuste como interpretação
+compatível, sem declarar causalidade exclusiva.
+
+B) Benchmark nominal
+Explicar por que B2 pode melhorar Dice/IoU e reduzir inclusões
+negativas sem melhorar a recuperação positiva micro.
+
+C) F/C/S
+Preservar os ganhos de recuperação e a falha da proteção negativa:
+S incluiu 65/65 negativos dirigidos; F/C incluíram 0/65.
+
+Manter o desfecho por braço e produto.
+Não promover S pela recuperação positiva isolada.
+Não misturar resultados F/C/S com o benchmark nominal.
+
+D) Fine-tuning didático
+Relacionar:
+
+- positivos: 669/1180 → 1134/1180;
+- negativos incluídos: 0/65 → 1/65;
+- unknown previsto: 7771 → 147573;
+- perda inicial: aproximadamente 0,944409;
+- perda final: aproximadamente 0,696358.
+
+Recontar os valores e preservar seu contexto.
+
+Explicar que a perda final é menor que a inicial, embora tenha
+aumentado em relação à avaliação imediatamente anterior ao último
+passo. O exemplo foi usado no próprio ajuste.
+
+E) C01 V1/V2
+Mesmas previsões e referência diferente não constituem melhoria do
+modelo. Preservar a comparação 607 → 1297 positivos.
+
+F) Fluxo e análise intervalar
+Distinguir controles artificiais, diagnósticos dos campos reais e
+regiões humanas aceitas.
+
+Não confundir coberturas calculadas em ROIs diferentes.
+EPE em controle artificial não é acurácia nos dados reais.
+
+Preservar:
+
+ΔT: x [−16,+17], y [−25,+10]
+ΔR_B: x [−19,+18], y [−20,+21]
+Δrel: x [−34,+36], y [−46,+30]
+
+Inclusão de zero não demonstra imobilidade.
+Não extrair velocidade ou transporte de um centro arbitrário.
+
+────────────────────────────────────────────────────────────
+8. MELHORIA 5 — SEPARAR OS TEMPOS DE EXECUÇÃO
+────────────────────────────────────────────────────────────
+
+Adotar identificações visuais curtas e consistentes:
+
+- EXPERIMENTO HISTÓRICO;
+- RECÁLCULO NESTA EXECUÇÃO;
+- DEMONSTRAÇÃO OPCIONAL;
+- ETAPA NÃO REALIZADA.
+
+Não depender somente de cores.
+
+Corrigir expressões ambíguas na matriz de atendimento.
+Exemplo:
+
+“Benchmark executado nesta entrega”
+
+deve ser substituído, quando apropriado, por:
+
+“Recontagem e reapresentação de benchmark histórico executadas
+nesta entrega”.
+
+Mostrar trechos de treinamento como código histórico exibido.
+Não apresentar esses trechos como células que treinam no modo padrão.
+
+Manter contadores separados para:
+
+- execuções históricas;
+- preparação da v2;
+- execução atual do notebook;
+- operação opcional de I/O.
+
+Não transformar recibos antigos em evidência de nova execução.
+
+────────────────────────────────────────────────────────────
+9. MELHORIA 6 — PACOTE OPCIONAL DE PESOS E I/O
+────────────────────────────────────────────────────────────
+
+Completar a portabilidade da demonstração de salvamento e recarga.
+
+Produzir um pacote separado contendo somente o checkpoint seguro
+necessário, manifesto, origem, hash e instruções.
+
+Não incluir credenciais, ambientes pessoais ou outros pesos.
+
+Reutilizar o procedimento seguro já implementado:
+
+1. carregar um state_dict compatível, com weights_only=True;
+2. mapear para CPU;
+3. carregar estritamente na arquitetura correspondente;
+4. salvar uma cópia em novo diretório;
+5. recarregar;
+6. comparar nomes, formas, dtypes e valores.
+
+Esta missão inclui uma verificação delimitada desse procedimento,
+sem forward, backward ou optimizer.step.
+
+Não usar fallback weights_only=False.
+Se o arquivo disponível exigir desserialização incompatível com
+essas condições, registrar o impedimento.
+
+O modo padrão continua sem PyTorch e sem checkpoint.
+A demonstração opcional deve exigir ativação explícita e instruir
+como fornecer o pacote correto.
+
+Validar também a extração do pacote opcional em diretório novo.
+
+O verificador deve reconhecer os dois modos:
+- padrão: zero cargas neurais;
+- I/O opcional: cargas documentadas, zero forwards e zero treino.
+
+Igualdade de state_dict não deve ser anunciada como teste de
+equivalência das saídas.
+
+────────────────────────────────────────────────────────────
+10. MELHORIA 7 — ATENDIMENTO CURRICULAR E TESTE
+────────────────────────────────────────────────────────────
+
+Acrescentar ao notebook uma matriz compacta:
+
+Requisito → evidência/célula → tipo de execução → alcance/lacuna.
+
+Distinguir:
+
+- treino histórico efetivamente realizado;
+- validação retrospectiva;
+- avaliação em reserva interna exposta;
+- avaliação no próprio exemplo ajustado;
+- teste independente não estabelecido.
+
+Não declarar que falta treinamento apenas porque ele não se repete
+ao abrir o notebook.
+
+Não afirmar que a rubrica exige obrigatoriamente um novo treinamento
+ou uma aquisição externa: essas exigências não estão expressas no
+texto recebido.
+
+Explicar que o atendimento depende do alcance admitido para a
+avaliação interna, sem apresentá-la como validação independente.
+
+A lacuna científica deve permanecer explícita. Não renomear dados,
+criar partições aleatórias de pixels correlacionados ou solicitar
+novas anotações para produzir aparência de completude.
+
+────────────────────────────────────────────────────────────
+11. PADRÃO DIDÁTICO E VISUAL
+────────────────────────────────────────────────────────────
+
+Preservar o percurso da v1 e a trajetória C01/P01/G01.
+
+Cada seção deve conectar:
+pergunta → dados → operação → resultado → interpretação.
+
+Usar:
+
+- português claro;
+- fórmulas acompanhadas de explicações;
+- unidades e denominadores visíveis;
+- tabelas legíveis em tela comum;
+- cores consistentes;
+- imagens originais e sobreposições rastreáveis;
+- distinção explícita entre dado, proposta IA e decisão humana.
+
+Não alterar intensidades científicas silenciosamente.
+Não usar imagens generativas para representar evidências experimentais.
+
+Atualizar o roteiro principal e a síntese curta.
+Detalhes de auditoria podem ficar em apêndices, preservando acesso.
+
+Identificar as células por IDs/títulos estáveis e gerar o novo mapa
+de numeração. As referências às células da v1 são orientadoras.
+
+────────────────────────────────────────────────────────────
+12. VERIFICAÇÃO E CRITÉRIOS DE ACEITAÇÃO
+────────────────────────────────────────────────────────────
+
+A v2 será considerada tecnicamente pronta quando:
+
+- os insumos históricos utilizados mantiverem seus hashes;
+- as contagens e métricas forem reproduzíveis;
+- os denominadores estiverem explícitos;
+- não houver alteração indevida das agregações;
+- o exemplo de perda estiver correto e bem rotulado;
+- os resultados desfavoráveis forem preservados;
+- o notebook executar do início ao fim no modo padrão;
+- o pacote extraído funcionar em outra pasta e kernel novo;
+- ausência/corrupção de insumos produzir erro claro;
+- não existir fallback para resultados artificiais;
+- o I/O opcional tiver evidências próprias;
+- figuras, fórmulas e tabelas forem revisadas visualmente;
+- a matriz curricular corresponder ao que foi demonstrado.
+
+Executar a suíte existente e os testes novos pertinentes.
+Não conservar contagens antigas de células, figuras ou testes como
+se fossem resultados da v2.
+
+Registrar exatamente a forma de validação:
+processo Python, kernel Jupyter, instalação limpa ou ambiente
+reutilizado. Não chamar uma modalidade pela outra.
+
+Só declarar execução remota no Colab se ela realmente ocorrer.
+Caso contrário, registrar a validação local e a limitação remota.
+
+────────────────────────────────────────────────────────────
+13. ENTREGÁVEIS
+────────────────────────────────────────────────────────────
+
+Criar uma nova pasta de entrega contendo:
+
+1. Study5_Experimentacao_Trilha3_2_1_4_v2.ipynb
+   Com saídas incorporadas e células executadas.
+
+2. Study5_214_Pacote_Portatil_v2.zip
+   Com dados necessários, auxiliares, configurações, recibos,
+   resultados e instruções.
+
+3. Study5_214_Pesos_Opcionais_v2.zip
+   Com checkpoint seguro e documentação, se disponível.
+
+4. LEIA_ME_V2.md
+   Como abrir, executar e usar a opção de I/O.
+
+5. MATRIZ_ATENDIMENTO_214_V2.md
+   Requisitos, evidências, células e limitações.
+
+6. RECEITAS_EXPERIMENTAIS_V2.json ou CSV
+   Com valores reais e proveniência.
+
+7. RELATORIO_REVISAO_V2.md
+   Alterações, verificações e limitações remanescentes.
+
+8. ROTEIRO_APRESENTACAO_V2.md
+   Explicação das principais figuras, fórmulas e resultados.
+
+9. Manifestos, hashes e recibos de validação.
+   Evitar autorreferência no cálculo de hashes.
+
+Na resposta final, apresentar:
+
+- links das entregas;
+- mudanças principais;
+- validações efetivamente realizadas;
+- localização da perda, métricas e receitas;
+- situação do pacote opcional de pesos;
+- alcance do atendimento curricular;
+- limitações ainda existentes.
+
+Executar a missão até a entrega concreta. Não encerrar apenas com
+um plano ou uma nova lista de recomendações.

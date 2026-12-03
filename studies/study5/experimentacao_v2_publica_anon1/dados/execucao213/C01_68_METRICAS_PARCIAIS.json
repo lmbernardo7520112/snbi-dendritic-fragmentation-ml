@@ -1,0 +1,26 @@
+[
+  {
+    "modelo": "B1",
+    "produto": "raw",
+    "recuperação / suporte humano": "285 / 607",
+    "recuperação (%)": "46.95",
+    "negativos conhecidos": 0,
+    "precisão global": "não identificável"
+  },
+  {
+    "modelo": "B1",
+    "produto": "selected",
+    "recuperação / suporte humano": "285 / 607",
+    "recuperação (%)": "46.95",
+    "negativos conhecidos": 0,
+    "precisão global": "não identificável"
+  },
+  {
+    "modelo": "SAM2.1",
+    "produto": "argmax score",
+    "recuperação / suporte humano": "574 / 607",
+    "recuperação (%)": "94.56",
+    "negativos conhecidos": 0,
+    "precisão global": "não identificável"
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "environment": {
+    "python": "3.12.3",
+    "os": "Linux",
+    "cpu": "Intel(R) Core(TM) 7 240H",
+    "logical_cpus": 16,
+    "cuda_available": false,
+    "device": "cpu",
+    "dtype": "float32",
+    "threads": 4,
+    "versions": {
+      "torch": "2.7.1+cpu",
+      "torchvision": "0.22.1+cpu",
+      "numpy": "1.26.4",
+      "pillow": "10.4.0",
+      "matplotlib": "3.9.2",
+      "scipy": "1.14.1",
+      "hydra-core": "1.3.2",
+      "nbclient": "0.10.0",
+      "nbformat": "5.10.4",
+      "ipykernel": "6.29.5"
+    },
+    "local_time": "2026-11-22T12:52:11.414482-03:00"
+  },
+  "counts": {
+    "B1_C01_frozen_forwards": 3,
+    "SAM_image_encodings": 3,
+    "SAM_prompt_predictions": 3,
+    "B1_P01_train_forwards": 10,
+    "B1_P01_eval_forwards": 2,
+    "real_optimizer_updates": 10,
+    "B2_forwards": 0,
+    "B2_updates": 0,
+    "SAM_updates": 0
+  },
+  "phases_seconds": {
+    "B1_C01": 0.5233197540001129,
+    "SAM_C01": 4.566472410000642,
+    "FT_P01": 2.825025068999821
+  },
+  "phases_peak_process_rss_MiB": {
+    "B1_C01": 578.99609375,
+    "SAM_C01": 1158.62109375,
+    "FT_P01": 1158.62109375
+  },
+  "scientific_state": "DEPENDENCIA_EXPERIMENTAL_EXPLICITA",
+  "historical_promoted": false
+}

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "v1_files_rehashed": 195,
+  "changed": 0,
+  "v1_zip_authenticated_location": "local-anon://p-672ad1d9c252e0e768216aef",
+  "v1_reconstructed_or_moved": false,
+  "human_source_sha256": "4740ece1b2da43664b5d862cf524de443fe098747b9e167ac337b46517be3e36",
+  "reference_V2_sha256": "4bc45cce22cd1bd527e86596ced6144b77c4090035a82b97cf313850d874afe7",
+  "human_decisions_changed": false,
+  "scientific_measurements_in_received_json": null
+}

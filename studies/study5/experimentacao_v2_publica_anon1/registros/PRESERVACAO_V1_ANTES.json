@@ -1,0 +1,791 @@
+{
+  "official_v1_directory": "local-anon://p-c04383e22bc008811a5c052c",
+  "notebook_sha256": "200eee94bbdd83d35092c0d1bc58c20b3e9730ccf27125d50d251341fdca6f85",
+  "v1_zip_location": "local-anon://p-672ad1d9c252e0e768216aef",
+  "v1_zip_currently_absent_from_original_directory": true,
+  "zip_authenticated_by_official_hash_and_all_187_manifest_members": true,
+  "zip_sha256": "4f308be0d7ae1f193199b83eb55326c1327af4350eef9d20f46bfa56cd7a2a20",
+  "correspondence_notebook_package_code_config_results_verified": true,
+  "v1_files": {
+    "local-anon://p-1cfd79f1bb1c943032cf3232": {
+      "sha256": "03dcc180fe766db6d9ff1125e0bb80b4a6b6acd19444970863a94b45b1fdb66c",
+      "bytes": 19538
+    },
+    "local-anon://p-18481e92b809d5a68ec64c4e": {
+      "sha256": "27308c4dcf46319bab6d11df7615320999293009ff19777638cfe72a49c21363",
+      "bytes": 2644
+    },
+    "local-anon://p-e4c74cb943240769d58d43f4": {
+      "sha256": "200eee94bbdd83d35092c0d1bc58c20b3e9730ccf27125d50d251341fdca6f85",
+      "bytes": 5198717
+    },
+    "local-anon://p-971beb63fc6991e2706e8129": {
+      "sha256": "c3b32903eb589d3bff47ee44cb7b51632a22a23fdcd462c29e368e593991a91c",
+      "bytes": 4219
+    },
+    "local-anon://p-dbb10283ef36357804d57c33": {
+      "sha256": "542b62cb5c5aae716cd4b77007da814cad879bdd3dbb60d487d58209f83f1a61",
+      "bytes": 4503
+    },
+    "local-anon://p-bbf5253bae24608f130210af": {
+      "sha256": "02d2927f1e4d99dc48196e64dfef6c594663c06c948ae7c3494aaa68eb243c71",
+      "bytes": 3963726
+    },
+    "local-anon://p-de60cd8974d3d69cc991543a": {
+      "sha256": "d9141dc2b8f661d33c09365b1ac2128bc4ad19d5834ec49e82500f726ba76f0e",
+      "bytes": 2346
+    },
+    "local-anon://p-9562a3ff29cbf1ff210eef70": {
+      "sha256": "be996db7309627f253ccb5e4ed89e7261430d22a0b3e1b74661765bf023f40c2",
+      "bytes": 29635
+    },
+    "local-anon://p-a9bc31e4ae2b129917782d99": {
+      "sha256": "9270e9f74b8a75e90694d43d454d3c4ba85bc21265e8af76ca7f6e73024202cf",
+      "bytes": 1480
+    },
+    "local-anon://p-16e1ba1e0bbb448d9ebd7790": {
+      "sha256": "64497ea702cc7ac767c22831c2ff9cee2f96d99f9632664fd7ba864808ebe489",
+      "bytes": 114550
+    },
+    "local-anon://p-5bc341dab5f026e5d76970d2": {
+      "sha256": "a984eae93579a29950dab80660c906865d3f0aebf051ef1b6c3860d169422263",
+      "bytes": 371
+    },
+    "local-anon://p-7fb43089eff33c4f42f2537b": {
+      "sha256": "38c2e8faf1c3c28c976aa1ab5b9411e6d62039aea8e5a186f7ebf88f2fbddf19",
+      "bytes": 1916
+    },
+    "local-anon://p-6d4e547d07650f98860a0d04": {
+      "sha256": "addfd4de49bd56d245588717a2c0fdb862a2a77b9e91286c3de1e1c3445750bf",
+      "bytes": 146
+    },
+    "local-anon://p-7df8d9d1480eef6a7c51a5d3": {
+      "sha256": "5f8d980eb3aeff016e3c8afddfbd3430d9f1f19f7024aec72123348c36a08476",
+      "bytes": 18674
+    },
+    "local-anon://p-8f6ea0d99ca1713359d0b204": {
+      "sha256": "da2a4d023e782592764bb45f5f15eb78594276979063793f6d55146f4c534ede",
+      "bytes": 1817
+    },
+    "local-anon://p-d77e1f480e747cf42849960e": {
+      "sha256": "4609fcee18cffa692b45d39cac1e1f0b6c70b328d595ba8e5357696d80241827",
+      "bytes": 63
+    },
+    "local-anon://p-27b471659468d7fcb2cb68c6": {
+      "sha256": "ae28e105ca5949fb8f7cdb0b8211f152bbc15b6da3c853380698b2b76e4f64de",
+      "bytes": 477
+    },
+    "local-anon://p-d63238b71df3f1fde65c355d": {
+      "sha256": "882a4e5085667b870a3c8638022a5789b2e346c699600af810432475418a6c0d",
+      "bytes": 87
+    },
+    "local-anon://p-0cd931a664b647b1ef08ce45": {
+      "sha256": "6dd83f3c2ea009fda98533df547fd44cf5b2c623a842edb046dea4ed11169ab1",
+      "bytes": 5248
+    },
+    "local-anon://p-0306635c2fa96216d0ea212a": {
+      "sha256": "6d794d3294c3af399bbf0a4ef5efea9c1924711c6059185fd8f5c60714c6c82b",
+      "bytes": 55121
+    },
+    "local-anon://p-47c271d1ca25229cab477b73": {
+      "sha256": "a3c538ddfd3c105b1f5d507991dd22b6fe7936c9652839d72880abd89d7254e3",
+      "bytes": 19255
+    },
+    "local-anon://p-31d1fbacba8d710ee0723199": {
+      "sha256": "c342dcebb0cfa4ee54077b88a4e31d40b92427e4bf2bccc44c9d6f30c3cbbcfc",
+      "bytes": 89
+    },
+    "local-anon://p-49103b0a438086e34743c2bf": {
+      "sha256": "f62845e1265142830772835eec5ad357f6f80593a4576f7377afecefae4a50d2",
+      "bytes": 7218
+    },
+    "local-anon://p-eb80b31d753ed18772d73ce3": {
+      "sha256": "43fd027e6399c49e39479d9a247a085938e842d4b65a9698877316344b937073",
+      "bytes": 3543
+    },
+    "local-anon://p-b87051810ae36593225ed5d9": {
+      "sha256": "4ccb41e5afc609045c15a6fba041ed8d7123b85d63fd757cfe80963c91d245c4",
+      "bytes": 6327
+    },
+    "local-anon://p-080ba1518f0f6ee866610527": {
+      "sha256": "3d5eb44ada6f1db1afd82169c795e466d72bf9502648eb216f35ccaaf0cc77e3",
+      "bytes": 1680
+    },
+    "local-anon://p-11503b5d85263671999d5b8d": {
+      "sha256": "273d380941f876ff80b277742d19fbc037ce4046e4e8bb83d400ab009e57a83d",
+      "bytes": 4394
+    },
+    "local-anon://p-12ca8ed50abb7e42c7c5221a": {
+      "sha256": "c1719deab71412b0ff03b0ece2faa24275a1eb0d2ccdce744739b99b76f02536",
+      "bytes": 27069
+    },
+    "local-anon://p-794006561dc34d46973f4331": {
+      "sha256": "75a4216e8a2e7f193ea9e541ed6a5cbac4c9b19a063ebdd19cda503e269d9d3e",
+      "bytes": 38093
+    },
+    "local-anon://p-7934f1a78a6d5143e1749bcb": {
+      "sha256": "b5b2afa01f19405f3c5074584f4ccb899f0d7f238b199bbb7c7481b76b14ea37",
+      "bytes": 33252
+    },
+    "local-anon://p-015469982c9d364f50925ee0": {
+      "sha256": "1034cf0d5fb479f11ba2518e3ae9edead5d845179b965d6ff19eb91ea20ad040",
+      "bytes": 310
+    },
+    "local-anon://p-624669cb2b3895fbc2ee93fa": {
+      "sha256": "f191616d4a0748be80633854b80ff06713e6793170cedd6fe6b81546bf25d369",
+      "bytes": 4415
+    },
+    "local-anon://p-1867d623fa901c6b4240fed0": {
+      "sha256": "f3e31013e20d896225c89c6313bf9982c390cc6383c190abd04ddf5bcf53cb64",
+      "bytes": 14136
+    },
+    "local-anon://p-3c32d8b527bca00583ed78ac": {
+      "sha256": "7c61c7bb202e21993a4064bf41875e64e1aa9849158ce852911eb45411da7121",
+      "bytes": 5726
+    },
+    "local-anon://p-ac547d06bcdaee128f02482a": {
+      "sha256": "9cd29a4b36c65e733f0a80e3422b8d469f578416a22528d070c9a4d4d7b16e76",
+      "bytes": 4287
+    },
+    "local-anon://p-217f50b8cbb5ab5f99548535": {
+      "sha256": "df8f0b4f85d057a0bbed1180cd8ffd0528470e1afdb3ffae36c7d20e489da67c",
+      "bytes": 2486
+    },
+    "local-anon://p-47334479fbd4a398809c732b": {
+      "sha256": "66edf47f9314506f4dca463ee63af5c95d7d6869d7e2ba8aad31dbc762bebbf1",
+      "bytes": 168
+    },
+    "local-anon://p-7692300e87a7cff7e9c3cd12": {
+      "sha256": "8e8e67ffe087e9a9426fd48a7ff5ce1dd39d02bdfa694e14804cad7a19fc83ce",
+      "bytes": 6790
+    },
+    "local-anon://p-cc1b3811443eb5e96567ee6a": {
+      "sha256": "60aec5d4d00e64b4a881158fea88d2dad074b4fe4848dc866ca1b94dcf1e2049",
+      "bytes": 18745
+    },
+    "local-anon://p-6f0276e41bdc7ab894c4cf4c": {
+      "sha256": "cdd18f010392f769162ed8b0c1224dfdf67521d3db5ab19dd1242a5003cc4d1c",
+      "bytes": 4536
+    },
+    "local-anon://p-dfccfe6b447cd599d6b4939f": {
+      "sha256": "3f3700ae04fb2cdc1e1ebceb7279ee5a3057ef799900923be6488552425e89ed",
+      "bytes": 6220
+    },
+    "local-anon://p-01e13f22c9c73516907794b8": {
+      "sha256": "8dadd584a34c565a9f83ba53034798d01d3734e519f4e23b462e037ba915a2c1",
+      "bytes": 42839
+    },
+    "local-anon://p-b21414418a8a26a82c036351": {
+      "sha256": "76efeb6602fa55749db8399167f74c006ce512e4b499428afdcc0dc951c1bc10",
+      "bytes": 134132
+    },
+    "local-anon://p-41c97d00f0ffd41f58476bca": {
+      "sha256": "e56b6ae70e1fdff2bcd1d6e6e0cd2485948531fcb6229924132c1f810b52eb00",
+      "bytes": 461370
+    },
+    "local-anon://p-e1db6da65f1e82ac839bf4ad": {
+      "sha256": "c69b1d9a6dd0332c1ea32589687dcd23cbffef33c660969dca3aa1454ff53ab8",
+      "bytes": 115515
+    },
+    "local-anon://p-12400e974b2ce0323f27a4d9": {
+      "sha256": "a378c7caaa04fc17920af55295d33864aa6bd36e2dfdee76bf64f5f9614082f6",
+      "bytes": 127653
+    },
+    "local-anon://p-21989c2b229a303a6de04b21": {
+      "sha256": "4ae7e7e04ed62c71c67b10c461f4bc7d18760481ae226818041827069c5411f8",
+      "bytes": 412310
+    },
+    "local-anon://p-5e7ea89568de8f9a9efca5cd": {
+      "sha256": "1c360d6f2a0d5eaa640d6cb37b1c3240a37b734972c2ad57fb8c6f6e3e43d47e",
+      "bytes": 49170
+    },
+    "local-anon://p-446d63164ea310dbff6ce96a": {
+      "sha256": "80c3b5abb58d3bc576ab0a8204df82e75df7fde80bcffdfac08783ad3d4c41d6",
+      "bytes": 114925
+    },
+    "local-anon://p-d88821b842920696fba5c86a": {
+      "sha256": "dbda4b0de5cecd6a38dd098994e9afa2cea47d7462ff55d579485349ebef5001",
+      "bytes": 192429
+    },
+    "local-anon://p-82fc61989742d8abac87b97b": {
+      "sha256": "02a1bcd94c4264e6a213bfdbfbb9811eb48f835665e282f916140e810f8ddd84",
+      "bytes": 110599
+    },
+    "local-anon://p-a433fc154717ae8509cd381d": {
+      "sha256": "adf35aa252c317a351913b57a949daea1886fd651ebbad46f1886a0cb9cf0f17",
+      "bytes": 92851
+    },
+    "local-anon://p-626ae665afbd4e583d36f495": {
+      "sha256": "a6a65a7ff8c71117e82cf21f0e306db23c2fa42e68e94f20394e02e6719aa845",
+      "bytes": 290246
+    },
+    "local-anon://p-2bb500715cd81e0bb02fced3": {
+      "sha256": "7a948967249ba13486f06de5d18064716b97ab8d5923527973d508d54fde7a6f",
+      "bytes": 34238
+    },
+    "local-anon://p-7c1019b39e087970a1198be5": {
+      "sha256": "39ad647c54cb5bae1287c0066dd79b417167d118f02def41c073e12c37580e1b",
+      "bytes": 106096
+    },
+    "local-anon://p-63e43a105f5efea3cb1b6aa3": {
+      "sha256": "4a17b4e59fc251d1d713b6f3b9d7344e7f16520e990728e8017857da4a5bb35c",
+      "bytes": 268128
+    },
+    "local-anon://p-d0acf138571636306e68beed": {
+      "sha256": "5e138bb9fe53fdaa5aec3d8cc2bd9d20ce97d98c6073b20255a25d9ccf389ada",
+      "bytes": 60553
+    },
+    "local-anon://p-880e869132a2c78516833790": {
+      "sha256": "0f4ca7032cde79d0d55ee90742bcd65b2a95eade93b42f607fd45dc2feb5266f",
+      "bytes": 271322
+    },
+    "local-anon://p-59610df6f2d04f088b4e3d07": {
+      "sha256": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b",
+      "bytes": 2169833
+    },
+    "local-anon://p-9aa16837c75b936816cbf961": {
+      "sha256": "01a2fa8a769dab52f208c95936f3cac40b60683d0803836cd99b102c70fb5c0d",
+      "bytes": 418
+    },
+    "local-anon://p-a33070acae25b25397fe19da": {
+      "sha256": "52b446f93f1e5030d1744332471dd0014185744aa3781531c2241a1dcc1cb2ab",
+      "bytes": 386
+    },
+    "local-anon://p-d7865f5a547c6f4e26800de2": {
+      "sha256": "f2d0e6a6b1f6c852a8b1ec64575f02f1b367ae06cab8d3ecda5c0bd1e4a73838",
+      "bytes": 1745
+    },
+    "local-anon://p-e9abf97d741c46b7b55ca182": {
+      "sha256": "f5db812634073bc9b2517341ba728531d99b3002d92e389aac3803d33efddb67",
+      "bytes": 1313
+    },
+    "local-anon://p-7d997ae5dc27ced77b679953": {
+      "sha256": "38635e7a4aa959d198c68050af3c76f9469619b64d12a1f2459e1f663345522e",
+      "bytes": 1027
+    },
+    "local-anon://p-bfb4676474cd42ba0a103b07": {
+      "sha256": "d22511f129ee7e847b47490378ecb845686f63faa4439ddf7c1c48a0a40bf38e",
+      "bytes": 595332
+    },
+    "local-anon://p-15e01cf82a7e9a623cdf40fa": {
+      "sha256": "9f991a51f4e0eeafad01b0a2baea7a39bc4e34f1f6c1b9fa5295d320a94342f0",
+      "bytes": 9601
+    },
+    "local-anon://p-da5f00487f09eaf86b586d2a": {
+      "sha256": "2ecd709709910ce6a9f5c1263b476d8012d51981238b01c7980eeecb297807c7",
+      "bytes": 7057
+    },
+    "local-anon://p-c6f5655bd92051be606ec5e7": {
+      "sha256": "31a3698432217726f49a768ce76e9bdf900f8985d1a1c0b04d920e52dcc9c083",
+      "bytes": 250
+    },
+    "local-anon://p-a66552005ad3f32d526b31fd": {
+      "sha256": "34080fade4d7d26546c00565aca3d066b6eea55acefa1ee93efed4c2caa8b1bf",
+      "bytes": 3983
+    },
+    "local-anon://p-df5adf4819258af50c770472": {
+      "sha256": "681d07be19f269ceedc8c7d4aa4ab032f8eb44695cc22250b8d06443040ba4c0",
+      "bytes": 2457
+    },
+    "local-anon://p-8d4aec2f16ab9f44f16e745a": {
+      "sha256": "a91a8dbd271419980a0834cede79820b19b12c6df974ace4230270f19dede069",
+      "bytes": 14029
+    },
+    "local-anon://p-68aabcaf1c4530dad8f90818": {
+      "sha256": "33adc896d86d39ef592f18ae9c758f60d3f4cd11538bb9507878f72d04d4c82f",
+      "bytes": 597
+    },
+    "local-anon://p-088d6873e5fff3ea8a967170": {
+      "sha256": "ab9f175aabd2002742baf94e33db3514ebb1563ef9b3994fffb6b6e69a4919b4",
+      "bytes": 554
+    },
+    "local-anon://p-77441c1aaab69d00a07152e0": {
+      "sha256": "6fddfba847d1c0418d8cb88dd3c0bc425c9dc2d0bacc7a520b6bb28d522a9b4a",
+      "bytes": 17644
+    },
+    "local-anon://p-4a0be7143aacb253dba39a13": {
+      "sha256": "50eadecc1d52ba61becfd58c6b47e5fd841a29f3dcf7468e719c0029b96f04da",
+      "bytes": 3231
+    },
+    "local-anon://p-9f88ac38ea7eaacb725300a5": {
+      "sha256": "5a34bbead132ca3c71974956b59d0c0db8adb1e57d37a8e7eb704c21c2f421f7",
+      "bytes": 3717
+    },
+    "local-anon://p-a6941796b3f995cc131d2be0": {
+      "sha256": "21d57d7820141c1f60c497ae4aec74b3b81922a14afc41a06aeb775af35b3bc4",
+      "bytes": 2326
+    },
+    "local-anon://p-8bd93dae5e9fee8595ecf20c": {
+      "sha256": "c5fe4b25fc065e537110250aee5fc28ef5ef113441052ef3aec71420d3b2db03",
+      "bytes": 3717
+    },
+    "local-anon://p-3bc48bdcd1d044c1df339ac4": {
+      "sha256": "1c8646d6c9ba991c37113a63ac85470859c41ebe38c1d97e00fd125fe496e9c1",
+      "bytes": 546
+    },
+    "local-anon://p-2409492f12f03c4188c7b1a0": {
+      "sha256": "e60ca1b63d5f2af5ae99978de31341c9d4d0a78f9663a51f99d5327038ccb8b3",
+      "bytes": 699
+    },
+    "local-anon://p-681a68fab63b140f640baf98": {
+      "sha256": "3977d37faa5fb567af9c92a319f14a8b8302df5028fb3f533ff7ef332ab55807",
+      "bytes": 824
+    },
+    "local-anon://p-d33f275ebacd234ca0959557": {
+      "sha256": "e7769a0deb9e537cf82cc26475fd436d80f5af571639dbfa540deed742cd829e",
+      "bytes": 26707
+    },
+    "local-anon://p-453b116a4cef31ef0d6a65b3": {
+      "sha256": "7806161e9b82f036684b9d05af5af62a552dc8d59247a24fc657c70e065e727f",
+      "bytes": 2326
+    },
+    "local-anon://p-f781959a9b3c977a281a19ff": {
+      "sha256": "0f5f56e549a04befb7d62cd6cde79d3470d181d7c900cf02f4e683580efc5941",
+      "bytes": 710
+    },
+    "local-anon://p-0dd72567b4769c1254af37b5": {
+      "sha256": "19e37f65eba5cae92bf1bd7e066e1f99f8600542ab91afd1a4a6503c32dce75a",
+      "bytes": 64739
+    },
+    "local-anon://p-6a338e739c9292ce9bca6963": {
+      "sha256": "95361e9862279c7042e630de1fe3de867cdf7274535f53f3b7c902fc20decb5c",
+      "bytes": 7092
+    },
+    "local-anon://p-d0fb37e2823e249d9e07d9be": {
+      "sha256": "dad3a041e0b70dcd8495b739a5f1c8b02a417a7975c0e467c2c0a9a822183158",
+      "bytes": 13572
+    },
+    "local-anon://p-03bcf2bfbf04a60c9df4e309": {
+      "sha256": "1e0921efd65cd51c83325c039c8965987b7deca5c327d4d18f203a1b35e7ba3c",
+      "bytes": 8202
+    },
+    "local-anon://p-15f0816b34bc634814536259": {
+      "sha256": "04fa78d6b12f9a5d19d2cc7aa6839c0bb26a766cdea65d29b76b2de94ee83ff6",
+      "bytes": 7431
+    },
+    "local-anon://p-7c5f39f83b9834370029b092": {
+      "sha256": "b039b32cf7a0fa77e3f8358146f09a775b6847c2445cad8815ecd7cbac63a2d4",
+      "bytes": 1194
+    },
+    "local-anon://p-d437172c6bee07a980ee3d57": {
+      "sha256": "0e3f1312cce1c85cc547a380282cc9f663a546bfca935c24852c7f47a31a5794",
+      "bytes": 6941
+    },
+    "local-anon://p-6536adade30fb3f29cc791e8": {
+      "sha256": "f191616d4a0748be80633854b80ff06713e6793170cedd6fe6b81546bf25d369",
+      "bytes": 4415
+    },
+    "local-anon://p-f3d51769d44979b26f02deff": {
+      "sha256": "c8c72f87bb67fc00a33e54bc5b1d0f61c97bccca69c9a5e7199dee11ca3a54a5",
+      "bytes": 36964
+    },
+    "local-anon://p-e1b03e8462134d78d8f8d1a2": {
+      "sha256": "ebc1ed8b137dff68182928c77804cc4c5fae4a836fa30e180a47b91512bbfd72",
+      "bytes": 10272
+    },
+    "local-anon://p-6c13acb4455833358b3cc755": {
+      "sha256": "97c5b6755385535fd8454e4fbeda03895addf8e900442e183c2228c37947442b",
+      "bytes": 1298
+    },
+    "local-anon://p-f896c59185b00961d2a275a8": {
+      "sha256": "83af062fa4e929788c99b9aed4dbfbec3c9936a128030af5101b503e2c2820ff",
+      "bytes": 5315
+    },
+    "local-anon://p-df8cfc50fccd96e3be6c2054": {
+      "sha256": "7e50e18c99ec9d28f74152792588b5e6549cd0e70456694c5ac5d6a12b8673de",
+      "bytes": 1741045
+    },
+    "local-anon://p-538189ff3d0cd24a535fe34a": {
+      "sha256": "74ac44de13281a3452bcdc03de282d26595abe74253221aa226241749529b7e8",
+      "bytes": 15696
+    },
+    "local-anon://p-c476417095143b1765d017fb": {
+      "sha256": "47a0d566d9d513ca6a61c60cf7e1185fdb8b905b04e639fb0cac7af7ea8771c6",
+      "bytes": 2394
+    },
+    "local-anon://p-d2a7dc0d0d6ba0ee1cf06685": {
+      "sha256": "03d548c3f9031bb15903b160eff96ddc506cffa16dd65b195c7bebc77d977106",
+      "bytes": 7610
+    },
+    "local-anon://p-a9d48e9825caebd64533d569": {
+      "sha256": "97b654b8c0fe7c7ce17e7f9e8222dadd707fae47f5130dab004ad2e0d101e858",
+      "bytes": 19433
+    },
+    "local-anon://p-97cf25bedecbf454a423c326": {
+      "sha256": "47f19f3db9d8b762694d00781ef7f12d285f4088b792072bf7c2b2b37335b646",
+      "bytes": 59664
+    },
+    "local-anon://p-3098df0a8f4e48edd84e5922": {
+      "sha256": "7edcc334b5ebd89e55e761e36487fa073c430b1c21becbb0767ccdfbbe52d5b1",
+      "bytes": 134840
+    },
+    "local-anon://p-b89ab5fb39f182871fd80c59": {
+      "sha256": "dcc842f68e526d1f92aee239a45dd6d3605e5a194074bd68fec4de2ec8646de0",
+      "bytes": 12463
+    },
+    "local-anon://p-a0d6e3e7c3524a2f51867dab": {
+      "sha256": "50ea3474565b03a14d72a1873ae93a6b039ae58e13a3e2aef0606de4a469e9c5",
+      "bytes": 13325
+    },
+    "local-anon://p-ddd2390425b1fde64e12ea84": {
+      "sha256": "b55bcb56b7bcf68d177370268e3151fea270e0d2a0d4b206d4cfb818bffb904d",
+      "bytes": 1206666
+    },
+    "local-anon://p-34db0268e46095508e9e0435": {
+      "sha256": "845b8b263f45fecda693638baeaae1bd2686690a595ad83de284dab4a9524f36",
+      "bytes": 46200
+    },
+    "local-anon://p-00bc2b0af013ffdc4de1fb16": {
+      "sha256": "b8811f3a730757c8bb6d428ce20f5501e01a3815e599c95dd475654593549976",
+      "bytes": 19560
+    },
+    "local-anon://p-74d2693c7d826215f4ebde54": {
+      "sha256": "ca8e08ac0341d8a37aa8c01c7b37b6572bf94a9c07a7ecbe7faa51a608a7df82",
+      "bytes": 204046
+    },
+    "local-anon://p-9f0e6025d919f2c88c755465": {
+      "sha256": "4426e432b5c60efdae5f6119ef5ecef5ec5c8e2a4dff2ab75fbbdc7ca6c4d245",
+      "bytes": 14922
+    },
+    "local-anon://p-202141e10f6cf0a46deeae72": {
+      "sha256": "db0b493a8b78575411001e75e2e14aef80451139928849cc5c543b6758ddd900",
+      "bytes": 2169187
+    },
+    "local-anon://p-960f39c3046d4e085f6a84fb": {
+      "sha256": "41f6b057b38fa4acdae298c83f44cf8b020c49f88fb6cf2b315226e65047b360",
+      "bytes": 390
+    },
+    "local-anon://p-17e2ec6beaa6117f3fb94860": {
+      "sha256": "59638360cc71eb5270cd60906d1d4df880c7d805fc32172b5ecb5a2d3665c681",
+      "bytes": 325
+    },
+    "local-anon://p-4c80ef103d9ad8f76b710a02": {
+      "sha256": "202694e5325965c981bed7ddd0ce436ea0562b798cbd91b818bfe0dc64fd085f",
+      "bytes": 2394
+    },
+    "local-anon://p-73ecf7fdd3ba100cbc2237fb": {
+      "sha256": "51a78d3257a54ee762a795e11cefa0420b17eb72140e12dcd3e77ebe3266d7c0",
+      "bytes": 281
+    },
+    "local-anon://p-40eceaa80a1287958106a675": {
+      "sha256": "23e2514ed9b44ac6e09d4016b608a346b3bd8af471c3f0c262b401902ba84269",
+      "bytes": 1389
+    },
+    "local-anon://p-4003853f20bdfdf2527f1a55": {
+      "sha256": "544396991fc5fefc885fb1af2caffc25012c10ac8642e2b7dccaac2f52dfb9d4",
+      "bytes": 1740
+    },
+    "local-anon://p-f9de65b9f034b8f8b6f0d6d1": {
+      "sha256": "ec4caed3ab252fb2feecd63eda8e85fdffdc63897f751601049ab8099dfe05a2",
+      "bytes": 40605
+    },
+    "local-anon://p-49f199b34ff28f20c1c653ff": {
+      "sha256": "84aa094b3c671f1be92b850d48a90a7f20ae477df613e27c1baf888bea808f35",
+      "bytes": 23998
+    },
+    "local-anon://p-029f8e0490495520376edbd6": {
+      "sha256": "d91be3e9dad0a19fd83efe23b5af303f8c20428b9ac800bd5feeb97ba8299e2f",
+      "bytes": 410687
+    },
+    "local-anon://p-782e586b636bae98ececf9fe": {
+      "sha256": "2800c4de26f945dde86a3d3cafee0fea265a07085a87c64df0b7cbdf3c5ae4f9",
+      "bytes": 2449
+    },
+    "local-anon://p-406766224643d8ea623130d5": {
+      "sha256": "6fc05f985b7d12dc45583cb3c98317986af43dcc4e57814395cb10dbcb28071a",
+      "bytes": 1355
+    },
+    "local-anon://p-91d53c439cb80aeb22649dbb": {
+      "sha256": "9d4a8cfe7c7a46bf86c410a12a00feede0525b1a95bb40e5075d48ea9e28ed7d",
+      "bytes": 18442
+    },
+    "local-anon://p-7ee20d131234ba8e83a8a9d7": {
+      "sha256": "7777e7bb8b0d2bd1026bd341cf6d46722a5033ced024ea603edd1585bc56b011",
+      "bytes": 2745146
+    },
+    "local-anon://p-2a5091af11c367430f50f1b7": {
+      "sha256": "896cf1dc6d9254a21da74e61638c9aa4733247d3426e5e23ed7a6c286be21502",
+      "bytes": 965
+    },
+    "local-anon://p-4b284b1938b37bb14545076f": {
+      "sha256": "a9f6bb013c290220c4abf3e532c12ef3390a6003ac1a5d60d977213fff26c77f",
+      "bytes": 6255
+    },
+    "local-anon://p-bda0f944f542e8b9d04a8e95": {
+      "sha256": "4740ece1b2da43664b5d862cf524de443fe098747b9e167ac337b46517be3e36",
+      "bytes": 32051
+    },
+    "local-anon://p-a8748edb901b2bf5a0779cfc": {
+      "sha256": "3f3e65bdde43172d76c6a6e6861bfdf8f2bcae113abfb2fbd34b16a5be89d3c6",
+      "bytes": 2405
+    },
+    "local-anon://p-a77c77a1d4308731d035b9f4": {
+      "sha256": "7f9c5cde511f89c8729f9f976d0d1873a1769bd82b697e96ff7d6f457f443923",
+      "bytes": 142503
+    },
+    "local-anon://p-b3efe596e0821d0ac618b1d9": {
+      "sha256": "d70cfe3996b4e8bc07f58891c20df6f8e2fa64c9d554993f4e4ae4d2f05005ce",
+      "bytes": 5752462
+    },
+    "local-anon://p-3434dcba3267353b74a801e5": {
+      "sha256": "3cf6962089594af8e5a6e7394a71fc1130829ddda687f1ad00c913bd5be3e9bf",
+      "bytes": 5721380
+    },
+    "local-anon://p-e53b59591874b4688772c8a9": {
+      "sha256": "92148bb7fee82cad0c2b4be1819e2c588a1cada3bb3a72a66c36038e4b9b80d2",
+      "bytes": 1987
+    },
+    "local-anon://p-82de71ae66fc7b13fd648037": {
+      "sha256": "de709d6b7c73f1d1947d7c492fb3256b591b1f86a5cf7b24d740ec16822fc015",
+      "bytes": 879221
+    },
+    "local-anon://p-5fefb0b33c868fcdbf5c9cbf": {
+      "sha256": "5dc6e1bbfcdf2509e9ed2f895e1ccafd7d363802a53c28e77051937c231d864a",
+      "bytes": 8732
+    },
+    "local-anon://p-d73d2f7a6a34e60ed56429a5": {
+      "sha256": "220419d7d740699d007510409f8fa74df72d5c5e2e94f06d899abc188d285dbd",
+      "bytes": 2745357
+    },
+    "local-anon://p-3dc40eb269495da46a1fbca0": {
+      "sha256": "e8f2389190debb80850fc61eb7ae5159ca234c3635e363c5de45bf64b37c3d3a",
+      "bytes": 310867
+    },
+    "local-anon://p-56e760b43acd9c307c111376": {
+      "sha256": "06c8a59714f2bbe0d374c5da8f1212a7ea10f117994e1875e3e8df4c0212f0a6",
+      "bytes": 656213
+    },
+    "local-anon://p-20181787cddf633b7927f070": {
+      "sha256": "85129321809aaa9fba8c5f055696cf5b0d46e1f2d258b7a85a9a7511fd7f0d2a",
+      "bytes": 191003
+    },
+    "local-anon://p-6c75827470f845e2cf9de7f0": {
+      "sha256": "9f081848ed318d5bb313250ce6092b0a483c304bc4d4d1234cbbd8f256603dc6",
+      "bytes": 739850
+    },
+    "local-anon://p-f0ca640e06b9ce254b5da8fd": {
+      "sha256": "9913c102ff569a4d9ac3e77038d487a8cb5f916b4a0f916a07210e3ef60109a2",
+      "bytes": 95999
+    },
+    "local-anon://p-51618a5d7358d9c92260937c": {
+      "sha256": "7e50e18c99ec9d28f74152792588b5e6549cd0e70456694c5ac5d6a12b8673de",
+      "bytes": 1741045
+    },
+    "local-anon://p-8d50b50034c486226334a44e": {
+      "sha256": "7edcc334b5ebd89e55e761e36487fa073c430b1c21becbb0767ccdfbbe52d5b1",
+      "bytes": 134840
+    },
+    "local-anon://p-102f776e166141a3e0d94886": {
+      "sha256": "b55bcb56b7bcf68d177370268e3151fea270e0d2a0d4b206d4cfb818bffb904d",
+      "bytes": 1206666
+    },
+    "local-anon://p-4196cb5b5cf3e490930e203c": {
+      "sha256": "3f3de3424359e06aabbaf9dbae8f41a18a048d69bdf80d0cb61965947af97206",
+      "bytes": 25133
+    },
+    "local-anon://p-c101068947a7ce5d3c10226a": {
+      "sha256": "20af6410f01d6ee4d6a624ec95d883cf0873ec0a4f692809b2c69146eb22c2ac",
+      "bytes": 34162
+    },
+    "local-anon://p-e575979beb7d1b9a0000a92b": {
+      "sha256": "3df3249763a55249474b4a8e1104922c75fb41ade860850cc03e6c8bf451af0c",
+      "bytes": 12959
+    },
+    "local-anon://p-620418ec9fedf8e02ef7f711": {
+      "sha256": "76c666cc71dcba2f3089b91808bffe1a2e82b1bef9dd8d1d919b5e9d6dd62f82",
+      "bytes": 947
+    },
+    "local-anon://p-4a4ca1d2e77de6564816a730": {
+      "sha256": "b28f0bfd51564502122bf90803de1681aa382619596b1fd7730670528be8df7a",
+      "bytes": 11002
+    },
+    "local-anon://p-52171346e53fe77a443aa22e": {
+      "sha256": "04ed7bce13844de383b044d84f72ebfcc6eecef8203177a21fe25e8736d7985a",
+      "bytes": 11064
+    },
+    "local-anon://p-475cd106095f6bb58f6c22bf": {
+      "sha256": "93f71e8e861e4c3867b8f9efb2f58beed6ac6ae8aebefb4546d0dc53f302239d",
+      "bytes": 564
+    },
+    "local-anon://p-d2c3d0b65ceae7e85aad48c9": {
+      "sha256": "47a0d566d9d513ca6a61c60cf7e1185fdb8b905b04e639fb0cac7af7ea8771c6",
+      "bytes": 2394
+    },
+    "local-anon://p-6694712efd44f3f13e55a0cd": {
+      "sha256": "03d548c3f9031bb15903b160eff96ddc506cffa16dd65b195c7bebc77d977106",
+      "bytes": 7610
+    },
+    "local-anon://p-d1a8fcf37b35deb8cb55c465": {
+      "sha256": "71e214f2f99c1c680c9f8325a307ccc600c77484e8e6e28539106efe3d3eb927",
+      "bytes": 1205
+    },
+    "local-anon://p-1b58070e6507f2d5a183cfb4": {
+      "sha256": "97b654b8c0fe7c7ce17e7f9e8222dadd707fae47f5130dab004ad2e0d101e858",
+      "bytes": 19433
+    },
+    "local-anon://p-90bee416c2deeced3ce65902": {
+      "sha256": "bd1740210542c6ea5464aa3a6177a5fd480f20c764c8221895fbcc86cd617d0f",
+      "bytes": 529
+    },
+    "local-anon://p-072cc4101da33653e760197a": {
+      "sha256": "47f19f3db9d8b762694d00781ef7f12d285f4088b792072bf7c2b2b37335b646",
+      "bytes": 59664
+    },
+    "local-anon://p-c3ea5608d00064cb194f0715": {
+      "sha256": "5a090cc835f068a23611d2c08c0bc1ee4a132df558f1af5aa3f4b837d49802a6",
+      "bytes": 273
+    },
+    "local-anon://p-171e7e106c0b98f7d0edac88": {
+      "sha256": "1542d1b4b6efb2c3b1605afaebba3d203d53ed9acdf2f024935750c5d8a9daf2",
+      "bytes": 1034
+    },
+    "local-anon://p-09f44e74527bcfa03210cb5d": {
+      "sha256": "7c12c0e7822b16ff99435ee9124bf595348662d08b51a1419ae8cbb1a3a543c0",
+      "bytes": 2230
+    },
+    "local-anon://p-97cb7ce93075aec9c0d4bc2d": {
+      "sha256": "50ea3474565b03a14d72a1873ae93a6b039ae58e13a3e2aef0606de4a469e9c5",
+      "bytes": 13325
+    },
+    "local-anon://p-572e48206c44be8329a28028": {
+      "sha256": "845b8b263f45fecda693638baeaae1bd2686690a595ad83de284dab4a9524f36",
+      "bytes": 46200
+    },
+    "local-anon://p-2d5c43fd75505b925d78ede3": {
+      "sha256": "4bc45cce22cd1bd527e86596ced6144b77c4090035a82b97cf313850d874afe7",
+      "bytes": 7852
+    },
+    "local-anon://p-e187485711b28d19c7b9374d": {
+      "sha256": "d32fda88c0197dc765bff9a49e8c1d8b46117209641022cd3de92d0e86b8a4fc",
+      "bytes": 936
+    },
+    "local-anon://p-1fc8c57987e1e50ae33c7fd1": {
+      "sha256": "209534b842cd985d314dc00f0128fac048577cfcf66c60c8b4834483efdeccf7",
+      "bytes": 1730
+    },
+    "local-anon://p-5a4fb7caeb21c38c2e69f2a0": {
+      "sha256": "751fb0581c286bf2abe40cfe057206fa9a03c30ca85fb7291a2dd396a33d302b",
+      "bytes": 821743
+    },
+    "local-anon://p-147b3961af90eeee6f988a0d": {
+      "sha256": "92df1edf30fb9dda0ae7ceb77ac6cb3f10922ca874f28de2287b2352accbe73e",
+      "bytes": 3262
+    },
+    "local-anon://p-d319b005d44fe3b5526db90e": {
+      "sha256": "218a3669556291bb66693d112fef61275b3ebb7dd0319955f35dc8b5d1c4bc16",
+      "bytes": 400699
+    },
+    "local-anon://p-86116a837a36a486426c502f": {
+      "sha256": "84de9578f520bb8f1ab6a8890925f43de8128c3f99f9ac4a4a82752148ca5acc",
+      "bytes": 821943
+    },
+    "local-anon://p-487e8dc4b7e9062c69288060": {
+      "sha256": "f3e3c8b5cbefd1924cf5465f952b49940d1cd436f4eee8306384e0f864ef0ec2",
+      "bytes": 645367
+    },
+    "local-anon://p-058ca970f45c126c3d452e6a": {
+      "sha256": "c1de0cd8e0de96ef5adbcb20fb8e9e97a0b1cc9dd2fcbbff0802f9c8ee5d0407",
+      "bytes": 8026
+    },
+    "local-anon://p-98a67aa8f7ed69f4c0381279": {
+      "sha256": "f92dbe546db496be5595b6c33d4b9a05199603523323633c0435296fa6597414",
+      "bytes": 822264
+    },
+    "local-anon://p-3767920b6b8adb94208d2936": {
+      "sha256": "1367b6b6e78e40d10f2c44cf8c637ac95b414820a23ed6bd2b5ea4da55f0e929",
+      "bytes": 822106
+    },
+    "local-anon://p-cf68350826ea55f7110b0346": {
+      "sha256": "7f0aaa28d2e9f7a34f2a3358b1f351e96fdda710fbb2b767503302e2977970df",
+      "bytes": 823778
+    },
+    "local-anon://p-3b302e8711cef9a0a52ba6e6": {
+      "sha256": "e9676fea4a5ac29f37896a8757e7ea8164d0e092d72f8fb680dbc8f73f266896",
+      "bytes": 821663
+    },
+    "local-anon://p-871156c67edec07b72b4df33": {
+      "sha256": "8faeb8bc0bf832afc0499e130948040272c8a473ade47307df849d836fa5dcff",
+      "bytes": 7817
+    },
+    "local-anon://p-c1b25d81ff058f2c0b41f501": {
+      "sha256": "33d099514768ce445b95c90008747f03ccbae58b3f9bfff6dfdb70bb29d352fe",
+      "bytes": 207157
+    },
+    "local-anon://p-78b8567f3a56b97cd8f2eb96": {
+      "sha256": "27d7bfe182ce98aca788444935a2f8de4e3ab6ecb1f4b506aa11bbf962797a25",
+      "bytes": 822858
+    },
+    "local-anon://p-ce12238fd5ef3e4cac5aa218": {
+      "sha256": "2c3759195d2640363d8a43fe473c08ecca0e508fdc32f820ad88fa6873feb8b1",
+      "bytes": 23156
+    },
+    "local-anon://p-ae7af53a4692b8995159d184": {
+      "sha256": "39aebe1771ba0bd1e73f1632f06dba02d24c718d8540938aa947377549e4ba35",
+      "bytes": 851104
+    },
+    "local-anon://p-374a1e2507fb3d972247b26d": {
+      "sha256": "786a16a0218442fe92a6e608a56c00258b2699c0073dcff7e5d6c3d21096caa5",
+      "bytes": 4712502
+    },
+    "local-anon://p-5643660b782365422afb31bb": {
+      "sha256": "20d4c87d7882dc494f25fa6a8dfdf5c945418bb7769c49049919c551d02c567d",
+      "bytes": 4421226
+    },
+    "local-anon://p-06359954fba0b7de634bf921": {
+      "sha256": "cf298d90250fadc85f3021bc7b29407296324e261f640c23dace55ae8a7eccc9",
+      "bytes": 850997
+    },
+    "local-anon://p-4b1e7451606e6d267fb68991": {
+      "sha256": "7a76c8443fc94df2ab513387fa80903e778ebfd65215e2c49dde9dbac900e1ba",
+      "bytes": 670
+    },
+    "local-anon://p-530f8e6ba231632d4a9c378e": {
+      "sha256": "f2c111de3be303e5377776fde4066cbbfa1190a21571d978380926653f676611",
+      "bytes": 4644240
+    },
+    "local-anon://p-6b897432cfe5005578fd0c98": {
+      "sha256": "4bc8dff09cb3b0e883e76d12a68a8ad9091853dc3aab23fb57cc11bc07d7a6a5",
+      "bytes": 872993
+    },
+    "local-anon://p-03c4e28020a83148092a8c03": {
+      "sha256": "bbfdbbd19156dd34ea0174367abde2e5696f5aee22ef6e51bb991b46a0de176b",
+      "bytes": 851080
+    },
+    "local-anon://p-008e14426b7765f6718956eb": {
+      "sha256": "b1150a0cac87e56dd31133654b807723e856f446e11fe2ce3deb3ead1289c080",
+      "bytes": 9571
+    },
+    "local-anon://p-6d9c26c08f47a2c72a8f52e6": {
+      "sha256": "94b739000b2848dc97c110a0c9544ba14bd3bfeb7af8760bc8f68bab932045d0",
+      "bytes": 2996
+    },
+    "local-anon://p-74a1de95555be14b0fa957d7": {
+      "sha256": "f8d10082ce1afda0d8b3ee61d4e2bea9d57e37754ac3e1b1a5905f715c5a485e",
+      "bytes": 670
+    },
+    "local-anon://p-0d230b49952781d14d4140f4": {
+      "sha256": "3a2d8c2ac94ba9cfd200fc0cef76c11bddb1f5f439df5c374bdc50496b172b31",
+      "bytes": 670
+    },
+    "local-anon://p-ff172ce6bbb162f9b5ed1d74": {
+      "sha256": "93b189203858acd06aebf4286874ca202cb90305c7602ac79b4e7e75ac6328ab",
+      "bytes": 853186
+    },
+    "local-anon://p-5bb27d3f8c4e7fe1c827439a": {
+      "sha256": "7f96c94c7654599fc38749b9a36e1bb94dd7331ce7ba228c23f6baf06b09c5b7",
+      "bytes": 2694
+    },
+    "local-anon://p-c5710d265a8be03b966317ff": {
+      "sha256": "6b78bd5b8b3991dceb166afcd06d1b24596444afd7dc87de9c7a14af3a8bbffb",
+      "bytes": 1450
+    },
+    "local-anon://p-2b31558700c104931d48a8d9": {
+      "sha256": "e4945244e414457b35c5e73f0e5b2bd328c9ab74f2e0a174fbe4e3160376f84d",
+      "bytes": 659
+    },
+    "local-anon://p-672ad1d9c252e0e768216aef": {
+      "sha256": "4f308be0d7ae1f193199b83eb55326c1327af4350eef9d20f46bfa56cd7a2a20",
+      "bytes": 58767885
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "rows": [
+    {
+      "método/sentido": "TVL1/forward",
+      "aceitos / ROI": "54607/66000",
+      "cobertura operacional": 0.8273787878787878,
+      "FB mediana (px)": 0.012857764959335327,
+      "EPE real": null
+    },
+    {
+      "método/sentido": "TVL1/backward",
+      "aceitos / ROI": "54960/66000",
+      "cobertura operacional": 0.8327272727272728,
+      "FB mediana (px)": 0.012847112491726875,
+      "EPE real": null
+    },
+    {
+      "método/sentido": "SEA_RAFT/forward",
+      "aceitos / ROI": "54607/66000",
+      "cobertura operacional": 0.8273787878787878,
+      "FB mediana (px)": 0.0008088168688118458,
+      "EPE real": null
+    },
+    {
+      "método/sentido": "SEA_RAFT/backward",
+      "aceitos / ROI": "54960/66000",
+      "cobertura operacional": 0.8327272727272728,
+      "FB mediana (px)": 0.0008091911440715194,
+      "EPE real": null
+    }
+  ],
+  "rejections_nonexclusive": [
+    {
+      "método/sentido": "TVL1/forward",
+      "rejeição textura": 11393,
+      "rejeição FB": 0,
+      "sem suporte destino": 0
+    },
+    {
+      "método/sentido": "TVL1/backward",
+      "rejeição textura": 11040,
+      "rejeição FB": 0,
+      "sem suporte destino": 0
+    },
+    {
+      "método/sentido": "SEA_RAFT/forward",
+      "rejeição textura": 11393,
+      "rejeição FB": 0,
+      "sem suporte destino": 0
+    },
+    {
+      "método/sentido": "SEA_RAFT/backward",
+      "rejeição textura": 11040,
+      "rejeição FB": 0,
+      "sem suporte destino": 0
+    }
+  ],
+  "thresholds": {
+    "fb_proposed_px": 1.0,
+    "texture_proposed_min_eigenvalue": 1e-06,
+    "texture_window": 5,
+    "texture_sigma": 1,
+    "physical_threshold": null,
+    "decisive_support": null,
+    "real_EPE": null
+  }
+}

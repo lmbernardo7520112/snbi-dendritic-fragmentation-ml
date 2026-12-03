@@ -1,0 +1,122 @@
+[
+  {
+    "arm": "B1",
+    "product": "raw",
+    "branch": "F",
+    "positive_hit": 2964,
+    "positive_total": 5674,
+    "negative_included": 0,
+    "negative_total": 65,
+    "arm_full_criterion": false
+  },
+  {
+    "arm": "B1",
+    "product": "raw",
+    "branch": "C",
+    "positive_hit": 1712,
+    "positive_total": 5674,
+    "negative_included": 0,
+    "negative_total": 65,
+    "arm_full_criterion": false
+  },
+  {
+    "arm": "B1",
+    "product": "raw",
+    "branch": "S",
+    "positive_hit": 5674,
+    "positive_total": 5674,
+    "negative_included": 65,
+    "negative_total": 65,
+    "arm_full_criterion": false
+  },
+  {
+    "arm": "B1",
+    "product": "selected",
+    "branch": "F",
+    "positive_hit": 2953,
+    "positive_total": 5674,
+    "negative_included": 0,
+    "negative_total": 65,
+    "arm_full_criterion": false
+  },
+  {
+    "arm": "B1",
+    "product": "selected",
+    "branch": "C",
+    "positive_hit": 0,
+    "positive_total": 5674,
+    "negative_included": 0,
+    "negative_total": 65,
+    "arm_full_criterion": false
+  },
+  {
+    "arm": "B1",
+    "product": "selected",
+    "branch": "S",
+    "positive_hit": 5674,
+    "positive_total": 5674,
+    "negative_included": 65,
+    "negative_total": 65,
+    "arm_full_criterion": false
+  },
+  {
+    "arm": "B2",
+    "product": "raw",
+    "branch": "F",
+    "positive_hit": 2730,
+    "positive_total": 5674,
+    "negative_included": 0,
+    "negative_total": 65,
+    "arm_full_criterion": false
+  },
+  {
+    "arm": "B2",
+    "product": "raw",
+    "branch": "C",
+    "positive_hit": 2225,
+    "positive_total": 5674,
+    "negative_included": 0,
+    "negative_total": 65,
+    "arm_full_criterion": false
+  },
+  {
+    "arm": "B2",
+    "product": "raw",
+    "branch": "S",
+    "positive_hit": 5641,
+    "positive_total": 5674,
+    "negative_included": 65,
+    "negative_total": 65,
+    "arm_full_criterion": false
+  },
+  {
+    "arm": "B2",
+    "product": "selected",
+    "branch": "F",
+    "positive_hit": 2730,
+    "positive_total": 5674,
+    "negative_included": 0,
+    "negative_total": 65,
+    "arm_full_criterion": false
+  },
+  {
+    "arm": "B2",
+    "product": "selected",
+    "branch": "C",
+    "positive_hit": 2225,
+    "positive_total": 5674,
+    "negative_included": 0,
+    "negative_total": 65,
+    "arm_full_criterion": false
+  },
+  {
+    "arm": "B2",
+    "product": "selected",
+    "branch": "S",
+    "positive_hit": 5641,
+    "positive_total": 5674,
+    "negative_included": 65,
+    "negative_total": 65,
+    "arm_full_criterion": false
+  }
+]

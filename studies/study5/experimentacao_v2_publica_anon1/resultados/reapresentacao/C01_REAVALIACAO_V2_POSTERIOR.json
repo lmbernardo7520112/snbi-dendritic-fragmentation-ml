@@ -1,0 +1,49 @@
+{
+  "rows": [
+    {
+      "produto": "B1 raw",
+      "referência": "V1 histórica607",
+      "recuperados / positivos": "285/607",
+      "taxa negativa": null,
+      "U previsto / U examinado": "8986/212733"
+    },
+    {
+      "produto": "B1 raw",
+      "referência": "V2 posterior1297",
+      "recuperados / positivos": "645/1297",
+      "taxa negativa": null,
+      "U previsto / U examinado": "8626/212043"
+    },
+    {
+      "produto": "B2 raw",
+      "referência": "V1 histórica607",
+      "recuperados / positivos": "607/607",
+      "taxa negativa": null,
+      "U previsto / U examinado": "13774/212733"
+    },
+    {
+      "produto": "B2 raw",
+      "referência": "V2 posterior1297",
+      "recuperados / positivos": "1297/1297",
+      "taxa negativa": null,
+      "U previsto / U examinado": "13084/212043"
+    },
+    {
+      "produto": "SAM imagem",
+      "referência": "V1 histórica607",
+      "recuperados / positivos": "574/607",
+      "taxa negativa": null,
+      "U previsto / U examinado": "1734/1257299"
+    },
+    {
+      "produto": "SAM imagem",
+      "referência": "V2 posterior1297",
+      "recuperados / positivos": "1264/1297",
+      "taxa negativa": null,
+      "U previsto / U examinado": "1044/1256609"
+    }
+  ],
+  "new_training": false,
+  "model_improvement_claim": false,
+  "scope": "per-model examined valid support; not equal-information benchmark"
+}

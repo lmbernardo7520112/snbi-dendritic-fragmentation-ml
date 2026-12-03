@@ -1,0 +1,110 @@
+{
+  "mode": "REAPRESENTACAO_NAO_NEURAL",
+  "json_reads": 49,
+  "npz_reads": 17,
+  "png_reads": 15,
+  "figures_generated": 18,
+  "neural_forwards": 0,
+  "optimizer_updates": 0,
+  "checkpoint_loads": 0,
+  "optional_io": null,
+  "new_flow_fields": 0,
+  "new_human_observations": 0,
+  "denied_imports": [],
+  "denied_checkpoint_opens": 0,
+  "execution_mode": "standard",
+  "mode_validation": {
+    "status": "PASS",
+    "mode": "standard",
+    "parent_checkpoint_loads": 0,
+    "optional_checkpoint_loads": 0,
+    "forwards": 0,
+    "updates": 0
+  },
+  "loaded_neural_modules": [],
+  "historical_counts": {
+    "historical_nominal_B1": {
+      "epochs": 21,
+      "selected_epoch": 6,
+      "train_forwards": 189,
+      "validation_forwards": 84,
+      "evaluation_forwards": 13,
+      "optimizer_updates": 21
+    },
+    "historical_nominal_B2": {
+      "epochs": 59,
+      "selected_epoch": 44,
+      "train_forwards": 531,
+      "validation_forwards": 236,
+      "evaluation_forwards": 13,
+      "optimizer_updates": 59
+    },
+    "FCS_separate_campaign": {
+      "updates": 80,
+      "training_forwards": 1040,
+      "evaluation_forwards": 16
+    },
+    "didactic_213_separate_execution": {
+      "B1_C01_frozen_forwards": 3,
+      "SAM_image_encodings": 3,
+      "SAM_prompt_predictions": 3,
+      "B1_P01_train_forwards": 10,
+      "B1_P01_eval_forwards": 2,
+      "real_optimizer_updates": 10,
+      "B2_forwards": 0,
+      "B2_updates": 0,
+      "SAM_updates": 0
+    },
+    "pilot_existing_fields": {
+      "primary": 24,
+      "sensitivity": 8,
+      "zero_analytic": 12
+    },
+    "independent_test_available": false
+  },
+  "v1_preparation_receipt": {
+    "scope": "this notebook preparation, separate from scientific history and each replay session",
+    "checkpoint_safe_loads": 2,
+    "checkpoint_strict_architecture_loads": 2,
+    "checkpoint_copies_saved": 1,
+    "tensors_compared": 64,
+    "neural_forwards": 0,
+    "backwards": 0,
+    "optimizer_updates": 0,
+    "new_flow_fields": 0,
+    "new_ECC": 0,
+    "new_inferences": 0,
+    "new_training": 0,
+    "new_scientific_segmentation": 0,
+    "transport_calculations": 0,
+    "CVAT_writes": 0,
+    "allowed_non_neural_operations": [
+      "historical-array metric recount",
+      "reference-version union verification",
+      "signed intensity differences and native crops",
+      "existing-flow diagnostics and synthetic-control EPE recount",
+      "published interval arithmetic replay",
+      "figures, fresh-kernel execution and portable validation"
+    ]
+  },
+  "preparation_operations_receipt": {
+    "scope": "preparation of notebookv2; distinct from original scientific training, v1 preparation and current replay/optional I/O",
+    "safe_checkpoint_loads": 2,
+    "strict_state_loads": 2,
+    "checkpoint_copies_saved": 1,
+    "tensor_count": 64,
+    "neural_forwards": 0,
+    "backwards": 0,
+    "optimizer_steps": 0,
+    "new_flow_fields": 0,
+    "new_ECC": 0,
+    "new_inference": 0,
+    "new_training": 0,
+    "new_transport": 0,
+    "CVAT_writes": 0,
+    "io_receipt": "auditoria/io_v2/execucao_preparacao/RECIBO_IO_ESTRITO.json",
+    "optional_mode_validation_io_is_recorded_separately": true
+  },
+  "scientific_state": "DEPENDENCIA_EXPERIMENTAL_EXPLICITA",
+  "colab_remote_tested": false
+}

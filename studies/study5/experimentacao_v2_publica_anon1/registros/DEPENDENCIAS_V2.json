@@ -1,0 +1,15 @@
+{
+  "versions": {
+    "numpy": "1.26.4",
+    "pillow": "10.4.0",
+    "matplotlib": "3.9.2",
+    "ipython": "9.17.1",
+    "nbformat": "5.10.4",
+    "nbclient": "0.10.0",
+    "ipykernel": "6.29.5"
+  },
+  "standard_requires_PyTorch": false,
+  "optional_IO_PyTorch": "2.7.1+cpu locally verified",
+  "clean_installation": false,
+  "remote_Colab_verified": false
+}

@@ -1,0 +1,34 @@
+{
+  "R-tabelas": {
+    "cell_number": 19,
+    "id": "R-tabelas"
+  },
+  "E-exemplo": {
+    "cell_number": 21,
+    "id": "E-exemplo"
+  },
+  "G-nominal": {
+    "cell_number": 26,
+    "id": "G-nominal"
+  },
+  "G-contagemvisual": {
+    "cell_number": 28,
+    "id": "G-contagemvisual"
+  },
+  "G-substituicoes": {
+    "cell_number": 29,
+    "id": "G-substituicoes"
+  },
+  "I-recibo": {
+    "cell_number": 38,
+    "id": "I-recibo"
+  },
+  "I-opcional": {
+    "cell_number": 39,
+    "id": "I-opcional"
+  },
+  "K-matriz-compacta": {
+    "cell_number": 50,
+    "id": "K-matriz-compacta"
+  }
+}

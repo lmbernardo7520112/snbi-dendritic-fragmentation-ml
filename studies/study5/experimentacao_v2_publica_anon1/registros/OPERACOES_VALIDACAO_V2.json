@@ -1,0 +1,23 @@
+{
+  "primary_preparation_io": {
+    "safe_loads": 2,
+    "strict_loads": 2,
+    "copies_saved": 1,
+    "forwards": 0,
+    "receipt": "auditoria/io_v2/execucao_preparacao/RECIBO_IO_ESTRITO.json"
+  },
+  "optional_notebook_validation_io": {
+    "safe_loads": 2,
+    "strict_loads": 2,
+    "copies_saved": 1,
+    "forwards": 0,
+    "receipt": "registros/IO_OPCIONAL_VALIDADO_NO_NOTEBOOK_V2.json"
+  },
+  "standard_final_session": {
+    "checkpoint_loads": 0,
+    "forwards": 0,
+    "updates": 0
+  },
+  "all_mission_new_scientific_training_inference_flow_transport_CVAT": 0,
+  "scope": "Two bounded I/O verifications, explicitly separated. Historic v1 I/O is not counted as a v2 execution."
+}

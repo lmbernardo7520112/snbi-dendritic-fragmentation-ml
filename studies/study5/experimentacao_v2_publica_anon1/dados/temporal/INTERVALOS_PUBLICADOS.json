@@ -1,0 +1,303 @@
+{
+  "schema": "study5.C01.68_69.interval_relative.complement.v1",
+  "status": "COMPLETED_INDEPENDENTLY_VERIFIED_RELATIVE_DIRECTION_UNRESOLVED",
+  "source": {
+    "file": "C01_COMPLEMENTO_INTERVALAR_RB_RELATIVO_20261202_092701/referencias/C01_68_69_RB_RESPOSTAS_2026-12-02T12-13-55.442Z.json",
+    "sha256": "4740ece1b2da43664b5d862cf524de443fe098747b9e167ac337b46517be3e36",
+    "history_index": 4,
+    "registered_record_id": "e3069d16-a26d-4355-8011-c459feb3260f",
+    "recorded_at": "2026-12-02T12:13:54.096Z",
+    "authority": "history[4].response",
+    "draft_identical_to_registered": true,
+    "original_json_scientific_measurements": null
+  },
+  "protocol": {
+    "sha256": "145190f9f9d29cc5df2b5abd631dbefc285b8db9c5280914772d45c843060413",
+    "core_sha256": "98970c74c4859228974c96bce2258aad7718c4e12778c9404c99e2136ff3a0ac",
+    "formula_difference": "[bmin - amax, bmax - amin] per component",
+    "formula_relative": "delta_T - delta_R_B",
+    "temporal_direction": "69 minus 68",
+    "bound_convention": "inclusive native pixel-centre indices [xmin,ymin,xmax,ymax]",
+    "unit": "native pixels per 68-to-69 interval",
+    "x_positive": "right",
+    "y_positive": "down",
+    "propagation": "conservative rectangular set; no presumed correlation",
+    "centres_used": false,
+    "bounds_narrowed": false,
+    "statistical_confidence": false
+  },
+  "human_bounds": {
+    "T": {
+      "68": [
+        1052,
+        696,
+        1066,
+        710
+      ],
+      "69": [
+        1050,
+        685,
+        1069,
+        706
+      ]
+    },
+    "R_B": {
+      "68": [
+        1005,
+        807,
+        1022,
+        825
+      ],
+      "69": [
+        1003,
+        805,
+        1023,
+        828
+      ]
+    }
+  },
+  "T_reproduced_for_consistency_only": {
+    "bounds_xyxy": [
+      -16,
+      -25,
+      17,
+      10
+    ],
+    "delta_x_interval": [
+      -16,
+      17
+    ],
+    "delta_y_interval": [
+      -25,
+      10
+    ],
+    "zero_x_included": true,
+    "zero_y_included": true,
+    "zero_vector_included": true,
+    "compatible_x": [
+      "left",
+      "zero",
+      "right"
+    ],
+    "compatible_y": [
+      "up",
+      "zero",
+      "down"
+    ],
+    "direction_resolved": false,
+    "widths_xy": [
+      33,
+      35
+    ]
+  },
+  "R_B_apparent": {
+    "bounds_xyxy": [
+      -19,
+      -20,
+      18,
+      21
+    ],
+    "delta_x_interval": [
+      -19,
+      18
+    ],
+    "delta_y_interval": [
+      -20,
+      21
+    ],
+    "zero_x_included": true,
+    "zero_y_included": true,
+    "zero_vector_included": true,
+    "compatible_x": [
+      "left",
+      "zero",
+      "right"
+    ],
+    "compatible_y": [
+      "up",
+      "zero",
+      "down"
+    ],
+    "direction_resolved": false,
+    "widths_xy": [
+      37,
+      41
+    ]
+  },
+  "T_relative_to_R_B": {
+    "bounds_xyxy": [
+      -34,
+      -46,
+      36,
+      30
+    ],
+    "delta_x_interval": [
+      -34,
+      36
+    ],
+    "delta_y_interval": [
+      -46,
+      30
+    ],
+    "zero_x_included": true,
+    "zero_y_included": true,
+    "zero_vector_included": true,
+    "compatible_x": [
+      "left",
+      "zero",
+      "right"
+    ],
+    "compatible_y": [
+      "up",
+      "zero",
+      "down"
+    ],
+    "direction_resolved": false,
+    "widths_xy": [
+      70,
+      76
+    ]
+  },
+  "human_observations": {
+    "T": {
+      "comparability": "yes",
+      "detail_verbatim": "No frame 69, reconheço a extremidade inferior da porção candidata pelo seu formato alongado e bastante afunilado, formando uma cauda extensa e tênue. Esse formato sustenta minha leitura de uma terminação comparável à reconhecida no frame 68. A indicação refere-se ao reconhecimento visual da feição; sua posição precisa ainda deve ser delimitada.",
+      "shape_change": "yes",
+      "confusion": {
+        "68": "no",
+        "69": "yes"
+      },
+      "localizability": {
+        "68": "delimited",
+        "69": "delimited"
+      },
+      "location_assistance": {
+        "68": {
+          "origin": "AI_PROPOSAL_REVIEWED_AND_ACCEPTED_BY_USER",
+          "proposal_id": "CHAT_T68_PROPOSTA_01",
+          "original_proposal_bounds": [
+            1052,
+            696,
+            1066,
+            710
+          ],
+          "bound_convention": "inclusive native pixel-centre indices [xmin,ymin,xmax,ymax]",
+          "accepted_at": "2026-12-02T02:50:12.157Z",
+          "independence_established": false
+        },
+        "69": {
+          "origin": "AI_PROPOSAL_ADJUSTED_BY_USER",
+          "proposal_id": "CHAT_T69_PROPOSTA_01",
+          "original_proposal_bounds": [
+            1050,
+            699,
+            1069,
+            720
+          ],
+          "previous_accepted_bounds": [
+            1050,
+            689,
+            1069,
+            710
+          ],
+          "bound_convention": "inclusive native pixel-centre indices [xmin,ymin,xmax,ymax]",
+          "display_refinement_native_xy": [
+            0,
+            -4
+          ],
+          "total_display_translation_native_xy": [
+            0,
+            -14
+          ],
+          "adjustment_source": "agent technical display refinement after human approximate3–5px upward guidance",
+          "human_message_sha256": "b754d43a3d7c54a7bda2c3fdd326a2e5f3ca6175589879463f5e55fe222d8d90",
+          "pending_at_creation": true,
+          "independence_established": false,
+          "accepted_at": "2026-12-02T03:03:11.747Z"
+        }
+      }
+    },
+    "R_B": {
+      "comparability": "yes",
+      "detail_verbatim": "Na região delimitada, reconheço uma mancha de pixels mais claros sobre o tronco, junto à raiz aparente do braço B. No frame 68, essa mancha apresenta um contorno arredondado, semelhante a um pequeno morro. No frame 69, reconheço uma feição comparável pela localização e pelo contraste com a vizinhança, mas ela aparenta ocupar uma extensão maior na imagem, com alteração do contorno. Essa combinação de localização, brilho relativo e configuração sustenta minha associação visual entre os dois frames, embora a forma não permaneça exatamente igual. Minha hipótese é que o aumento aparente esteja relacionado ao crescimento durante a solidificação; essa interpretação não constitui uma confirmação da causa física.",
+      "shape_change": "yes",
+      "confusion": {
+        "68": "no",
+        "69": "no"
+      },
+      "localizability": {
+        "68": "delimited",
+        "69": "delimited"
+      },
+      "location_assistance": {
+        "68": {
+          "origin": "AI_GUIDE_REVIEWED_AND_ACCEPTED_AS_LOCATION_BOUNDS",
+          "proposal_id": "CHAT_RB68_GUIDE_REUSE_01",
+          "original_candidate_bounds": [
+            1005,
+            807,
+            1022,
+            825
+          ],
+          "bound_convention": "inclusive native pixel-centre indices [xmin,ymin,xmax,ymax]",
+          "accepted_at": "2026-12-02T12:13:47.902Z",
+          "independence_established": false
+        },
+        "69": {
+          "origin": "AI_GUIDE_REVIEWED_AND_ACCEPTED_AS_LOCATION_BOUNDS",
+          "proposal_id": "CHAT_RB69_GUIDE_REUSE_01",
+          "original_candidate_bounds": [
+            1003,
+            805,
+            1023,
+            828
+          ],
+          "bound_convention": "inclusive native pixel-centre indices [xmin,ymin,xmax,ymax]",
+          "accepted_at": "2026-12-02T12:13:49.367Z",
+          "independence_established": false
+        }
+      }
+    }
+  },
+  "independent_verification": {
+    "status": "PASS",
+    "file": "registros/VERIFICACAO_INDEPENDENTE.json",
+    "sha256": "f750be4e5ce0277af867ec1e25a2be8698b7c079ff3e138346c1748e8407960d",
+    "native_quadruples_x": 113400,
+    "native_quadruples_y": 150480
+  },
+  "interpretation": {
+    "eligibility_for_interval_calculation": true,
+    "relative_direction_resolved": false,
+    "immobility_inferred": false,
+    "material_identity_established": false,
+    "B_rigidity_assumed": false,
+    "B_immobility_assumed": false,
+    "camera_drift_correction": false,
+    "physical_origin": null,
+    "detachment": null,
+    "depth_overlap_proven": null,
+    "border_crossing": null,
+    "transport": null
+  },
+  "operations": {
+    "new_apparent_R_B_interval": true,
+    "new_relative_interval": true,
+    "T_historical_result_rewritten": false,
+    "new_human_observations": 0,
+    "flow_fields_consulted": false,
+    "new_flow": 0,
+    "ECC": 0,
+    "training": 0,
+    "inference": 0,
+    "segmentation": 0,
+    "mask_changes": 0,
+    "CVAT_writes": 0
+  },
+  "pair": [
+    68,
+    69
+  ],
+  "completed_at_utc": "2026-12-02T12:31:37.267691+00:00",
+  "source_received_file": "C01_ANALISE_INTERVALAR_T_E_REVISAO_RB_20261202_001002/recebimento_humano_RB_20261202_091536/recebidos/C01_68_69_RB_RESPOSTAS_2026-12-02T12-13-55.442Z.json"
+}

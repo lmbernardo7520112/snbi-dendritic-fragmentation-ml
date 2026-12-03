@@ -1,0 +1,146 @@
+{
+  "schema": "study5.flow.pilot.v1",
+  "scientific_authorized": false,
+  "case": "C01",
+  "frames": [
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+  ],
+  "methods": [
+    "TVL1",
+    "SEA_RAFT"
+  ],
+  "pairs": [
+    [
+      64,
+      65
+    ],
+    [
+      65,
+      66
+    ],
+    [
+      66,
+      67
+    ],
+    [
+      67,
+      68
+    ],
+    [
+      68,
+      69
+    ],
+    [
+      69,
+      70
+    ]
+  ],
+  "directions": [
+    "forward",
+    "backward"
+  ],
+  "primary_directional_fields": 24,
+  "sensitivity": {
+    "pair": [
+      65,
+      66
+    ],
+    "perturbations": [
+      "common_offset_2_uint8",
+      "independent_noise_sigma1_seed20261129"
+    ],
+    "directional_fields": 8
+  },
+  "total_future_method_fields": 32,
+  "zero_baseline_fields": 12,
+  "historical_ECC": "read_saved_only",
+  "analysis_xyxy": [
+    970,
+    580,
+    1190,
+    880
+  ],
+  "context_xyxy": [
+    900,
+    520,
+    1240,
+    900
+  ],
+  "padding": {
+    "left": 0,
+    "top": 0,
+    "right": 4,
+    "bottom": 4,
+    "mode": "edge",
+    "valid": false
+  },
+  "vector": {
+    "order": [
+      "dx",
+      "dy"
+    ],
+    "x": "right",
+    "y": "down",
+    "unit": "native_pixel_per_interval",
+    "resize_scale": 0
+  },
+  "tvl1": {
+    "attachment": 15,
+    "tightness": 0.3,
+    "num_warp": 5,
+    "num_iter": 10,
+    "tol": 0.0001,
+    "prefilter": false
+  },
+  "sea": {
+    "source_commit": "9137517ba24e628442aec097d3afe71d03503b75",
+    "checkpoint_revision": "eb97ef34ba5d856c3fa2cdcd073150c057ac8b69",
+    "checkpoint_sha256": "cb8cfbf14c5e0f6734b64add383708b7ff68cc6089a0007c67165d4761346102",
+    "iterations": 4,
+    "scale": 0,
+    "device": "cpu",
+    "dtype": "float32",
+    "threads": 4,
+    "batch": 1
+  },
+  "diagnostics": {
+    "fb_proposed_px": 1.0,
+    "texture_proposed_min_eigenvalue": 1e-06,
+    "texture_window": 5,
+    "texture_sigma": 1,
+    "physical_threshold": null,
+    "decisive_support": null,
+    "real_EPE": null
+  },
+  "budget": {
+    "per_field_seconds": 300,
+    "total_seconds": 7200,
+    "rss_limit_GiB": 8
+  },
+  "scientific_stop": [
+    "authorization_missing_or_mismatch",
+    "hash_or_geometry_failure",
+    "nonfinite_output",
+    "resource_budget",
+    "decisive_support_unobservable_no_positive_conclusion"
+  ],
+  "synthetic": {
+    "seed": 17,
+    "shape": [
+      128,
+      160
+    ],
+    "cases": 12,
+    "directional_calls_per_method": 24,
+    "context_size_probe": [
+      380,
+      340
+    ]
+  }
+}

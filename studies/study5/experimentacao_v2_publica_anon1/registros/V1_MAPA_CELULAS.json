@@ -1,0 +1,272 @@
+[
+  {
+    "index": 0,
+    "id": "abertura",
+    "type": "markdown",
+    "first_line": "# Study5 · Experimentação: Parte 1"
+  },
+  {
+    "index": 1,
+    "id": "preparar",
+    "type": "code",
+    "first_line": "from pathlib import Path"
+  },
+  {
+    "index": 2,
+    "id": "A-perguntas",
+    "type": "markdown",
+    "first_line": "## A · Uma imagem, perguntas diferentes · 4 min"
+  },
+  {
+    "index": 3,
+    "id": "A-panorama",
+    "type": "code",
+    "first_line": "fig,axs=plt.subplots(1,3,figsize=(13,4),layout='constrained')"
+  },
+  {
+    "index": 4,
+    "id": "B-carga",
+    "type": "markdown",
+    "first_line": "## B · Ler antes de medir · 3 min"
+  },
+  {
+    "index": 5,
+    "id": "B-codigo",
+    "type": "code",
+    "first_line": "with Image.open(RAIZ/'dados/base213/ESM1_0068.png') as arquivo:"
+  },
+  {
+    "index": 6,
+    "id": "B-g01",
+    "type": "markdown",
+    "first_line": "### G01/40 · padding e censura"
+  },
+  {
+    "index": 7,
+    "id": "B-validade",
+    "type": "code",
+    "first_line": "G=ap.image('ESM4',40);VG=ap.validity('ESM4');contexto_G=[436,-34,924,454]"
+  },
+  {
+    "index": 8,
+    "id": "C-referencias",
+    "type": "markdown",
+    "first_line": "## C · Rótulo humano e suporte desconhecido · 3 min"
+  },
+  {
+    "index": 9,
+    "id": "C-uniao",
+    "type": "code",
+    "first_line": "v1=ap.arrays('dados/base213/C01_68_referencia.npz');v2=ap.arrays('dados/referencias/C01_68_V2.npz');u1=ap.arrays('dados/referencias/C01_68_U1.npz')['added_positive']"
+  },
+  {
+    "index": 10,
+    "id": "C-p01",
+    "type": "code",
+    "first_line": "P01=ap.arrays('dados/base213/P01_65_referencia.npz');P65=ap.image('ESM4',65);box_P=[845,415,1010,551]"
+  },
+  {
+    "index": 11,
+    "id": "D-modelos",
+    "type": "markdown",
+    "first_line": "## D · O que a rede recebe e devolve? · 4 min"
+  },
+  {
+    "index": 12,
+    "id": "D-canais",
+    "type": "code",
+    "first_line": "hist=ap.arrays('dados/arrays/historical_b1b2_portable.npz')"
+  },
+  {
+    "index": 13,
+    "id": "D-arquitetura",
+    "type": "code",
+    "first_line": "from matplotlib.patches import FancyBboxPatch"
+  },
+  {
+    "index": 14,
+    "id": "D-saidas",
+    "type": "markdown",
+    "first_line": "### Logits, raw, selected e SAM"
+  },
+  {
+    "index": 15,
+    "id": "D-comparar",
+    "type": "code",
+    "first_line": "b1=ap.arrays('dados/execucao213/B1_C01_68.npz');sam=ap.arrays('dados/execucao213/SAM_C01_68.npz');cfg=ap.js('dados/recibos/CONFIGURACAO_FIXA.json')"
+  },
+  {
+    "index": 16,
+    "id": "D-sam-protocolos",
+    "type": "code",
+    "first_line": "sam_temporal=ap.js('dados/recibos/SAM_P01_A1_RECEIPT.json');sam_config=ap.js('dados/recibos/SAM_TEMPORAL_CONFIG.json')"
+  },
+  {
+    "index": 17,
+    "id": "E-perda",
+    "type": "markdown",
+    "first_line": "## E · Que erro é minimizado? · 3 min"
+  },
+  {
+    "index": 18,
+    "id": "E-exemplo",
+    "type": "code",
+    "first_line": "ap.snippet(2)"
+  },
+  {
+    "index": 19,
+    "id": "F-divisao",
+    "type": "markdown",
+    "first_line": "## F · O que foi treino, seleção e avaliação? · 4 min"
+  },
+  {
+    "index": 20,
+    "id": "F-papeis",
+    "type": "code",
+    "first_line": "reserve=set(splits['B2_reserve_sources']);intervention=set(splits['B2_intervention_sources'])"
+  },
+  {
+    "index": 21,
+    "id": "F-curvas",
+    "type": "code",
+    "first_line": "curves=ap.js('dados/recibos/CURVAS_DIDATICAS_HISTORICAS.json')['historical_B1_B2']"
+  },
+  {
+    "index": 22,
+    "id": "G-experimentos",
+    "type": "markdown",
+    "first_line": "## G · Três experiências, três alcances · 6 min"
+  },
+  {
+    "index": 23,
+    "id": "G-nominal",
+    "type": "code",
+    "first_line": "nominal_rows=[]"
+  },
+  {
+    "index": 24,
+    "id": "G-fcs",
+    "type": "markdown",
+    "first_line": "### 2. Ensaio controlado F/C/S"
+  },
+  {
+    "index": 25,
+    "id": "G-fcs-recontagem",
+    "type": "code",
+    "first_line": "fcs=ap.arrays('dados/arrays/fcs_masks_labels_portable.npz');fcs_rows=[]"
+  },
+  {
+    "index": 26,
+    "id": "G-fcs-visual",
+    "type": "code",
+    "first_line": "ctxP=[683,236,1171,724];fig,axs=plt.subplots(1,3,figsize=(12,4),layout='constrained')"
+  },
+  {
+    "index": 27,
+    "id": "G-didatico",
+    "type": "markdown",
+    "first_line": "### 3. Fine-tuning didático original · dez atualizações"
+  },
+  {
+    "index": 28,
+    "id": "G-didatico-resultados",
+    "type": "code",
+    "first_line": "ft=ap.arrays('dados/arrays/didactic_saved_arrays_portable.npz');ft_receipt=ap.js('dados/recibos/DIDATICO_RECONTAGEM.json');ft_rows=[]"
+  },
+  {
+    "index": 29,
+    "id": "H-metricas",
+    "type": "markdown",
+    "first_line": "## H · Métricas: o denominador é parte do resultado · 3 min"
+  },
+  {
+    "index": 30,
+    "id": "H-versoes",
+    "type": "code",
+    "first_line": "b2row=next(r for r in idx['records'] if r['arm']=='B2' and r['identity']=='C01_FAINT_SEGMENT')"
+  },
+  {
+    "index": 31,
+    "id": "I-io",
+    "type": "markdown",
+    "first_line": "## I · Salvar e recarregar: o que foi verificado? · 2 min"
+  },
+  {
+    "index": 32,
+    "id": "I-recibo",
+    "type": "code",
+    "first_line": "io=ap.js('auditoria/modelo_io/verificacao_executada/RECIBO_IO_ESTRITO.json')"
+  },
+  {
+    "index": 33,
+    "id": "I-opcional",
+    "type": "code",
+    "first_line": "REPETIR_IO_ESTRITO=False  # Padrão: NÃO carrega checkpoints. Não requer torch."
+  },
+  {
+    "index": 34,
+    "id": "J-temporal",
+    "type": "markdown",
+    "first_line": "## J · A pergunta temporal e o desfecho atual · 5 min"
+  },
+  {
+    "index": 35,
+    "id": "J-sequencia",
+    "type": "code",
+    "first_line": "fig,axs=plt.subplots(2,4,figsize=(14,8),layout='constrained')"
+  },
+  {
+    "index": 36,
+    "id": "J-limites-visuais",
+    "type": "code",
+    "first_line": "from matplotlib.patches import Rectangle"
+  },
+  {
+    "index": 37,
+    "id": "J-piloto",
+    "type": "markdown",
+    "first_line": "### Piloto TV-L1 / SEA-RAFT: controles não são verdade nas imagens reais"
+  },
+  {
+    "index": 38,
+    "id": "J-controles",
+    "type": "code",
+    "first_line": "synthetic=ap.arrays('dados/temporal/B_translate_contrast_64_inputs.npz');control_rows=[]"
+  },
+  {
+    "index": 39,
+    "id": "J-fluxos-preservados",
+    "type": "code",
+    "first_line": "primary=ap.js('dados/temporal/PRIMARIOS_METRICAS.json');sensitivity=ap.js('dados/temporal/SENSIBILIDADE_METRICAS.json')"
+  },
+  {
+    "index": 40,
+    "id": "J-intervalos",
+    "type": "markdown",
+    "first_line": "### Limites humanos, sem centros inventados"
+  },
+  {
+    "index": 41,
+    "id": "J-aritmetica",
+    "type": "code",
+    "first_line": "fonte=RAIZ/'dados/temporal/RESPOSTA_HUMANA_FINAL.json'"
+  },
+  {
+    "index": 42,
+    "id": "K-conclusao",
+    "type": "markdown",
+    "first_line": "## K · O que foi demonstrado e o que permanece aberto · 1 min"
+  },
+  {
+    "index": 43,
+    "id": "K-contadores",
+    "type": "code",
+    "first_line": "recibo=ap.finish()"
+  },
+  {
+    "index": 44,
+    "id": "apendices",
+    "type": "markdown",
+    "first_line": "## Apêndices · opcional"
+  }
+]

@@ -1,0 +1,1652 @@
+{
+  "schema": "study5.temporal.audit.v1",
+  "scope": "read preserved sources; recalculate masks, diagnostics, synthetic EPE and interval arithmetic only",
+  "native_images": [
+    {
+      "case": "C01",
+      "source": "ESM1",
+      "frame": 64,
+      "path": "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0064.png",
+      "sha256": "f92dbe546db496be5595b6c33d4b9a05199603523323633c0435296fa6597414",
+      "shape_hwc": [
+        1018,
+        1278,
+        3
+      ],
+      "dtype": "uint8",
+      "RGB_equal": true,
+      "historical_B1_context_xyxy": [
+        816,
+        457,
+        1304,
+        945
+      ],
+      "physical_scale_um_per_px": null,
+      "physical_time_s": null,
+      "independent_test": false
+    },
+    {
+      "case": "C01",
+      "source": "ESM1",
+      "frame": 65,
+      "path": "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0065.png",
+      "sha256": "751fb0581c286bf2abe40cfe057206fa9a03c30ca85fb7291a2dd396a33d302b",
+      "shape_hwc": [
+        1018,
+        1278,
+        3
+      ],
+      "dtype": "uint8",
+      "RGB_equal": true,
+      "historical_B1_context_xyxy": [
+        816,
+        457,
+        1304,
+        945
+      ],
+      "physical_scale_um_per_px": null,
+      "physical_time_s": null,
+      "independent_test": false
+    },
+    {
+      "case": "C01",
+      "source": "ESM1",
+      "frame": 66,
+      "path": "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0066.png",
+      "sha256": "e9676fea4a5ac29f37896a8757e7ea8164d0e092d72f8fb680dbc8f73f266896",
+      "shape_hwc": [
+        1018,
+        1278,
+        3
+      ],
+      "dtype": "uint8",
+      "RGB_equal": true,
+      "historical_B1_context_xyxy": [
+        816,
+        457,
+        1304,
+        945
+      ],
+      "physical_scale_um_per_px": null,
+      "physical_time_s": null,
+      "independent_test": false
+    },
+    {
+      "case": "C01",
+      "source": "ESM1",
+      "frame": 67,
+      "path": "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0067.png",
+      "sha256": "84de9578f520bb8f1ab6a8890925f43de8128c3f99f9ac4a4a82752148ca5acc",
+      "shape_hwc": [
+        1018,
+        1278,
+        3
+      ],
+      "dtype": "uint8",
+      "RGB_equal": true,
+      "historical_B1_context_xyxy": [
+        816,
+        457,
+        1304,
+        945
+      ],
+      "physical_scale_um_per_px": null,
+      "physical_time_s": null,
+      "independent_test": false
+    },
+    {
+      "case": "C01",
+      "source": "ESM1",
+      "frame": 68,
+      "path": "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0068.png",
+      "sha256": "27d7bfe182ce98aca788444935a2f8de4e3ab6ecb1f4b506aa11bbf962797a25",
+      "shape_hwc": [
+        1018,
+        1278,
+        3
+      ],
+      "dtype": "uint8",
+      "RGB_equal": true,
+      "historical_B1_context_xyxy": [
+        816,
+        457,
+        1304,
+        945
+      ],
+      "physical_scale_um_per_px": null,
+      "physical_time_s": null,
+      "independent_test": false
+    },
+    {
+      "case": "C01",
+      "source": "ESM1",
+      "frame": 69,
+      "path": "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0069.png",
+      "sha256": "1367b6b6e78e40d10f2c44cf8c637ac95b414820a23ed6bd2b5ea4da55f0e929",
+      "shape_hwc": [
+        1018,
+        1278,
+        3
+      ],
+      "dtype": "uint8",
+      "RGB_equal": true,
+      "historical_B1_context_xyxy": [
+        816,
+        457,
+        1304,
+        945
+      ],
+      "physical_scale_um_per_px": null,
+      "physical_time_s": null,
+      "independent_test": false
+    },
+    {
+      "case": "C01",
+      "source": "ESM1",
+      "frame": 70,
+      "path": "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0070.png",
+      "sha256": "7f0aaa28d2e9f7a34f2a3358b1f351e96fdda710fbb2b767503302e2977970df",
+      "shape_hwc": [
+        1018,
+        1278,
+        3
+      ],
+      "dtype": "uint8",
+      "RGB_equal": true,
+      "historical_B1_context_xyxy": [
+        816,
+        457,
+        1304,
+        945
+      ],
+      "physical_scale_um_per_px": null,
+      "physical_time_s": null,
+      "independent_test": false
+    },
+    {
+      "case": "P01",
+      "source": "ESM4",
+      "frame": 65,
+      "path": "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM4_0065.png",
+      "sha256": "f3e3c8b5cbefd1924cf5465f952b49940d1cd436f4eee8306384e0f864ef0ec2",
+      "shape_hwc": [
+        1012,
+        1278,
+        3
+      ],
+      "dtype": "uint8",
+      "RGB_equal": true,
+      "historical_B1_context_xyxy": [
+        683,
+        236,
+        1171,
+        724
+      ],
+      "physical_scale_um_per_px": null,
+      "physical_time_s": null,
+      "independent_test": false
+    },
+    {
+      "case": "G01",
+      "source": "ESM4",
+      "frame": 40,
+      "path": "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM4_0040.png",
+      "sha256": "218a3669556291bb66693d112fef61275b3ebb7dd0319955f35dc8b5d1c4bc16",
+      "shape_hwc": [
+        1012,
+        1278,
+        3
+      ],
+      "dtype": "uint8",
+      "RGB_equal": true,
+      "historical_B1_context_xyxy": [
+        436,
+        -34,
+        924,
+        454
+      ],
+      "physical_scale_um_per_px": null,
+      "physical_time_s": null,
+      "independent_test": false
+    }
+  ],
+  "acquisitions_reported": [
+    {
+      "id": "ESM1",
+      "modality": "xray_radiography",
+      "acquisition": "bottom_up_anti_parallel",
+      "historical_full_video_frame_count": 294,
+      "current_inspection": "manifest read only; original video not rehashed/decoded"
+    },
+    {
+      "id": "ESM2",
+      "modality": "relative_solute_field",
+      "acquisition": "bottom_up_anti_parallel",
+      "historical_full_video_frame_count": 294,
+      "current_inspection": "manifest read only; original video not rehashed/decoded"
+    },
+    {
+      "id": "ESM3",
+      "modality": "cumulative_fragmentation_annotation",
+      "acquisition": "bottom_up_anti_parallel",
+      "historical_full_video_frame_count": null,
+      "current_inspection": "manifest read only; original video not rehashed/decoded"
+    },
+    {
+      "id": "ESM4",
+      "modality": "xray_radiography",
+      "acquisition": "top_down_parallel",
+      "historical_full_video_frame_count": 395,
+      "current_inspection": "manifest read only; original video not rehashed/decoded"
+    },
+    {
+      "id": "ESM5",
+      "modality": "relative_solute_field",
+      "acquisition": "top_down_parallel",
+      "historical_full_video_frame_count": 395,
+      "current_inspection": "manifest read only; original video not rehashed/decoded"
+    },
+    {
+      "id": "ESM6",
+      "modality": "cumulative_fragmentation_annotation",
+      "acquisition": "top_down_parallel",
+      "historical_full_video_frame_count": null,
+      "current_inspection": "manifest read only; original video not rehashed/decoded"
+    }
+  ],
+  "counts_by_explicit_scope": {
+    "M0": {
+      "manifest_rows": 311,
+      "unique_manifest_paths": 311,
+      "unique_native_source_frame_keys": 311,
+      "by_acquisition": {
+        "ESM1": 151,
+        "ESM4": 160
+      },
+      "inspection": "manifest recounted; 311 image files not opened or rehashed in this audit"
+    },
+    "continuity_selected_case_instances": 9,
+    "continuity_selected_unique_native_images": 9,
+    "continuity_selected_unique_PNG_hashes": 9,
+    "continuity_selected_by_case": {
+      "C01": 7,
+      "P01": 1,
+      "G01": 1
+    },
+    "historical_training_presentations_global": null,
+    "historical_training_presentations_reason": "Must be taken per experiment from execution receipts; no universal count inferred from frame or pixel counts.",
+    "crop_count_in_this_audit": 0,
+    "global_repository_file_count": null,
+    "global_repository_file_count_reason": "Versioned copies, reports and environments do not define an experimental sample denominator."
+  },
+  "references_recounted": {
+    "parent": {
+      "-1": 1300397,
+      "1": 607
+    },
+    "delta_positive": 690,
+    "V2": {
+      "-1": 1299707,
+      "1": 1297
+    },
+    "validity_equal": true,
+    "parent_preserved": true,
+    "derived_later_analysis_not_model_improvement": true,
+    "version_record": "C01_REFERENCIA_SUCESSORA_68_20261130_071906/REGISTRO_REFERENCIA_C01_68_V2.json",
+    "P01_65_separate_support": {
+      "-1": 1292091,
+      "0": 65,
+      "1": 1180
+    }
+  },
+  "G01_recounted": {
+    "native_valid": 1215662,
+    "native_excluded": 77674,
+    "context_xyxy": [
+      436,
+      -34,
+      924,
+      454
+    ],
+    "context_total": 238144,
+    "outside_native": 16592,
+    "native_intersection": 221552,
+    "editorial_invalid_inside": 976,
+    "context_valid": 220576,
+    "contains_membership_labels": false,
+    "censorship": "Upper native-field intersection and crop boundaries do not establish physical terminations. Historical AI observation; no new human adjudication."
+  },
+  "scale_discrepancy": {
+    "historical_report_px": 170,
+    "documented_raster_run_px": 357,
+    "new_raster_recount": [
+      {
+        "path": "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0064.png",
+        "horizontal_dark_runs_x_start_stop_length_y918": [
+          [
+            859,
+            1216,
+            357
+          ]
+        ]
+      },
+      {
+        "path": "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0065.png",
+        "horizontal_dark_runs_x_start_stop_length_y918": [
+          [
+            859,
+            1216,
+            357
+          ]
+        ]
+      },
+      {
+        "path": "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0066.png",
+        "horizontal_dark_runs_x_start_stop_length_y918": [
+          [
+            859,
+            1216,
+            357
+          ]
+        ]
+      },
+      {
+        "path": "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0067.png",
+        "horizontal_dark_runs_x_start_stop_length_y918": [
+          [
+            859,
+            1216,
+            357
+          ]
+        ]
+      },
+      {
+        "path": "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0068.png",
+        "horizontal_dark_runs_x_start_stop_length_y918": [
+          [
+            859,
+            1216,
+            357
+          ]
+        ]
+      },
+      {
+        "path": "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0069.png",
+        "horizontal_dark_runs_x_start_stop_length_y918": [
+          [
+            859,
+            1216,
+            357
+          ]
+        ]
+      },
+      {
+        "path": "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0070.png",
+        "horizontal_dark_runs_x_start_stop_length_y918": [
+          [
+            859,
+            1216,
+            357
+          ]
+        ]
+      },
+      {
+        "path": "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM4_0065.png",
+        "horizontal_dark_runs_x_start_stop_length_y918": [
+          [
+            859,
+            1216,
+            357
+          ]
+        ]
+      },
+      {
+        "path": "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM4_0040.png",
+        "horizontal_dark_runs_x_start_stop_length_y918": [
+          [
+            859,
+            1216,
+            357
+          ]
+        ]
+      }
+    ],
+    "nominal_label_um_reported": 500,
+    "physical_conversion_authorized": false,
+    "use_units": [
+      "px",
+      "px2",
+      "native_px_per_interval"
+    ],
+    "scientific_scale": null
+  },
+  "flow": {
+    "primary": 24,
+    "sensitivity": 8,
+    "zero_analytic": 12,
+    "shape_hwc": [
+      380,
+      340,
+      2
+    ],
+    "origin_xy": [
+      900,
+      520
+    ],
+    "context_xyxy": [
+      900,
+      520,
+      1240,
+      900
+    ],
+    "ROI_xyxy": [
+      970,
+      580,
+      1190,
+      880
+    ],
+    "axis": "H,W,(dx,dy); x right,y down",
+    "units": "native pixels per adjacent frame interval",
+    "primary_recounts": [
+      {
+        "case": "ESM1_64_65",
+        "method": "TVL1",
+        "direction": "forward",
+        "observable": 66000,
+        "accepted": 55061,
+        "coverage": 0.8342575757575758,
+        "p95_magnitude_px": 0.13549046218395228,
+        "real_EPE": null
+      },
+      {
+        "case": "ESM1_64_65",
+        "method": "TVL1",
+        "direction": "backward",
+        "observable": 66000,
+        "accepted": 54911,
+        "coverage": 0.8319848484848484,
+        "p95_magnitude_px": 0.13614591509103774,
+        "real_EPE": null
+      },
+      {
+        "case": "ESM1_64_65",
+        "method": "SEA_RAFT",
+        "direction": "forward",
+        "observable": 66000,
+        "accepted": 55061,
+        "coverage": 0.8342575757575758,
+        "p95_magnitude_px": 0.0014630672812927512,
+        "real_EPE": null
+      },
+      {
+        "case": "ESM1_64_65",
+        "method": "SEA_RAFT",
+        "direction": "backward",
+        "observable": 66000,
+        "accepted": 54911,
+        "coverage": 0.8319848484848484,
+        "p95_magnitude_px": 0.0011224708345253017,
+        "real_EPE": null
+      },
+      {
+        "case": "ESM1_65_66",
+        "method": "TVL1",
+        "direction": "forward",
+        "observable": 66000,
+        "accepted": 54911,
+        "coverage": 0.8319848484848484,
+        "p95_magnitude_px": 0.19236225634813262,
+        "real_EPE": null
+      },
+      {
+        "case": "ESM1_65_66",
+        "method": "TVL1",
+        "direction": "backward",
+        "observable": 66000,
+        "accepted": 54904,
+        "coverage": 0.8318787878787879,
+        "p95_magnitude_px": 0.1972185470163819,
+        "real_EPE": null
+      },
+      {
+        "case": "ESM1_65_66",
+        "method": "SEA_RAFT",
+        "direction": "forward",
+        "observable": 66000,
+        "accepted": 54911,
+        "coverage": 0.8319848484848484,
+        "p95_magnitude_px": 0.0029578716261312275,
+        "real_EPE": null
+      },
+      {
+        "case": "ESM1_65_66",
+        "method": "SEA_RAFT",
+        "direction": "backward",
+        "observable": 66000,
+        "accepted": 54904,
+        "coverage": 0.8318787878787879,
+        "p95_magnitude_px": 0.002927057724446057,
+        "real_EPE": null
+      },
+      {
+        "case": "ESM1_66_67",
+        "method": "TVL1",
+        "direction": "forward",
+        "observable": 66000,
+        "accepted": 54904,
+        "coverage": 0.8318787878787879,
+        "p95_magnitude_px": 0.18420873135328278,
+        "real_EPE": null
+      },
+      {
+        "case": "ESM1_66_67",
+        "method": "TVL1",
+        "direction": "backward",
+        "observable": 66000,
+        "accepted": 54933,
+        "coverage": 0.8323181818181818,
+        "p95_magnitude_px": 0.17191337645053856,
+        "real_EPE": null
+      },
+      {
+        "case": "ESM1_66_67",
+        "method": "SEA_RAFT",
+        "direction": "forward",
+        "observable": 66000,
+        "accepted": 54904,
+        "coverage": 0.8318787878787879,
+        "p95_magnitude_px": 0.0027943085413426154,
+        "real_EPE": null
+      },
+      {
+        "case": "ESM1_66_67",
+        "method": "SEA_RAFT",
+        "direction": "backward",
+        "observable": 66000,
+        "accepted": 54933,
+        "coverage": 0.8323181818181818,
+        "p95_magnitude_px": 0.002777472254820168,
+        "real_EPE": null
+      },
+      {
+        "case": "ESM1_67_68",
+        "method": "TVL1",
+        "direction": "forward",
+        "observable": 66000,
+        "accepted": 54933,
+        "coverage": 0.8323181818181818,
+        "p95_magnitude_px": 0.2585914149880408,
+        "real_EPE": null
+      },
+      {
+        "case": "ESM1_67_68",
+        "method": "TVL1",
+        "direction": "backward",
+        "observable": 66000,
+        "accepted": 54607,
+        "coverage": 0.8273787878787878,
+        "p95_magnitude_px": 0.26123205274343486,
+        "real_EPE": null
+      },
+      {
+        "case": "ESM1_67_68",
+        "method": "SEA_RAFT",
+        "direction": "forward",
+        "observable": 66000,
+        "accepted": 54933,
+        "coverage": 0.8323181818181818,
+        "p95_magnitude_px": 0.003757460194174196,
+        "real_EPE": null
+      },
+      {
+        "case": "ESM1_67_68",
+        "method": "SEA_RAFT",
+        "direction": "backward",
+        "observable": 66000,
+        "accepted": 54607,
+        "coverage": 0.8273787878787878,
+        "p95_magnitude_px": 0.007167658209800716,
+        "real_EPE": null
+      },
+      {
+        "case": "ESM1_68_69",
+        "method": "TVL1",
+        "direction": "forward",
+        "observable": 66000,
+        "accepted": 54607,
+        "coverage": 0.8273787878787878,
+        "p95_magnitude_px": 0.18101242482662194,
+        "real_EPE": null
+      },
+      {
+        "case": "ESM1_68_69",
+        "method": "TVL1",
+        "direction": "backward",
+        "observable": 66000,
+        "accepted": 54960,
+        "coverage": 0.8327272727272728,
+        "p95_magnitude_px": 0.18161306232213972,
+        "real_EPE": null
+      },
+      {
+        "case": "ESM1_68_69",
+        "method": "SEA_RAFT",
+        "direction": "forward",
+        "observable": 66000,
+        "accepted": 54607,
+        "coverage": 0.8273787878787878,
+        "p95_magnitude_px": 0.021851037256419653,
+        "real_EPE": null
+      },
+      {
+        "case": "ESM1_68_69",
+        "method": "SEA_RAFT",
+        "direction": "backward",
+        "observable": 66000,
+        "accepted": 54960,
+        "coverage": 0.8327272727272728,
+        "p95_magnitude_px": 0.0123595024459064,
+        "real_EPE": null
+      },
+      {
+        "case": "ESM1_69_70",
+        "method": "TVL1",
+        "direction": "forward",
+        "observable": 66000,
+        "accepted": 54960,
+        "coverage": 0.8327272727272728,
+        "p95_magnitude_px": 0.13601609170436857,
+        "real_EPE": null
+      },
+      {
+        "case": "ESM1_69_70",
+        "method": "TVL1",
+        "direction": "backward",
+        "observable": 66000,
+        "accepted": 54928,
+        "coverage": 0.8322424242424242,
+        "p95_magnitude_px": 0.1422171361744403,
+        "real_EPE": null
+      },
+      {
+        "case": "ESM1_69_70",
+        "method": "SEA_RAFT",
+        "direction": "forward",
+        "observable": 66000,
+        "accepted": 54960,
+        "coverage": 0.8327272727272728,
+        "p95_magnitude_px": 0.0035558046773076055,
+        "real_EPE": null
+      },
+      {
+        "case": "ESM1_69_70",
+        "method": "SEA_RAFT",
+        "direction": "backward",
+        "observable": 66000,
+        "accepted": 54928,
+        "coverage": 0.8322424242424242,
+        "p95_magnitude_px": 0.005271474388428033,
+        "real_EPE": null
+      }
+    ],
+    "synthetic_forward_EPE_recounts": [
+      {
+        "case": "A_identity",
+        "method": "TVL1",
+        "known_pixels": 20480,
+        "EPE_mean_px": 0.0,
+        "reported_EPE_mean_px": 0.0,
+        "coverage_reported": 1.0,
+        "truth": "synthetic known transformation only"
+      },
+      {
+        "case": "A_identity",
+        "method": "SEA_RAFT",
+        "known_pixels": 20480,
+        "EPE_mean_px": 0.0035960725508630276,
+        "reported_EPE_mean_px": 0.0035960725508630276,
+        "coverage_reported": 1.0,
+        "truth": "synthetic known transformation only"
+      },
+      {
+        "case": "B_translate_contrast_64",
+        "method": "TVL1",
+        "known_pixels": 20066,
+        "EPE_mean_px": 0.011002595536410809,
+        "reported_EPE_mean_px": 0.011002595536410809,
+        "coverage_reported": 0.97216796875,
+        "truth": "synthetic known transformation only"
+      },
+      {
+        "case": "B_translate_contrast_64",
+        "method": "SEA_RAFT",
+        "known_pixels": 20066,
+        "EPE_mean_px": 0.014176292344927788,
+        "reported_EPE_mean_px": 0.014176292344927788,
+        "coverage_reported": 0.9669921875,
+        "truth": "synthetic known transformation only"
+      },
+      {
+        "case": "B_translate_contrast_16",
+        "method": "TVL1",
+        "known_pixels": 20066,
+        "EPE_mean_px": 0.005217735189944506,
+        "reported_EPE_mean_px": 0.005217735189944506,
+        "coverage_reported": 0.972607421875,
+        "truth": "synthetic known transformation only"
+      },
+      {
+        "case": "B_translate_contrast_16",
+        "method": "SEA_RAFT",
+        "known_pixels": 20066,
+        "EPE_mean_px": 0.01969279907643795,
+        "reported_EPE_mean_px": 0.01969279907643795,
+        "coverage_reported": 0.9708984375,
+        "truth": "synthetic known transformation only"
+      },
+      {
+        "case": "B_translate_contrast_4",
+        "method": "TVL1",
+        "known_pixels": 20066,
+        "EPE_mean_px": 1.2101233005523682,
+        "reported_EPE_mean_px": 1.2101233005523682,
+        "coverage_reported": 0.10146484375,
+        "truth": "synthetic known transformation only"
+      },
+      {
+        "case": "B_translate_contrast_4",
+        "method": "SEA_RAFT",
+        "known_pixels": 20066,
+        "EPE_mean_px": 0.7521948218345642,
+        "reported_EPE_mean_px": 0.7521948218345642,
+        "coverage_reported": 0.09736328125,
+        "truth": "synthetic known transformation only"
+      },
+      {
+        "case": "B_translate_contrast_1",
+        "method": "TVL1",
+        "known_pixels": 20066,
+        "EPE_mean_px": 2.185210704803467,
+        "reported_EPE_mean_px": 2.185210704803467,
+        "coverage_reported": 0.0,
+        "truth": "synthetic known transformation only"
+      },
+      {
+        "case": "B_translate_contrast_1",
+        "method": "SEA_RAFT",
+        "known_pixels": 20066,
+        "EPE_mean_px": 1.0900174379348755,
+        "reported_EPE_mean_px": 1.0900174379348755,
+        "coverage_reported": 0.0,
+        "truth": "synthetic known transformation only"
+      },
+      {
+        "case": "B_translate_contrast_0",
+        "method": "TVL1",
+        "known_pixels": 20066,
+        "EPE_mean_px": 2.2360682487487793,
+        "reported_EPE_mean_px": 2.2360682487487793,
+        "coverage_reported": 0.0,
+        "truth": "synthetic known transformation only"
+      },
+      {
+        "case": "B_translate_contrast_0",
+        "method": "SEA_RAFT",
+        "known_pixels": 20066,
+        "EPE_mean_px": 6.794027328491211,
+        "reported_EPE_mean_px": 6.794027328491211,
+        "coverage_reported": 0.0,
+        "truth": "synthetic known transformation only"
+      },
+      {
+        "case": "C_intensity_only",
+        "method": "TVL1",
+        "known_pixels": 20480,
+        "EPE_mean_px": 0.3128592371940613,
+        "reported_EPE_mean_px": 0.3128592371940613,
+        "coverage_reported": 0.986962890625,
+        "truth": "synthetic known transformation only"
+      },
+      {
+        "case": "C_intensity_only",
+        "method": "SEA_RAFT",
+        "known_pixels": 20480,
+        "EPE_mean_px": 0.002830209443345666,
+        "reported_EPE_mean_px": 0.002830209443345666,
+        "coverage_reported": 0.99853515625,
+        "truth": "synthetic known transformation only"
+      },
+      {
+        "case": "D_tip_growth",
+        "method": "TVL1",
+        "known_pixels": 19580,
+        "EPE_mean_px": 0.0023926054127514362,
+        "reported_EPE_mean_px": 0.0023926054127514362,
+        "coverage_reported": 0.86396484375,
+        "truth": "synthetic known transformation only"
+      },
+      {
+        "case": "D_tip_growth",
+        "method": "SEA_RAFT",
+        "known_pixels": 19580,
+        "EPE_mean_px": 0.01052050944417715,
+        "reported_EPE_mean_px": 0.01052050944417715,
+        "coverage_reported": 0.8431640625,
+        "truth": "synthetic known transformation only"
+      },
+      {
+        "case": "E_overlapping_layers",
+        "method": "TVL1",
+        "known_pixels": 17171,
+        "EPE_mean_px": 0.8756977319717407,
+        "reported_EPE_mean_px": 0.8756977319717407,
+        "coverage_reported": 0.187744140625,
+        "truth": "synthetic known transformation only"
+      },
+      {
+        "case": "E_overlapping_layers",
+        "method": "SEA_RAFT",
+        "known_pixels": 17171,
+        "EPE_mean_px": 0.5551134943962097,
+        "reported_EPE_mean_px": 0.5551134943962097,
+        "coverage_reported": 0.14384765625,
+        "truth": "synthetic known transformation only"
+      },
+      {
+        "case": "F_noise_blur_quantization",
+        "method": "TVL1",
+        "known_pixels": 20066,
+        "EPE_mean_px": 0.06716978549957275,
+        "reported_EPE_mean_px": 0.06716978549957275,
+        "coverage_reported": 0.96943359375,
+        "truth": "synthetic known transformation only"
+      },
+      {
+        "case": "F_noise_blur_quantization",
+        "method": "SEA_RAFT",
+        "known_pixels": 20066,
+        "EPE_mean_px": 0.020292825996875763,
+        "reported_EPE_mean_px": 0.020292825996875763,
+        "coverage_reported": 0.9666015625,
+        "truth": "synthetic known transformation only"
+      },
+      {
+        "case": "G_field_entry_exit",
+        "method": "TVL1",
+        "known_pixels": 19456,
+        "EPE_mean_px": 2.485902786254883,
+        "reported_EPE_mean_px": 2.485902786254883,
+        "coverage_reported": 0.148583984375,
+        "truth": "synthetic known transformation only"
+      },
+      {
+        "case": "G_field_entry_exit",
+        "method": "SEA_RAFT",
+        "known_pixels": 19456,
+        "EPE_mean_px": 0.01496784295886755,
+        "reported_EPE_mean_px": 0.01496784295886755,
+        "coverage_reported": 0.934228515625,
+        "truth": "synthetic known transformation only"
+      },
+      {
+        "case": "H_artificial_context_size",
+        "method": "TVL1",
+        "known_pixels": 128102,
+        "EPE_mean_px": 0.009857527911663055,
+        "reported_EPE_mean_px": 0.009857527911663055,
+        "coverage_reported": 0.988343653250774,
+        "truth": "synthetic known transformation only"
+      },
+      {
+        "case": "H_artificial_context_size",
+        "method": "SEA_RAFT",
+        "known_pixels": 128102,
+        "EPE_mean_px": 0.008684728294610977,
+        "reported_EPE_mean_px": 0.008684728294610977,
+        "coverage_reported": 0.9896052631578948,
+        "truth": "synthetic known transformation only"
+      }
+    ],
+    "conclusion": "C: evidence insufficient for relative motion using fixed recipe; not immobility, material identity, detachment, or transport. Later human recognition is assisted and does not retroactively establish dense flow truth.",
+    "real_EPE": null,
+    "physical_accuracy": null,
+    "coverage_is_accuracy": false,
+    "new_fields": 0,
+    "decision_source": {
+      "schema": "study5.scientific.decision.v1",
+      "decision": "C",
+      "author": "IA — análise técnica dos resultados, não adjudicação humana",
+      "execution_status": "COMPLETED",
+      "technical_failure": false,
+      "reason": "Dependência do método e sensibilidade documentadas; sem correspondência humana defensável ou suporte decisivo definido para sustentar movimento relativo da extensão aB.",
+      "motion_absent": null,
+      "material_identity": null,
+      "origin_from_B": null,
+      "physical_detachment": null,
+      "transport": null,
+      "real_EPE": null,
+      "decisive_coverage": null,
+      "hypotheses_preserved": [
+        "H1",
+        "H2_depth_overlap",
+        "H3",
+        "H4",
+        "global_drift"
+      ],
+      "B": "human-confirmed approximate location on65 of originally AI guide only",
+      "new_human_reviewed_frames": [],
+      "human_review_question": "C01_FLOW_Q01_CORRESPONDENCIA_65_68",
+      "automatic_retries": false,
+      "authorization_launches_consumed": 1,
+      "scientific_calls": 32
+    }
+  },
+  "interval_reproduction": {
+    "authority": "history[4].response",
+    "registered_id": "e3069d16-a26d-4355-8011-c459feb3260f",
+    "bounds_inclusive_pixel_centres": {
+      "T": {
+        "68": [
+          1052,
+          696,
+          1066,
+          710
+        ],
+        "69": [
+          1050,
+          685,
+          1069,
+          706
+        ]
+      },
+      "R_B": {
+        "68": [
+          1005,
+          807,
+          1022,
+          825
+        ],
+        "69": [
+          1003,
+          805,
+          1023,
+          828
+        ]
+      }
+    },
+    "delta_69_minus_68": {
+      "T": [
+        -16,
+        -25,
+        17,
+        10
+      ],
+      "R_B": [
+        -19,
+        -20,
+        18,
+        21
+      ],
+      "relative": [
+        -34,
+        -46,
+        36,
+        30
+      ]
+    },
+    "probabilistic": false,
+    "centres_used": false,
+    "new_observations": 0,
+    "conclusion": "Esta tentativa não resolve uma direção relativa na precisão disponível."
+  },
+  "semantics": {
+    "A_to_B": "A guide rejected by human; B accepted as approximate location only in frame65. Guide pixels are not target labels; no propagation.",
+    "T67": "Approximate region confirmed; termination indeterminate; review closed.",
+    "T68_T69": "Human comparable apparent termination after AI proposal/adjustment; shape changed and69confounding noted; location limits, not contour or material path.",
+    "R_B": "Human comparable bright patch near apparent B root; larger/different shape in69; growth is human hypothesis, not verified physical cause; stationary or rigid B not established."
+  },
+  "figures_existing": [
+    "TRILHA3_214_215_CONTINUIDADE_20261129/figuras/05_G01_DIAGNOSTICO_ESPACIAL.png",
+    "C01_REFERENCIA_SUCESSORA_68_20261130_071906/SUCESSORA_E_ACRESCIMOS.png",
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/CONTRASTE_E_COBERTURA.png",
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/ARMADILHAS_ARTIFICIAIS.png",
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/vistas/ESM1_65_66_forward_comparacao.png",
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/vistas/ESM1_68_69_forward_comparacao.png",
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/vistas/SENSIBILIDADE_noise1_forward.png",
+    "C01_COMPLEMENTO_INTERVALAR_RB_RELATIVO_20261202_092701/INTERVALOS_APARENTES_RELATIVOS.png"
+  ],
+  "minimum_temporal_package_sources": [
+    "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0064.png",
+    "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0065.png",
+    "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0066.png",
+    "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0067.png",
+    "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0068.png",
+    "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0069.png",
+    "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0070.png",
+    "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM4_0065.png",
+    "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM4_0040.png",
+    "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/C01_68_referencia.npz",
+    "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/P01_65_referencia.npz",
+    "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/editorial_masks.json",
+    "TRILHA3_214_215_CONTINUIDADE_20261129/resultados/G01_40_SUPORTE_GEOMETRICO.npz",
+    "C01_REFERENCIA_SUCESSORA_68_20261130_071906/referencia/REFERENCIA_C01_68_V2.npz",
+    "C01_REFERENCIA_SUCESSORA_68_20261130_071906/referencia/DELTA_U1_690.npz",
+    "C01_COMPLEMENTO_INTERVALAR_RB_RELATIVO_20261202_092701/referencias/C01_68_69_RB_RESPOSTAS_2026-12-02T12-13-55.442Z.json",
+    "C01_COMPLEMENTO_INTERVALAR_RB_RELATIVO_20261202_092701/RESULTADO_INTERVALAR_DERIVADO.json",
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/primarios/METRICAS.json",
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/sensibilidade/METRICAS.json",
+    "TRILHA3_214_215_CONTINUIDADE_20261129/figuras/05_G01_DIAGNOSTICO_ESPACIAL.png",
+    "C01_REFERENCIA_SUCESSORA_68_20261130_071906/SUCESSORA_E_ACRESCIMOS.png",
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/CONTRASTE_E_COBERTURA.png",
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/ARMADILHAS_ARTIFICIAIS.png",
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/vistas/ESM1_65_66_forward_comparacao.png",
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/vistas/ESM1_68_69_forward_comparacao.png",
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/vistas/SENSIBILIDADE_noise1_forward.png",
+    "C01_COMPLEMENTO_INTERVALAR_RB_RELATIVO_20261202_092701/INTERVALOS_APARENTES_RELATIVOS.png",
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_65_66_TVL1_forward.npz",
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/B_translate_contrast_64_TVL1_forward.npz",
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_65_66_SEA_RAFT_forward.npz",
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/B_translate_contrast_64_SEA_RAFT_forward.npz",
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/B_translate_contrast_64_inputs.npz"
+  ],
+  "source_manifest": {
+    "TRILHA3_214_215_CONTINUIDADE_20261129/MANIFESTO_DADOS_E_EXPOSICAO.json": {
+      "sha256": "3df3249763a55249474b4a8e1104922c75fb41ade860850cc03e6c8bf451af0c",
+      "bytes": 12959,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0064.png": {
+      "sha256": "f92dbe546db496be5595b6c33d4b9a05199603523323633c0435296fa6597414",
+      "bytes": 822264,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0065.png": {
+      "sha256": "751fb0581c286bf2abe40cfe057206fa9a03c30ca85fb7291a2dd396a33d302b",
+      "bytes": 821743,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0066.png": {
+      "sha256": "e9676fea4a5ac29f37896a8757e7ea8164d0e092d72f8fb680dbc8f73f266896",
+      "bytes": 821663,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0067.png": {
+      "sha256": "84de9578f520bb8f1ab6a8890925f43de8128c3f99f9ac4a4a82752148ca5acc",
+      "bytes": 821943,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0068.png": {
+      "sha256": "27d7bfe182ce98aca788444935a2f8de4e3ab6ecb1f4b506aa11bbf962797a25",
+      "bytes": 822858,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0069.png": {
+      "sha256": "1367b6b6e78e40d10f2c44cf8c637ac95b414820a23ed6bd2b5ea4da55f0e929",
+      "bytes": 822106,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0070.png": {
+      "sha256": "7f0aaa28d2e9f7a34f2a3358b1f351e96fdda710fbb2b767503302e2977970df",
+      "bytes": 823778,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM4_0065.png": {
+      "sha256": "f3e3c8b5cbefd1924cf5465f952b49940d1cd436f4eee8306384e0f864ef0ec2",
+      "bytes": 645367,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM4_0040.png": {
+      "sha256": "218a3669556291bb66693d112fef61275b3ebb7dd0319955f35dc8b5d1c4bc16",
+      "bytes": 400699,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/C01_68_referencia.npz": {
+      "sha256": "c1de0cd8e0de96ef5adbcb20fb8e9e97a0b1cc9dd2fcbbff0802f9c8ee5d0407",
+      "bytes": 8026,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "C01_REFERENCIA_SUCESSORA_68_20261130_071906/referencia/REFERENCIA_C01_68_V2.npz": {
+      "sha256": "4bc45cce22cd1bd527e86596ced6144b77c4090035a82b97cf313850d874afe7",
+      "bytes": 7852,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "C01_REFERENCIA_SUCESSORA_68_20261130_071906/referencia/DELTA_U1_690.npz": {
+      "sha256": "209534b842cd985d314dc00f0128fac048577cfcf66c60c8b4834483efdeccf7",
+      "bytes": 1730,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "C01_REFERENCIA_SUCESSORA_68_20261130_071906/REGISTRO_REFERENCIA_C01_68_V2.json": {
+      "sha256": "a8c1011b987905dc03821289e57bf9261a0e3d371e99cc9fd26b5fbe403c5f0f",
+      "bytes": 1454,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "C01_REFERENCIA_SUCESSORA_68_20261130_071906/referencia/REFERENCIA_C01_68_V2.json": {
+      "sha256": "01e4af80ab5de5215be980a34b918fea1db5f946b0ce82082087207c7bfd3211",
+      "bytes": 10078,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/P01_65_referencia.npz": {
+      "sha256": "8faeb8bc0bf832afc0499e130948040272c8a473ade47307df849d836fa5dcff",
+      "bytes": 7817,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/editorial_masks.json": {
+      "sha256": "92df1edf30fb9dda0ae7ceb77ac6cb3f10922ca874f28de2287b2352accbe73e",
+      "bytes": 3262,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "TRILHA3_214_215_CONTINUIDADE_20261129/resultados/G01_40_SUPORTE_GEOMETRICO.npz": {
+      "sha256": "d32fda88c0197dc765bff9a49e8c1d8b46117209641022cd3de92d0e86b8a4fc",
+      "bytes": 936,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "TRILHA3_214_215_CONTINUIDADE_20261129/resultados/DIAGNOSTICO_ESPACIAL_G01_40.json": {
+      "sha256": "ce2a9a97a639757737ad474af00003fbbbdb09694e49276f3d7057e0de8a87a7",
+      "bytes": 2252,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "TRILHA3_214_215_CONTINUIDADE_20261129/registros/COUNCIL_A_FISICA.md": {
+      "sha256": "a30f20b8c651fc08ae9289d67e4f542d0b61d9097f2b4852d02b36e05d9c1079",
+      "bytes": 19752,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/DECISAO_CIENTIFICA.json": {
+      "sha256": "896cf1dc6d9254a21da74e61638c9aa4733247d3426e5e23ed7a6c286be21502",
+      "bytes": 965,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/RELATORIO_CIENTIFICO_C01.md": {
+      "sha256": "aa68cf8f5f4f4a6b03627cb83ed2345587276c9670066a6390743444926a76df",
+      "bytes": 8610,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/METRICS.json": {
+      "sha256": "f85a9278e52a6f9d226436de73b4e7c14fcc3beadcddfaa70af981f72b66baf1",
+      "bytes": 24694,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_64_65_TVL1_forward.npz": {
+      "sha256": "8c67f3f465272920b34600ff50e060b88e4558397258ee3c3995586e2af08c9b",
+      "bytes": 2736951,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_64_65_TVL1_backward.npz": {
+      "sha256": "5cd746e734afe0574d8904269f4432e94c8329598199d63d68fc5786c460f605",
+      "bytes": 2735535,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_64_65_SEA_RAFT_forward.npz": {
+      "sha256": "0589087761a36d116ce26c348fd831c12c7d592693b33e194341d3d3794c15fb",
+      "bytes": 5557092,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_64_65_SEA_RAFT_backward.npz": {
+      "sha256": "cc309dc7c75b7e384b3df886b63c2bcb4d63c01be063a3a33d1fc3f715f15fd8",
+      "bytes": 5532045,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_65_66_TVL1_forward.npz": {
+      "sha256": "f84fdeba8df1b0c87a83dd17c4d22168c8756f5589412ed79915a8c350559166",
+      "bytes": 2746771,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_65_66_TVL1_backward.npz": {
+      "sha256": "ea9fa88501fcbf975e78a28eb797989598815b60472e2b18c099ee2e07d5c560",
+      "bytes": 2746108,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_65_66_SEA_RAFT_forward.npz": {
+      "sha256": "3f36128c960717ed5bbfcbfcb217363e1e1718d7c587988ca8ee36507ef8c3ee",
+      "bytes": 5604325,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_65_66_SEA_RAFT_backward.npz": {
+      "sha256": "bf0828b349392f18b9afdb26ac63a4a2c8b6d5c4f938bed1f859ddfc1d147f94",
+      "bytes": 5616531,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_66_67_TVL1_forward.npz": {
+      "sha256": "2d7b96743a4cdcba75251b928e600d550b04d6758570b7fc400ae1123a3dff27",
+      "bytes": 2745446,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_66_67_TVL1_backward.npz": {
+      "sha256": "198c307bdfeb0cf756d0fc07c47893aa8d53b8cf1465db32b2b12f40030abf08",
+      "bytes": 2747821,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_66_67_SEA_RAFT_forward.npz": {
+      "sha256": "eb0a491401345cbcd29df8739acd7a1ab563b9a4f0749b905adc61fd67de37d3",
+      "bytes": 5659763,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_66_67_SEA_RAFT_backward.npz": {
+      "sha256": "2b726ba9e3c7729225a5a68fe3c9a9c44cc01f8afaee8df85e1471cf457f0a03",
+      "bytes": 5642644,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_67_68_TVL1_forward.npz": {
+      "sha256": "3e178f8faca8dc8e6ca1699ab59f2a1d8139bdd6c6b445f8def79133a49233d0",
+      "bytes": 2744543,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_67_68_TVL1_backward.npz": {
+      "sha256": "7844f0f0239415a743774660cae66a324d68a37d4dea6889d1b8ad42beb93ee0",
+      "bytes": 2744653,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_67_68_SEA_RAFT_forward.npz": {
+      "sha256": "1fc6dcbcf7d7203e47ae0de262996352fb224d6fc4d00ff7e531c430ff855e4c",
+      "bytes": 5668721,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_67_68_SEA_RAFT_backward.npz": {
+      "sha256": "4e95021b454ef243171f161b68a5819ee1c93859d2028cd65b76a751f7764b1f",
+      "bytes": 5735729,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_68_69_TVL1_forward.npz": {
+      "sha256": "7777e7bb8b0d2bd1026bd341cf6d46722a5033ced024ea603edd1585bc56b011",
+      "bytes": 2745146,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_68_69_TVL1_backward.npz": {
+      "sha256": "220419d7d740699d007510409f8fa74df72d5c5e2e94f06d899abc188d285dbd",
+      "bytes": 2745357,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_68_69_SEA_RAFT_forward.npz": {
+      "sha256": "3cf6962089594af8e5a6e7394a71fc1130829ddda687f1ad00c913bd5be3e9bf",
+      "bytes": 5721380,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_68_69_SEA_RAFT_backward.npz": {
+      "sha256": "d70cfe3996b4e8bc07f58891c20df6f8e2fa64c9d554993f4e4ae4d2f05005ce",
+      "bytes": 5752462,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_69_70_TVL1_forward.npz": {
+      "sha256": "7d133bbdc2c484e04ae19d076c2edfbd8a679358ca10fc8e15e4860ef648604d",
+      "bytes": 2736788,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_69_70_TVL1_backward.npz": {
+      "sha256": "51a7578d37f853631ebcc3ccd84e29e07d065d834a776e30ca68f13766b25639",
+      "bytes": 2737049,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_69_70_SEA_RAFT_forward.npz": {
+      "sha256": "4a2b2bea745b6a9878545f64beb12cc88472fe633c94a1080e4825a6066d1d8f",
+      "bytes": 5652758,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_69_70_SEA_RAFT_backward.npz": {
+      "sha256": "6ecd627b7895cfb1ea38e825d7aade880d43c23080ca2e3483bbaa06df701d15",
+      "bytes": 5660186,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_64_65_ZERO_backward.npz": {
+      "sha256": "8288af5ef53a522d5ccd9bd70af511bfb35591ac22a96a4487b27981b8af53d3",
+      "bytes": 1600,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_64_65_ZERO_forward.npz": {
+      "sha256": "8288af5ef53a522d5ccd9bd70af511bfb35591ac22a96a4487b27981b8af53d3",
+      "bytes": 1600,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_65_66_ZERO_backward.npz": {
+      "sha256": "8288af5ef53a522d5ccd9bd70af511bfb35591ac22a96a4487b27981b8af53d3",
+      "bytes": 1600,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_65_66_ZERO_forward.npz": {
+      "sha256": "8288af5ef53a522d5ccd9bd70af511bfb35591ac22a96a4487b27981b8af53d3",
+      "bytes": 1600,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_66_67_ZERO_backward.npz": {
+      "sha256": "8288af5ef53a522d5ccd9bd70af511bfb35591ac22a96a4487b27981b8af53d3",
+      "bytes": 1600,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_66_67_ZERO_forward.npz": {
+      "sha256": "8288af5ef53a522d5ccd9bd70af511bfb35591ac22a96a4487b27981b8af53d3",
+      "bytes": 1600,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_67_68_ZERO_backward.npz": {
+      "sha256": "8288af5ef53a522d5ccd9bd70af511bfb35591ac22a96a4487b27981b8af53d3",
+      "bytes": 1600,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_67_68_ZERO_forward.npz": {
+      "sha256": "8288af5ef53a522d5ccd9bd70af511bfb35591ac22a96a4487b27981b8af53d3",
+      "bytes": 1600,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_68_69_ZERO_backward.npz": {
+      "sha256": "8288af5ef53a522d5ccd9bd70af511bfb35591ac22a96a4487b27981b8af53d3",
+      "bytes": 1600,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_68_69_ZERO_forward.npz": {
+      "sha256": "8288af5ef53a522d5ccd9bd70af511bfb35591ac22a96a4487b27981b8af53d3",
+      "bytes": 1600,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_69_70_ZERO_backward.npz": {
+      "sha256": "8288af5ef53a522d5ccd9bd70af511bfb35591ac22a96a4487b27981b8af53d3",
+      "bytes": 1600,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_69_70_ZERO_forward.npz": {
+      "sha256": "8288af5ef53a522d5ccd9bd70af511bfb35591ac22a96a4487b27981b8af53d3",
+      "bytes": 1600,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/METRICS.json": {
+      "sha256": "248e5251afd811c0cce727b6b9660810038572ec1a78e90bb648b28760c4a2ff",
+      "bytes": 60903,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/A_identity_inputs.npz": {
+      "sha256": "3efb71ec928f058a377ed9bda3a28d842bb3235acb630e7c08c365184c1935e5",
+      "bytes": 143373,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/A_identity_TVL1_forward.npz": {
+      "sha256": "5816a06f46a3c3b0ef0eaed653bf3b84851fe11e69948a6f4b696497c7122797",
+      "bytes": 74304,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/A_identity_SEA_RAFT_forward.npz": {
+      "sha256": "bf508651450eb4887b8b2141dd0cae465ff80908dbd777b38fe263dc314af0bb",
+      "bytes": 890511,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/B_translate_contrast_64_inputs.npz": {
+      "sha256": "7f9c5cde511f89c8729f9f976d0d1873a1769bd82b697e96ff7d6f457f443923",
+      "bytes": 142503,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/B_translate_contrast_64_TVL1_forward.npz": {
+      "sha256": "d91be3e9dad0a19fd83efe23b5af303f8c20428b9ac800bd5feeb97ba8299e2f",
+      "bytes": 410687,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/B_translate_contrast_64_SEA_RAFT_forward.npz": {
+      "sha256": "de709d6b7c73f1d1947d7c492fb3256b591b1f86a5cf7b24d740ec16822fc015",
+      "bytes": 879221,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/B_translate_contrast_16_inputs.npz": {
+      "sha256": "55e4d6783bd59fd5f2f2bc739fe642bafc94af449ed92c1d66869b80aeebeeba",
+      "bytes": 135639,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/B_translate_contrast_16_TVL1_forward.npz": {
+      "sha256": "d54067281df8bef51f08aa5ea595031d02f94aa3f2e521fc917784cc03b7d1d2",
+      "bytes": 396244,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/B_translate_contrast_16_SEA_RAFT_forward.npz": {
+      "sha256": "63ee03860eef1fd943501924eba6fd5f59cccd3c3f74eea40d0bc5e3306b4848",
+      "bytes": 878006,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/B_translate_contrast_4_inputs.npz": {
+      "sha256": "b87b563c67e33b84deaf5bd92a4fcc3b0bb4128b36ed563838b77d3b9fab0ede",
+      "bytes": 124322,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/B_translate_contrast_4_TVL1_forward.npz": {
+      "sha256": "e7c898d9a5f57e4efd09c12a873f3ec5aebec94e49c34a864aba5f7f4a6bf2ed",
+      "bytes": 427457,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/B_translate_contrast_4_SEA_RAFT_forward.npz": {
+      "sha256": "24d665480103fbfaa87e87a402e958d9def0d6967d1897400707bfba731916a4",
+      "bytes": 888430,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/B_translate_contrast_1_inputs.npz": {
+      "sha256": "8accd973beddc6059e416c3c0bcb67ec44930cfaa995f3e7cc5394b503ed9f11",
+      "bytes": 114215,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/B_translate_contrast_1_TVL1_forward.npz": {
+      "sha256": "0b6172f9c209ffd10b99b985af869747941fd9341538eaf467694af0c3d7ee98",
+      "bytes": 427702,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/B_translate_contrast_1_SEA_RAFT_forward.npz": {
+      "sha256": "a8d95dfcd837c5f8e433f657e125721f3a4467f080c8465db4400cfe5a58d4b9",
+      "bytes": 896694,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/B_translate_contrast_0_inputs.npz": {
+      "sha256": "901323379a93a87917f57a61e02ca3d30bfcf0ce71a9558227ec864606837a31",
+      "bytes": 1918,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/B_translate_contrast_0_TVL1_forward.npz": {
+      "sha256": "68f0f99b2a910e0385f620ff2e334b967e8b26ecf01a6b1fcd8ea02c28f43b33",
+      "bytes": 1870,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/B_translate_contrast_0_SEA_RAFT_forward.npz": {
+      "sha256": "93973d53fce9f6f584bf6948dab89c928ae2fb0a8e88281e5425bc90e78772c9",
+      "bytes": 791698,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/C_intensity_only_inputs.npz": {
+      "sha256": "7ce901539b7af359f097a72cb795d8cf09ddc4f4760c309fd7e22d406a83675a",
+      "bytes": 138508,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/C_intensity_only_TVL1_forward.npz": {
+      "sha256": "90609049a9b57fb5d52eca362ed478adf1d8e26a0cb2007f0c67f6df194693e0",
+      "bytes": 441586,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/C_intensity_only_SEA_RAFT_forward.npz": {
+      "sha256": "56750454eab7733c09b1e2371b8df91dc43ddcb57ce1b5f193f99b0ba55a8235",
+      "bytes": 887482,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/D_tip_growth_inputs.npz": {
+      "sha256": "82c2cc6eba70b8c002f9ca2ad239c4e5f49206059ad19a0bc2c75d5c7c682b30",
+      "bytes": 132111,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/D_tip_growth_TVL1_forward.npz": {
+      "sha256": "3824bc2758cd6011e6c53a7429f9594b3ac7f4f0dcc5510875ebc0ed9840e0cb",
+      "bytes": 427080,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/D_tip_growth_SEA_RAFT_forward.npz": {
+      "sha256": "2712b23aa090df3c0821c7880802d5495704cf62e14e387c9ca8f902e4b6473a",
+      "bytes": 911301,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/E_overlapping_layers_inputs.npz": {
+      "sha256": "c9287654d266edfc7df679e4e8956970a192eb377d96e05cf3aeff493778692b",
+      "bytes": 27375,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/E_overlapping_layers_TVL1_forward.npz": {
+      "sha256": "3ace4ecba316a2cdbdacbb1afdcfec24f6542970767c972b10dc0a95f18b5dcd",
+      "bytes": 279451,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/E_overlapping_layers_SEA_RAFT_forward.npz": {
+      "sha256": "1cbd66e0757754af9dac03e39209c157f789dc755310e7f5e09f3af68acfbf67",
+      "bytes": 829453,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/F_noise_blur_quantization_inputs.npz": {
+      "sha256": "bc20a868dce72ca07df4c150432b4eafdb2159331a2f8f3b09cd5c1ad1474ace",
+      "bytes": 86972,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/F_noise_blur_quantization_TVL1_forward.npz": {
+      "sha256": "914bd6018d98a72cb19009935893e1bc3ae48eb37660db033b780a4267558bdc",
+      "bytes": 430322,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/F_noise_blur_quantization_SEA_RAFT_forward.npz": {
+      "sha256": "68d056d682d56fdaadc6264a340288f3f718dd45da97b33f3e170915828cf504",
+      "bytes": 886280,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/G_field_entry_exit_inputs.npz": {
+      "sha256": "19a741077228ece6132e78a0348dcf5dc80803802d99dbfeed1dcde86c7b6ca0",
+      "bytes": 140425,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/G_field_entry_exit_TVL1_forward.npz": {
+      "sha256": "8b47969529c2aef22a483b77bf3d348678166a95e356a5ddb175cb37a041c8a6",
+      "bytes": 442668,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/G_field_entry_exit_SEA_RAFT_forward.npz": {
+      "sha256": "6b4a116529d222d29cb51a9f67316baa7dcbfacbc42f3de0c5b417826ae6b12f",
+      "bytes": 888977,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/H_artificial_context_size_inputs.npz": {
+      "sha256": "f6966631552d2cae87a5980075b7eedb7fe67d347fbb9aa68aa1e6be564c0b4c",
+      "bytes": 894277,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/H_artificial_context_size_TVL1_forward.npz": {
+      "sha256": "6456902dea6969bc874240c9832440c22026cd223b224a3161cf460f9cbfd8a5",
+      "bytes": 2587676,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/H_artificial_context_size_SEA_RAFT_forward.npz": {
+      "sha256": "1e370a4387fd8b5fe98787bf84d776e6ae0b0b43702e6f11f5264f5886222054",
+      "bytes": 5437497,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/src/study5_flow/runner.py": {
+      "sha256": "9707310562946b46ba100e7df90af08b8f2f3ba8ebd7c24760a0abc91fc3e606",
+      "bytes": 9103,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/src/study5_flow/geometry.py": {
+      "sha256": "df8f0b4f85d057a0bbed1180cd8ffd0528470e1afdb3ffae36c7d20e489da67c",
+      "bytes": 2486,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/LEIA_ME_CONTROLES.md": {
+      "sha256": "3aaa2c658a837a92b5b966a27bfe937ca16751d7fdfb2228e265c9fb158a297b",
+      "bytes": 3862,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "C01_COMPLEMENTO_INTERVALAR_RB_RELATIVO_20261202_092701/referencias/C01_68_69_RB_RESPOSTAS_2026-12-02T12-13-55.442Z.json": {
+      "sha256": "4740ece1b2da43664b5d862cf524de443fe098747b9e167ac337b46517be3e36",
+      "bytes": 32051,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "C01_COMPLEMENTO_INTERVALAR_RB_RELATIVO_20261202_092701/RESULTADO_INTERVALAR_DERIVADO.json": {
+      "sha256": "5dc6e1bbfcdf2509e9ed2f895e1ccafd7d363802a53c28e77051937c231d864a",
+      "bytes": 8732,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "C01_ENCERRAMENTO_T67_20261201_182706/T67_VIGENTE.json": {
+      "sha256": "6fc05f985b7d12dc45583cb3c98317986af43dcc4e57814395cb10dbcb28071a",
+      "bytes": 1355,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "TRILHA3_214_215_CONTINUIDADE_20261129/revisao_assistida/received_statements/C01_REJEICAO_A_20261129_182926/MENSAGEM_HUMANA_LITERAL.txt": {
+      "sha256": "b8e6fdc243c9b40cb0353ca56f84e9b9dc71d5c9fd9f1fa2ec1c3d7ae9a9a610",
+      "bytes": 1080,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "TRILHA3_214_215_CONTINUIDADE_20261129/revisao_assistida/received_statements/C01_CONFIRMACAO_B_20261129_183655/MENSAGEM_HUMANA.txt": {
+      "sha256": "8679ed3ad00ed9742fc41fbe2b0cd3eb2c5a23171f5bc161fcb44a60d16ef6b1",
+      "bytes": 2034,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "m0/manifestos/frames.json": {
+      "sha256": "03113ebe3def5b8e01962bcdb3d1c027e3603953dbc61166372c106ad02aa2e5",
+      "bytes": 401460,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "m0/manifestos/sources.json": {
+      "sha256": "ae69673e890fb72df1bcac8f713d9d606e75a99d72d75fb25570c9a763493c2c",
+      "bytes": 21037,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "TRILHA3_214_215_CONTINUIDADE_20261129/figuras/05_G01_DIAGNOSTICO_ESPACIAL.png": {
+      "sha256": "e8f2389190debb80850fc61eb7ae5159ca234c3635e363c5de45bf64b37c3d3a",
+      "bytes": 310867,
+      "inspection": "existing_figure_file_hashed; not_new_observation"
+    },
+    "C01_REFERENCIA_SUCESSORA_68_20261130_071906/SUCESSORA_E_ACRESCIMOS.png": {
+      "sha256": "9913c102ff569a4d9ac3e77038d487a8cb5f916b4a0f916a07210e3ef60109a2",
+      "bytes": 95999,
+      "inspection": "existing_figure_file_hashed; not_new_observation"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/CONTRASTE_E_COBERTURA.png": {
+      "sha256": "bd7db283c809640b8d9141f205fe9aa5eaf35b6f38fbd3bba8f1be74a3567abe",
+      "bytes": 82593,
+      "inspection": "existing_figure_file_hashed; not_new_observation"
+    },
+    "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/ARMADILHAS_ARTIFICIAIS.png": {
+      "sha256": "dc2cd46cce294788048c79b4c73430f04fa5fd04e945950b2a1a427a34f0c1c4",
+      "bytes": 712036,
+      "inspection": "existing_figure_file_hashed; not_new_observation"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/vistas/ESM1_65_66_forward_comparacao.png": {
+      "sha256": "94ed6586ae785492b9040ee7d24846e19fc172e045e342f1b0c34bca61f3a3a0",
+      "bytes": 691098,
+      "inspection": "existing_figure_file_hashed; not_new_observation"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/vistas/ESM1_68_69_forward_comparacao.png": {
+      "sha256": "9f081848ed318d5bb313250ce6092b0a483c304bc4d4d1234cbbd8f256603dc6",
+      "bytes": 739850,
+      "inspection": "existing_figure_file_hashed; not_new_observation"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/vistas/SENSIBILIDADE_noise1_forward.png": {
+      "sha256": "06c8a59714f2bbe0d374c5da8f1212a7ea10f117994e1875e3e8df4c0212f0a6",
+      "bytes": 656213,
+      "inspection": "existing_figure_file_hashed; not_new_observation"
+    },
+    "C01_COMPLEMENTO_INTERVALAR_RB_RELATIVO_20261202_092701/INTERVALOS_APARENTES_RELATIVOS.png": {
+      "sha256": "8c956f4ad01eebb639d9c7572593cb05e7d619dada13d49e3775a18af6dd6fdb",
+      "bytes": 87568,
+      "inspection": "existing_figure_file_hashed; not_new_observation"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/primarios/METRICAS.json": {
+      "sha256": "9d4a8cfe7c7a46bf86c410a12a00feede0525b1a95bb40e5075d48ea9e28ed7d",
+      "bytes": 18442,
+      "inspection": "direct_document_or_array_inspection"
+    },
+    "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/sensibilidade/METRICAS.json": {
+      "sha256": "a9f6bb013c290220c4abf3e532c12ef3390a6003ac1a5d60d977213fff26c77f",
+      "bytes": 6255,
+      "inspection": "direct_document_or_array_inspection"
+    }
+  },
+  "operations_current_audit": {
+    "unique_native_images_loaded": 9,
+    "native_image_load_calls": 18,
+    "preserved_estimated_flow_arrays_loaded": 48,
+    "analytic_zero_arrays_loaded": 12,
+    "new_flow": 0,
+    "new_ECC": 0,
+    "training": 0,
+    "inference": 0,
+    "new_segmentation": 0,
+    "transport": 0,
+    "CVAT_writes": 0,
+    "human_reviews_reopened": 0
+  },
+  "source_preservation_rechecked_after_audit": {
+    "all_unchanged": true,
+    "files": 116
+  }
+}

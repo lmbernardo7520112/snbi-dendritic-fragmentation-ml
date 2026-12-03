@@ -1,0 +1,18 @@
+{
+  "status": "INSPECTED",
+  "figure_count": 20,
+  "interpretation_count": 20,
+  "table_preview": "registros/INSPECAO_TABELAS_V2.html",
+  "browser_screenshot": "registros/INSPECAO_TABELAS_V2.png",
+  "Chrome_viewport": [
+    1000,
+    4600
+  ],
+  "horizontal_overflow": false,
+  "direct_new_figure_review": "18_contagens_suporte_nominal.png",
+  "canonical_source_formulas_reviewed": true,
+  "loss_terms_separated_from_total_label": true,
+  "scientific_image_intensities_or_native_geometry_changed": false,
+  "no_generative_images_used": true,
+  "not_a_new_human_observational_review": true
+}

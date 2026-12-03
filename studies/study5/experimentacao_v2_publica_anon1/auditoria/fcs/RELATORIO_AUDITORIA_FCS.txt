@@ -1,0 +1,220 @@
+AUDITORIA DE ARRAYS CONGELADOS — F/C/S, B1/B2 E AJUSTE DIDÁTICO
+
+Escopo executado nesta preparação: leitura de código, JSON/JSONL e arrays existentes;
+recontagem e aritmética; extração/compressão de cópias para apresentação. Nenhum
+modelo foi importado/carregado, nenhum forward/backward/optimizer.step foi feito.
+Nenhum campo de movimento, ECC, transporte, referência ou tarefa CVAT foi alterado.
+Fontes históricas inspecionadas foram conferidas novamente por SHA-256 ao final.
+
+RESULTADO CENTRAL RECONTADO
+
+A reserva F/C/S contém 5.674 positivos e 65 negativos dirigidos, todos válidos no
+recorte [683,236,1171,724] (488×488). Cada frame tem 238.144 pixels válidos.
+Blocos: 65–66, com 2.687 positivos; 73–74, com 2.987 positivos. O macro primário
+é a média simples de duas frações de bloco; não é a razão micro de somas.
+
+                  F raw macro     C raw macro     S raw macro    S−C pp       S−F pp
+B1                52,192225%       30,104052%      100,000000%    69,895948    47,807775
+B2                48,247213%       39,367804%       99,425175%    60,057371    51,177961
+
+Micro positivos: B1 F=2964/5674; C=1712/5674; S=5674/5674.
+                  B2 F=2730/5674; C=2225/5674; S=5641/5674.
+Negativos dirigidos, tanto raw quanto selected: F=0/65; C=0/65; S=65/65 em
+ambos os braços. Critério completo NÃO ATINGIDO pelos dois braços. A guarda
+de não aumentar inclusão nos negativos falha contra F e C. Ganho de positivos,
+ausência de perda por bloco e macro selected não pior são verdadeiros.
+
+Ausência de negativos no bloco 73–74 é denominador zero, taxa null. Não é 0%.
+Predições em unknown são incidências não adjudicadas, não falsos positivos
+comprovados. Unknown somado na reserva, raw/selected:
+B1 F=30496/9282; C=498673/0; S=469980/434727.
+B2 F=11249/4990; C=150537/2470; S=107124/19626.
+B1-S selected toca a borda nos quatro frames. B1-C selected é vazio nos quatro,
+apesar de recuperar 1.712 positivos em raw. Isso não é desaparecimento físico.
+
+FONTES PRIMÁRIAS E FORMAS
+
+Referências nativas:
+CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/referencias/
+  ESM4_00{65,66,73,74,82,83,91,92}_DERIVADA_ABERTA.npz
+labels int8 [1012,1278], valid bool [1012,1278]; inválido tem labels=-1.
+O recorte contém todos os positivos e negativos documentados por frame.
+
+F histórico congelado:
+CONSOLIDACAO_DIAGNOSTICO_P01_20261110_172543/insumos/predicoes_congeladas/
+  {B1,B2}/{65,66,73,74}.npz
+
+C/S executados:
+CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/
+  EXECUTOR_FCS_20261111_095626/runs/piloto_fcs_01/
+  {B1_C,B1_S,B2_C,B2_S}/PRED_{65,66,73,74}.npz
+logits float32, raw/selected/valid bool [488,488]. Raw == (logits>=0)&valid foi
+conferido em todos os 24 produtos; selected é subconjunto de raw. A validade
+coincide exatamente com o recorte da referência. Todos os 48 registros
+frame/produto coincidem nas quatro contagens principais com os JSON históricos.
+
+Contrato exato:
+CAMPANHA_FINAL_ASSISTIDA_CVAT_20261110_225059/
+  EXECUTOR_FCS_20261111_095626/config/MANIFESTO_PAPEIS_ENSAIO.json
+  EXECUTOR_FCS_20261111_095626/config/MANIFESTO_SUPORTE_COMPARACAO.json
+  EXECUTOR_FCS_20261111_095626/config/PLANO_EXECUCAO.json
+
+F=referência histórica congelada; C=otimização adicional da base;
+S=supervisão localizada. Os eventos TRAIN_COMMITTED/STEP_COMMITTED/
+RESERVE_COMMITTED nos quatro EVENTOS.jsonl foram contados diretamente:
+por candidato 260 forwards de treino, 20 atualizações, 4 avaliações;
+total 1.040 forwards de treino, 80 atualizações, 16 avaliações.
+Não houve curva de validação a cada update: reserva avaliada só no final fixo20.
+CURVAS_REAIS.json preserva eventos por unidade; não os transforma em uma curva
+fictícia de validação. Misturar perdas de unidades com pesos distintos exige
+explicitar o agregado; prefira as curvas históricas e a curva didática reais.
+
+SPLITS E EXPOSIÇÃO
+
+Reserva interna exposta F/C/S: 65,66,73,74. Intervenção: 82,83,91,92.
+União B2 reserva: 63–68 e 71–76; intervenção: 80–85 e 89–94.
+Interseção vazia entre esses papéis na campanha, verificada nos registros.
+Não é teste independente: mesma aquisição ESM4, resultados e exposição histórica
+já conhecidos; omissões83/91 já motivavam a intervenção. SAM temporal ancorado80
+e propagado65–110 cruza ambos os papéis. Disjunção B2 local não apaga isso.
+
+Banco nominal histórico:
+experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/
+  banco_comparavel_v1/BANCO_COMPARAVEL.json
+  banco_comparavel_v1/ENTRADAS.json
+9 TRAIN de ESM1, 5 identidades, centros27/40/68/80; 4 validações retrospectivas
+de ESM4, 3 identidades, centros40/60/80. B1 tem4/3 imagens únicas treino/VAL;
+B2 tem20/15 frames-fonte únicos, com aquisição incorporada à chave.
+TRAIN B2 ESM1:25–29,38–42,66–70,78–82. VAL B2 ESM4:38–42,58–62,78–82.
+São aquisições diferentes; números iguais não identificam o mesmo arquivo.
+Os registros completos de identidades, grupos, recortes e arquivos-fonte estão
+em SPLITS_AUDITADOS.json. Todos os 26 NPZ preparados e 26 predições nominais
+foram lidos e TP/FP diretamente conferidos. Sem teste independente elegível.
+
+CURVAS E MÉTRICAS NOMINAIS HISTÓRICAS
+
+Curvas reais completas e recibos, inspecionados diretamente:
+experimento_integrado/fechamento_cientifico_v2/revisao_escopo_segmentacao_v1/
+  execucao_b1b2_v1/RESULTADOS.json [arms.B1.curve, arms.B2.curve]
+Também existem MODELOS/SEGMENTATION_SCOPE_1/{B1,B2}/curve.json e receipt.json.
+As curvas foram copiadas em CURVAS_REAIS.json, sem reconstrução por valor final.
+B1:21 épocas/updates, melhor6,189 forwards treino,84 validação,13 pós-fit.
+B2:59 épocas/updates, melhor44,531 forwards treino,236 validação,13 pós-fit.
+Contagens derivadas da extensão das curvas e do motor 9TRAIN/4VAL por época;
+correspondem aos recibos preservados. Não são imagens independentes.
+
+Recontagem nas predições salvas e rótulos preparados:
+                    TRAIN Dice macro/micro         VAL Dice macro/micro
+B1                  0,629585 / 0,603413             0,534621 / 0,518120
+B2                  0,981872 / 0,991334             0,657173 / 0,610718
+Suporte conhecido por braço: TRAIN7214 positivos/40831 negativos;
+VAL4757 positivos/35279 negativos. Macro=média unidades→identidades→grupos;
+neste banco cada split tem um único grupo. São métricas CONDICIONAIS AO
+SUPORTE CONHECIDO DIRIGIDO, nunca Dice/IoU globais de contorno completo.
+Recuperação positiva micro VAL: B1=0,577044; B2=0,562960.
+Maior Dice B2 não implica maior recuperação dos positivos neste suporte.
+Perda VAL recalculada dos logits com float64:
+B1=1,329876472319807; B2=1,032916304709412, coerente com float32 histórico.
+Detalhes TP/FP/FN/TN e caminhos estão em HISTORICO_B1_B2_RECONTAGEM.json.
+
+AJUSTE DIDÁTICO SEPARADO
+
+Arrays primários inspecionados diretamente:
+TRILHA3_213_REVISAO_V2_20261122_134346/resultados/
+  FT_P01_antes.npz; FT_P01_depois.npz
+Cada arquivo contém logits float32, labels int8, valid bool [488,488].
+O logits antes é exatamente igual ao F/B1/frame65 preservado.
+As máscaras raw/selected reapresentadas foram derivadas de logits congelados:
+limiar>=0; componente8 contendo prompt nativo(928,490), local(245,254),
+depois interseção valid. Isso reproduz o código e todas as contagens publicadas;
+não é inferência ou execução da rede. Nenhum rótulo ou logit foi modificado.
+
+P01/65, mesmo exemplo usado no ajuste:
+antes:669/1180 positivos=56,694915%; negativos0/65; unknown raw7771/selected2455.
+depois:1134/1180=96,101695%; negativos1/65=1,538462%; unknown147573/145932.
+Não é validação independente, nem avaliação em C01.
+
+Log real: resultados/FT_P01_UPDATES.jsonl, exatamente10linhas updates1..10.
+Perdas antes de cada passo:
+[0.9444091320,0.9039825201,0.8644950986,0.8461247683,0.8202942014,
+ 0.7721070647,0.7485746741,0.7052351832,0.6957855821,0.6671679020].
+A última foi medida ANTES do update10. A perda após update10 foi0.6963581443.
+Plote a última em x=10, e a sequência antes dos passos em x=0..9.
+Não desenhe curva de validação: existe somente avaliação no próprio exemplo.
+Contadores históricos didáticos:10 forwards treino,10 updates,2 forwards eval.
+Mantenha-os separados dos1.040/80/16 do F/C/S.
+
+Código literal: codigo_original/aula_v1.py:23–27 e136–166, inspecionado.
+Encoder exige requires_grad=False, decoder/up/head=True; m.enc.eval() no loop.
+Recebimento FT_P01_CONCLUIDO.json e DIFERENCAS_PESOS.json relata32tensores de
+encoder iguais e32tensores treináveis alterados; 537201 parâmetros totais,
+242721 treináveis. Nesta auditoria isso é relato de comparação preservada,
+NÃO comparação nova dos checkpoints (nenhum foi carregado).
+
+CÓDIGO ESSENCIAL PARA O NOTEBOOK
+
+    pos = (labels == 1) & valid
+    neg = (labels == 0) & valid
+    unk = (labels < 0) & valid
+    recovered = int((pred & pos).sum())
+    included = int((pred & neg).sum())
+    recovery = recovered / pos.sum() if pos.any() else None
+    negative_fraction = included / neg.sum() if neg.any() else None
+    unknown_predicted = int((pred & unk).sum())
+
+Macro primário F/C/S:
+    macro = (hits_65_66 / 2687 + hits_73_74 / 2987) / 2
+    gain_pp = 100 * (macro_S - macro_comparator)
+
+Perda efetiva literal em src/core.py:29–37:
+    known=y>=0
+    if not bool(known.any()):raise ValueError('no known label')
+    terms=[]
+    for cls in (0,1):
+      k=y==cls
+      if bool(k.any()):terms.append(F.binary_cross_entropy_with_logits(z[k],y[k].float()))
+    zz=z[known];yy=y[known].float();pr=zz.sigmoid()
+    return torch.stack(terms).mean()+1-(2*(pr*yy).sum()+1e-6)/(pr.sum()+yy.sum()+1e-6)
+Exibir como fonte histórica, sem executar torch no percurso padrão.
+Classes ausentes são omitidas na média BCE; unknown excluído antes das reduções;
+estabilizador1e−6 no Dice suave. Perda não é acurácia nem Dice global.
+Em src/nominal.py:145–151, os9forwards/backwards ponderados precedem1opt.step;
+na demonstração didática1forward/backward precede cada step. Não fundir loops.
+
+ARQUIVOS PORTÁTEIS MÍNIMOS RECOMENDADOS
+
+fcs_masks_labels_portable.npz (134.840 bytes): extrações exatas de labels e valid
+por frame, além de raw/selected de B1/B2×F/C/S×4frames. Chaves labels_65,
+valid_65, B1_F_65_raw etc. Permite recontagem completa apenas com NumPy;
+dispensa logits/pesos/PyTorch. Proveniência integral em FONTES_INSPECIONADAS.json
+e FCS_RECONTAGEM.json; estas são cópias derivadas, não novos resultados de rede.
+
+didactic_saved_arrays_portable.npz (1.741.045 bytes): logits originais antes/depois,
+labels/valid originais e máscaras derivadas recontadas. Chaves antes_logits,
+depois_update10_logits, antes_raw, antes_selected, depois_update10_raw,
+depois_update10_selected, labels, valid. Não precisa SciPy para reapresentação.
+
+CURVAS_REAIS.json: histórico B1/B2 completo,10losses didáticos e último loss após
+passo; os eventos F/C/S por unidade são apêndice opcional. Pode-se criar cópia
+menor removendo fcs_per_unit_training_events, com proveniência registrada.
+FCS_RECONTAGEM.json, DIDATICO_RECONTAGEM.json, SPLITS_AUDITADOS.json e
+HISTORICO_B1_B2_RECONTAGEM.json: resultados verificáveis sem modelos.
+
+Para figura: imagem nativa m2/casos_transicao/frames/ESM4_0065.png e se possível
+0066/0073/0074; referência e predição compartilham o recorte nativo acima.
+A cópia v2/dados/ESM4_0065.png também serve, após hash conferido pelo empacotador.
+Preservar o original ao lado do overlay e distinguir positivos, negativos,
+unknown e validade. No main notebook bastam NumPy/Pillow/Matplotlib; a auditoria
+recontar_fcs.py usa SciPy apenas para reproduzir a seleção histórica didática.
+
+ALCANCE DIRETO E SOMENTE RELATADO
+
+Direto nesta preparação: bytes/hash, arrays, formas/tipos, suporte e contagens,
+igualdades de validade/limiar, comparação com tabelas, eventos e curvas JSON,
+código histórico, fórmula e métricas derivadas, disjunção de índices B2.
+Relatado por registros preservados: computação científica originalmente ocorrida,
+autoria humana, anterior exposição visual, pesos de encoder iguais após ajuste.
+Não houve observação da execução histórica em tempo real, atestação externa,
+nova comparação de pesos, autenticação de autor, inferência ou treino nesta tarefa.
+Disjunção local, novos hashes e aritmética independente não são teste científico
+independente. Nenhum destes resultados demonstra transporte físico.

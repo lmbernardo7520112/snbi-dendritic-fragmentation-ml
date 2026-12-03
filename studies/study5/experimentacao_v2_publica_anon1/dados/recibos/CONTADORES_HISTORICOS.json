@@ -1,0 +1,40 @@
+{
+  "historical_nominal_B1": {
+    "epochs": 21,
+    "selected_epoch": 6,
+    "train_forwards": 189,
+    "validation_forwards": 84,
+    "evaluation_forwards": 13,
+    "optimizer_updates": 21
+  },
+  "historical_nominal_B2": {
+    "epochs": 59,
+    "selected_epoch": 44,
+    "train_forwards": 531,
+    "validation_forwards": 236,
+    "evaluation_forwards": 13,
+    "optimizer_updates": 59
+  },
+  "FCS_separate_campaign": {
+    "updates": 80,
+    "training_forwards": 1040,
+    "evaluation_forwards": 16
+  },
+  "didactic_213_separate_execution": {
+    "B1_C01_frozen_forwards": 3,
+    "SAM_image_encodings": 3,
+    "SAM_prompt_predictions": 3,
+    "B1_P01_train_forwards": 10,
+    "B1_P01_eval_forwards": 2,
+    "real_optimizer_updates": 10,
+    "B2_forwards": 0,
+    "B2_updates": 0,
+    "SAM_updates": 0
+  },
+  "pilot_existing_fields": {
+    "primary": 24,
+    "sensitivity": 8,
+    "zero_analytic": 12
+  },
+  "independent_test_available": false
+}

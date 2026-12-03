@@ -1,0 +1,104 @@
+{
+  "model": "SAM2.1 Hiera Tiny",
+  "image_encodings": 3,
+  "prompt_predictions": 3,
+  "optimizer_updates": 0,
+  "parent_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+  "seconds": 4.566472410000642,
+  "rows": [
+    {
+      "frame": 65,
+      "source": "ESM1",
+      "seconds": 1.2862251980004658,
+      "scores": [
+        0.5149800777435303,
+        0.02267424948513508,
+        0.14521093666553497
+      ],
+      "selected_index": 0,
+      "selected_score": 0.5149800777435303,
+      "mask_area_valid": 1247433,
+      "point": [
+        [
+          1058,
+          700
+        ]
+      ],
+      "box": null,
+      "native_shape": [
+        1018,
+        1278
+      ],
+      "network_shape": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "frame": 68,
+      "source": "ESM1",
+      "seconds": 1.2566866300003312,
+      "scores": [
+        0.005119044799357653,
+        0.6797097325325012,
+        0.13379471004009247
+      ],
+      "selected_index": 1,
+      "selected_score": 0.6797097325325012,
+      "mask_area_valid": 2308,
+      "point": [
+        [
+          1058,
+          700
+        ]
+      ],
+      "box": null,
+      "native_shape": [
+        1018,
+        1278
+      ],
+      "network_shape": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "frame": 70,
+      "source": "ESM1",
+      "seconds": 1.2824548589996994,
+      "scores": [
+        0.36905741691589355,
+        0.03765483945608139,
+        0.11386775970458984
+      ],
+      "selected_index": 0,
+      "selected_score": 0.36905741691589355,
+      "mask_area_valid": 1202377,
+      "point": [
+        [
+          1058,
+          700
+        ]
+      ],
+      "box": null,
+      "native_shape": [
+        1018,
+        1278
+      ],
+      "network_shape": [
+        1024,
+        1024
+      ]
+    }
+  ],
+  "postprocessing": "disabled explicitly; zero holes/sprinkles; logit>0; no CUDA extension required",
+  "config_sha256": "04ed7bce13844de383b044d84f72ebfcc6eecef8203177a21fe25e8736d7985a",
+  "artifacts": {
+    "resultados/SAM_C01_65.npz": "f2c111de3be303e5377776fde4066cbbfa1190a21571d978380926653f676611",
+    "resultados/SAM_C01_68.npz": "20d4c87d7882dc494f25fa6a8dfdf5c945418bb7769c49049919c551d02c567d",
+    "resultados/SAM_C01_70.npz": "786a16a0218442fe92a6e608a56c00258b2699c0073dcff7e5d6c3d21096caa5"
+  },
+  "peak_process_rss_MiB": 1158.62109375,
+  "scientific_code_ast_sha256": "d09cf4d5bc31d408eab682aaf7cd2504b8daf1948b2c0e11a7b7f55ad8d611fd",
+  "scientific_code_binding_provenance": "Derived after run by AST comparison against registros/aula_EXECUTADA_ORIGINAL.py; original and final scientific functions identical. Not claimed as original runtime telemetry."
+}

@@ -1,0 +1,674 @@
+{
+  "schema": "STUDY5_213_V1_FIXED_BEFORE_REAL_MODELS",
+  "seed": 17,
+  "device": "cpu",
+  "dtype": "float32",
+  "threads": 4,
+  "C01": {
+    "source": "ESM1",
+    "frames": [
+      65,
+      68,
+      70
+    ],
+    "context": [
+      816,
+      457,
+      1304,
+      945
+    ],
+    "positive": [
+      [
+        1058,
+        700
+      ]
+    ],
+    "negative": [],
+    "prompt_origin": "historical derivative of human TRAIN annotation C01/68, already exposed; copied unchanged to all independent frames; not blind inference"
+  },
+  "P01": {
+    "source": "ESM4",
+    "frame": 65,
+    "context": [
+      683,
+      236,
+      1171,
+      724
+    ],
+    "positive": [
+      [
+        928,
+        490
+      ]
+    ],
+    "negative": [
+      [
+        975,
+        510
+      ],
+      [
+        899,
+        480
+      ]
+    ],
+    "exposure": "development previously exposed; former internal reserve used here exclusively as training example, not held-out evaluation"
+  },
+  "SAM": {
+    "origin": "https://github.com/facebookresearch/sam2",
+    "commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+    "weights_url": "https://dl.fbaipublicfiles.com/segment_anything_2/092824/sam2.1_hiera_tiny.pt",
+    "config": "configs/sam2.1/sam2.1_hiera_t.yaml",
+    "box": null,
+    "multimask_output": true,
+    "selection": "np.argmax(internal_scores); first index in a tie; never reference agreement",
+    "apply_postprocessing": false,
+    "max_hole_area": 0,
+    "max_sprinkle_area": 0,
+    "logit_threshold_strict_gt": 0,
+    "native_full_field": true,
+    "network_shape": [
+      1024,
+      1024
+    ]
+  },
+  "fine_tuning": {
+    "updates": 10,
+    "selection": "EXACT_UPDATE_10",
+    "optimizer": "AdamW",
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "scheduler": null,
+    "gradient_clipping": null,
+    "batch_size": 1,
+    "augmentations": null,
+    "frozen_prefix": "enc.",
+    "trainable_prefixes": [
+      "up.",
+      "dec.",
+      "head."
+    ],
+    "loss": "historical core.balanced_loss: mean BCE per present class + 1-softDice on known support only",
+    "unknown": -1,
+    "invalid_excluded": true,
+    "retry": false,
+    "apply_to_C01": false
+  },
+  "parameters": [
+    {
+      "name": "enc.0.0.weight",
+      "shape": [
+        16,
+        3,
+        3,
+        3
+      ],
+      "numel": 432,
+      "trainable": false
+    },
+    {
+      "name": "enc.0.0.bias",
+      "shape": [
+        16
+      ],
+      "numel": 16,
+      "trainable": false
+    },
+    {
+      "name": "enc.0.1.weight",
+      "shape": [
+        16
+      ],
+      "numel": 16,
+      "trainable": false
+    },
+    {
+      "name": "enc.0.1.bias",
+      "shape": [
+        16
+      ],
+      "numel": 16,
+      "trainable": false
+    },
+    {
+      "name": "enc.0.3.weight",
+      "shape": [
+        16,
+        16,
+        3,
+        3
+      ],
+      "numel": 2304,
+      "trainable": false
+    },
+    {
+      "name": "enc.0.3.bias",
+      "shape": [
+        16
+      ],
+      "numel": 16,
+      "trainable": false
+    },
+    {
+      "name": "enc.0.4.weight",
+      "shape": [
+        16
+      ],
+      "numel": 16,
+      "trainable": false
+    },
+    {
+      "name": "enc.0.4.bias",
+      "shape": [
+        16
+      ],
+      "numel": 16,
+      "trainable": false
+    },
+    {
+      "name": "enc.1.0.weight",
+      "shape": [
+        32,
+        16,
+        3,
+        3
+      ],
+      "numel": 4608,
+      "trainable": false
+    },
+    {
+      "name": "enc.1.0.bias",
+      "shape": [
+        32
+      ],
+      "numel": 32,
+      "trainable": false
+    },
+    {
+      "name": "enc.1.1.weight",
+      "shape": [
+        32
+      ],
+      "numel": 32,
+      "trainable": false
+    },
+    {
+      "name": "enc.1.1.bias",
+      "shape": [
+        32
+      ],
+      "numel": 32,
+      "trainable": false
+    },
+    {
+      "name": "enc.1.3.weight",
+      "shape": [
+        32,
+        32,
+        3,
+        3
+      ],
+      "numel": 9216,
+      "trainable": false
+    },
+    {
+      "name": "enc.1.3.bias",
+      "shape": [
+        32
+      ],
+      "numel": 32,
+      "trainable": false
+    },
+    {
+      "name": "enc.1.4.weight",
+      "shape": [
+        32
+      ],
+      "numel": 32,
+      "trainable": false
+    },
+    {
+      "name": "enc.1.4.bias",
+      "shape": [
+        32
+      ],
+      "numel": 32,
+      "trainable": false
+    },
+    {
+      "name": "enc.2.0.weight",
+      "shape": [
+        64,
+        32,
+        3,
+        3
+      ],
+      "numel": 18432,
+      "trainable": false
+    },
+    {
+      "name": "enc.2.0.bias",
+      "shape": [
+        64
+      ],
+      "numel": 64,
+      "trainable": false
+    },
+    {
+      "name": "enc.2.1.weight",
+      "shape": [
+        64
+      ],
+      "numel": 64,
+      "trainable": false
+    },
+    {
+      "name": "enc.2.1.bias",
+      "shape": [
+        64
+      ],
+      "numel": 64,
+      "trainable": false
+    },
+    {
+      "name": "enc.2.3.weight",
+      "shape": [
+        64,
+        64,
+        3,
+        3
+      ],
+      "numel": 36864,
+      "trainable": false
+    },
+    {
+      "name": "enc.2.3.bias",
+      "shape": [
+        64
+      ],
+      "numel": 64,
+      "trainable": false
+    },
+    {
+      "name": "enc.2.4.weight",
+      "shape": [
+        64
+      ],
+      "numel": 64,
+      "trainable": false
+    },
+    {
+      "name": "enc.2.4.bias",
+      "shape": [
+        64
+      ],
+      "numel": 64,
+      "trainable": false
+    },
+    {
+      "name": "enc.3.0.weight",
+      "shape": [
+        128,
+        64,
+        3,
+        3
+      ],
+      "numel": 73728,
+      "trainable": false
+    },
+    {
+      "name": "enc.3.0.bias",
+      "shape": [
+        128
+      ],
+      "numel": 128,
+      "trainable": false
+    },
+    {
+      "name": "enc.3.1.weight",
+      "shape": [
+        128
+      ],
+      "numel": 128,
+      "trainable": false
+    },
+    {
+      "name": "enc.3.1.bias",
+      "shape": [
+        128
+      ],
+      "numel": 128,
+      "trainable": false
+    },
+    {
+      "name": "enc.3.3.weight",
+      "shape": [
+        128,
+        128,
+        3,
+        3
+      ],
+      "numel": 147456,
+      "trainable": false
+    },
+    {
+      "name": "enc.3.3.bias",
+      "shape": [
+        128
+      ],
+      "numel": 128,
+      "trainable": false
+    },
+    {
+      "name": "enc.3.4.weight",
+      "shape": [
+        128
+      ],
+      "numel": 128,
+      "trainable": false
+    },
+    {
+      "name": "enc.3.4.bias",
+      "shape": [
+        128
+      ],
+      "numel": 128,
+      "trainable": false
+    },
+    {
+      "name": "up.0.weight",
+      "shape": [
+        64,
+        128,
+        3,
+        3
+      ],
+      "numel": 73728,
+      "trainable": true
+    },
+    {
+      "name": "up.0.bias",
+      "shape": [
+        64
+      ],
+      "numel": 64,
+      "trainable": true
+    },
+    {
+      "name": "up.1.weight",
+      "shape": [
+        32,
+        64,
+        3,
+        3
+      ],
+      "numel": 18432,
+      "trainable": true
+    },
+    {
+      "name": "up.1.bias",
+      "shape": [
+        32
+      ],
+      "numel": 32,
+      "trainable": true
+    },
+    {
+      "name": "up.2.weight",
+      "shape": [
+        16,
+        32,
+        3,
+        3
+      ],
+      "numel": 4608,
+      "trainable": true
+    },
+    {
+      "name": "up.2.bias",
+      "shape": [
+        16
+      ],
+      "numel": 16,
+      "trainable": true
+    },
+    {
+      "name": "dec.0.0.weight",
+      "shape": [
+        64,
+        128,
+        3,
+        3
+      ],
+      "numel": 73728,
+      "trainable": true
+    },
+    {
+      "name": "dec.0.0.bias",
+      "shape": [
+        64
+      ],
+      "numel": 64,
+      "trainable": true
+    },
+    {
+      "name": "dec.0.1.weight",
+      "shape": [
+        64
+      ],
+      "numel": 64,
+      "trainable": true
+    },
+    {
+      "name": "dec.0.1.bias",
+      "shape": [
+        64
+      ],
+      "numel": 64,
+      "trainable": true
+    },
+    {
+      "name": "dec.0.3.weight",
+      "shape": [
+        64,
+        64,
+        3,
+        3
+      ],
+      "numel": 36864,
+      "trainable": true
+    },
+    {
+      "name": "dec.0.3.bias",
+      "shape": [
+        64
+      ],
+      "numel": 64,
+      "trainable": true
+    },
+    {
+      "name": "dec.0.4.weight",
+      "shape": [
+        64
+      ],
+      "numel": 64,
+      "trainable": true
+    },
+    {
+      "name": "dec.0.4.bias",
+      "shape": [
+        64
+      ],
+      "numel": 64,
+      "trainable": true
+    },
+    {
+      "name": "dec.1.0.weight",
+      "shape": [
+        32,
+        64,
+        3,
+        3
+      ],
+      "numel": 18432,
+      "trainable": true
+    },
+    {
+      "name": "dec.1.0.bias",
+      "shape": [
+        32
+      ],
+      "numel": 32,
+      "trainable": true
+    },
+    {
+      "name": "dec.1.1.weight",
+      "shape": [
+        32
+      ],
+      "numel": 32,
+      "trainable": true
+    },
+    {
+      "name": "dec.1.1.bias",
+      "shape": [
+        32
+      ],
+      "numel": 32,
+      "trainable": true
+    },
+    {
+      "name": "dec.1.3.weight",
+      "shape": [
+        32,
+        32,
+        3,
+        3
+      ],
+      "numel": 9216,
+      "trainable": true
+    },
+    {
+      "name": "dec.1.3.bias",
+      "shape": [
+        32
+      ],
+      "numel": 32,
+      "trainable": true
+    },
+    {
+      "name": "dec.1.4.weight",
+      "shape": [
+        32
+      ],
+      "numel": 32,
+      "trainable": true
+    },
+    {
+      "name": "dec.1.4.bias",
+      "shape": [
+        32
+      ],
+      "numel": 32,
+      "trainable": true
+    },
+    {
+      "name": "dec.2.0.weight",
+      "shape": [
+        16,
+        32,
+        3,
+        3
+      ],
+      "numel": 4608,
+      "trainable": true
+    },
+    {
+      "name": "dec.2.0.bias",
+      "shape": [
+        16
+      ],
+      "numel": 16,
+      "trainable": true
+    },
+    {
+      "name": "dec.2.1.weight",
+      "shape": [
+        16
+      ],
+      "numel": 16,
+      "trainable": true
+    },
+    {
+      "name": "dec.2.1.bias",
+      "shape": [
+        16
+      ],
+      "numel": 16,
+      "trainable": true
+    },
+    {
+      "name": "dec.2.3.weight",
+      "shape": [
+        16,
+        16,
+        3,
+        3
+      ],
+      "numel": 2304,
+      "trainable": true
+    },
+    {
+      "name": "dec.2.3.bias",
+      "shape": [
+        16
+      ],
+      "numel": 16,
+      "trainable": true
+    },
+    {
+      "name": "dec.2.4.weight",
+      "shape": [
+        16
+      ],
+      "numel": 16,
+      "trainable": true
+    },
+    {
+      "name": "dec.2.4.bias",
+      "shape": [
+        16
+      ],
+      "numel": 16,
+      "trainable": true
+    },
+    {
+      "name": "head.weight",
+      "shape": [
+        1,
+        16,
+        1,
+        1
+      ],
+      "numel": 16,
+      "trainable": true
+    },
+    {
+      "name": "head.bias",
+      "shape": [
+        1
+      ],
+      "numel": 1,
+      "trainable": true
+    }
+  ],
+  "B1_threshold_logit_gte": 0,
+  "B1_component_connectivity": 8,
+  "B1_component_selection_before_validity": true,
+  "no_B2_operations": true,
+  "scientific_state": "DEPENDENCIA_EXPERIMENTAL_EXPLICITA"
+}

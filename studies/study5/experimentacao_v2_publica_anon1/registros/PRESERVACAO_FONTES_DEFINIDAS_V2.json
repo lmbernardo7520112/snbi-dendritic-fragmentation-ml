@@ -1,0 +1,8 @@
+{
+  "v1_baseline": "PRESERVACAO_V1_ANTES.json",
+  "human_source_sha256": "4740ece1b2da43664b5d862cf524de443fe098747b9e167ac337b46517be3e36",
+  "C01_reference_V2_sha256": "4bc45cce22cd1bd527e86596ced6144b77c4090035a82b97cf313850d874afe7",
+  "frozen_existing_inputs_hashes": "MANIFESTO_DADOS.json",
+  "current_metrics_implementation_sha256": "d4fd6f590753e102d2150e1006a325b0234987250108a63e16ce41214a92c6b4",
+  "historical_metric_or_loss_recipe_changed": false
+}

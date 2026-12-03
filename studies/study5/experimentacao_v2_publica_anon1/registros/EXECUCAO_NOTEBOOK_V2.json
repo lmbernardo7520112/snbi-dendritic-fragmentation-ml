@@ -1,0 +1,163 @@
+{
+  "status": "PASS",
+  "execution_mode": "standard",
+  "fresh_kernel": true,
+  "seconds": 12.89290717699987,
+  "code_cells": 30,
+  "errors": 0,
+  "embedded_figures": 20,
+  "execution_log": [
+    {
+      "cell": 1,
+      "id": "preparar",
+      "execution_count": 1
+    },
+    {
+      "cell": 3,
+      "id": "A-panorama",
+      "execution_count": 2
+    },
+    {
+      "cell": 5,
+      "id": "B-codigo",
+      "execution_count": 3
+    },
+    {
+      "cell": 7,
+      "id": "B-validade",
+      "execution_count": 4
+    },
+    {
+      "cell": 9,
+      "id": "C-uniao",
+      "execution_count": 5
+    },
+    {
+      "cell": 10,
+      "id": "C-p01",
+      "execution_count": 6
+    },
+    {
+      "cell": 12,
+      "id": "D-canais",
+      "execution_count": 7
+    },
+    {
+      "cell": 13,
+      "id": "D-arquitetura",
+      "execution_count": 8
+    },
+    {
+      "cell": 15,
+      "id": "D-comparar",
+      "execution_count": 9
+    },
+    {
+      "cell": 16,
+      "id": "D-sam-protocolos",
+      "execution_count": 10
+    },
+    {
+      "cell": 18,
+      "id": "R-tabelas",
+      "execution_count": 11
+    },
+    {
+      "cell": 20,
+      "id": "E-exemplo",
+      "execution_count": 12
+    },
+    {
+      "cell": 22,
+      "id": "F-papeis",
+      "execution_count": 13
+    },
+    {
+      "cell": 23,
+      "id": "F-curvas",
+      "execution_count": 14
+    },
+    {
+      "cell": 25,
+      "id": "G-nominal",
+      "execution_count": 15
+    },
+    {
+      "cell": 27,
+      "id": "G-contagemvisual",
+      "execution_count": 16
+    },
+    {
+      "cell": 28,
+      "id": "G-substituicoes",
+      "execution_count": 17
+    },
+    {
+      "cell": 30,
+      "id": "G-fcs-recontagem",
+      "execution_count": 18
+    },
+    {
+      "cell": 31,
+      "id": "G-fcs-visual",
+      "execution_count": 19
+    },
+    {
+      "cell": 33,
+      "id": "G-didatico-resultados",
+      "execution_count": 20
+    },
+    {
+      "cell": 35,
+      "id": "H-versoes",
+      "execution_count": 21
+    },
+    {
+      "cell": 37,
+      "id": "I-recibo",
+      "execution_count": 22
+    },
+    {
+      "cell": 38,
+      "id": "I-opcional",
+      "execution_count": 23
+    },
+    {
+      "cell": 40,
+      "id": "J-sequencia",
+      "execution_count": 24
+    },
+    {
+      "cell": 41,
+      "id": "J-limites-visuais",
+      "execution_count": 25
+    },
+    {
+      "cell": 43,
+      "id": "J-controles",
+      "execution_count": 26
+    },
+    {
+      "cell": 44,
+      "id": "J-fluxos-preservados",
+      "execution_count": 27
+    },
+    {
+      "cell": 46,
+      "id": "J-aritmetica",
+      "execution_count": 28
+    },
+    {
+      "cell": 49,
+      "id": "K-matriz-compacta",
+      "execution_count": 29
+    },
+    {
+      "cell": 50,
+      "id": "K-contadores",
+      "execution_count": 30
+    }
+  ],
+  "local_validation_only": true,
+  "Colab_remote_verified": false
+}

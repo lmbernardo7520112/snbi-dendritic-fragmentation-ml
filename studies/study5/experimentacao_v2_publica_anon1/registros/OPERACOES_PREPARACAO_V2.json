@@ -1,0 +1,18 @@
+{
+  "scope": "preparation of notebookv2; distinct from original scientific training, v1 preparation and current replay/optional I/O",
+  "safe_checkpoint_loads": 2,
+  "strict_state_loads": 2,
+  "checkpoint_copies_saved": 1,
+  "tensor_count": 64,
+  "neural_forwards": 0,
+  "backwards": 0,
+  "optimizer_steps": 0,
+  "new_flow_fields": 0,
+  "new_ECC": 0,
+  "new_inference": 0,
+  "new_training": 0,
+  "new_transport": 0,
+  "CVAT_writes": 0,
+  "io_receipt": "auditoria/io_v2/execucao_preparacao/RECIBO_IO_ESTRITO.json",
+  "optional_mode_validation_io_is_recorded_separately": true
+}

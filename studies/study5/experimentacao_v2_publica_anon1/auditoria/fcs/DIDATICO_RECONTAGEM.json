@@ -1,0 +1,80 @@
+{
+  "rows": [
+    {
+      "stage": "antes",
+      "product": "raw",
+      "positive_eligible": 1180,
+      "positive_recovered": 669,
+      "positive_recovery": 0.5669491525423729,
+      "negative_eligible": 65,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": 0.0,
+      "unknown_predicted": 7771,
+      "unknown_eligible": 236899,
+      "valid_pixels": 238144
+    },
+    {
+      "stage": "antes",
+      "product": "selected",
+      "positive_eligible": 1180,
+      "positive_recovered": 669,
+      "positive_recovery": 0.5669491525423729,
+      "negative_eligible": 65,
+      "predicted_on_directed_negative": 0,
+      "directed_negative_fraction": 0.0,
+      "unknown_predicted": 2455,
+      "unknown_eligible": 236899,
+      "valid_pixels": 238144
+    },
+    {
+      "stage": "depois_update10",
+      "product": "raw",
+      "positive_eligible": 1180,
+      "positive_recovered": 1134,
+      "positive_recovery": 0.9610169491525423,
+      "negative_eligible": 65,
+      "predicted_on_directed_negative": 1,
+      "directed_negative_fraction": 0.015384615384615385,
+      "unknown_predicted": 147573,
+      "unknown_eligible": 236899,
+      "valid_pixels": 238144
+    },
+    {
+      "stage": "depois_update10",
+      "product": "selected",
+      "positive_eligible": 1180,
+      "positive_recovered": 1134,
+      "positive_recovery": 0.9610169491525423,
+      "negative_eligible": 65,
+      "predicted_on_directed_negative": 1,
+      "directed_negative_fraction": 0.015384615384615385,
+      "unknown_predicted": 145932,
+      "unknown_eligible": 236899,
+      "valid_pixels": 238144
+    }
+  ],
+  "optimizer_updates": 10,
+  "training_forwards": 10,
+  "evaluation_forwards": 2,
+  "loss_before_each_update": [
+    0.9444091320037842,
+    0.9039825201034546,
+    0.8644950985908508,
+    0.8461247682571411,
+    0.820294201374054,
+    0.7721070647239685,
+    0.7485746741294861,
+    0.7052351832389832,
+    0.6957855820655823,
+    0.6671679019927979
+  ],
+  "loss_after_update10": 0.6963581442832947,
+  "recomputed_loss_after_update10_float64": 0.6963581249662323,
+  "frozen_encoder_tensors": 32,
+  "changed_tensors": 32,
+  "unchanged_frozen_encoder": true,
+  "total_parameters": 537201,
+  "trainable_parameters": 242721,
+  "weights_claim": "Reported by preserved tensor-comparison receipt; no checkpoints loaded in this audit.",
+  "independent_validation": false
+}

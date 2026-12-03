@@ -1,0 +1,5 @@
+2.1.3 Seleção de Modelos
+Pesquisa Guiada:  a partir da temática do projeto, levantar modelos de aprendizado de máquina que sejam relevantes para o andamento do estudo.
+Aprofundamento dos Estudos: aprofundar os conhecimentos sobre os modelos selecionados.
+Demonstração de Uso: fazer uso dos modelos indicados (se possível diretamente em base de dados relevante).
+Estudo sobre fine-tuning: definição, como funciona, e principais vantagens. Buscar modelos pré-treinados que se relacionam com a temática do estudo. Fazer demonstração com notebook Python.

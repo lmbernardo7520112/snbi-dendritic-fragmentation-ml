@@ -1,0 +1,28 @@
+{
+  "schema": "study5.scientific.decision.v1",
+  "decision": "C",
+  "author": "IA — análise técnica dos resultados, não adjudicação humana",
+  "execution_status": "COMPLETED",
+  "technical_failure": false,
+  "reason": "Dependência do método e sensibilidade documentadas; sem correspondência humana defensável ou suporte decisivo definido para sustentar movimento relativo da extensão aB.",
+  "motion_absent": null,
+  "material_identity": null,
+  "origin_from_B": null,
+  "physical_detachment": null,
+  "transport": null,
+  "real_EPE": null,
+  "decisive_coverage": null,
+  "hypotheses_preserved": [
+    "H1",
+    "H2_depth_overlap",
+    "H3",
+    "H4",
+    "global_drift"
+  ],
+  "B": "human-confirmed approximate location on65 of originally AI guide only",
+  "new_human_reviewed_frames": [],
+  "human_review_question": "C01_FLOW_Q01_CORRESPONDENCIA_65_68",
+  "automatic_retries": false,
+  "authorization_launches_consumed": 1,
+  "scientific_calls": 32
+}

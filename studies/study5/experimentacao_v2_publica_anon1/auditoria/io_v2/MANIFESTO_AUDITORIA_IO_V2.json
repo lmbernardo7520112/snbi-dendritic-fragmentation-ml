@@ -1,0 +1,60 @@
+{
+  "schema_version": "study5.io_preparation.audit.v2.1",
+  "phase": "PREPARACAO_V2_IO_OPCIONAL",
+  "status": "PASS",
+  "self_excluded": true,
+  "files": {
+    "auditoria/io_v2/EXECUCAO_PREPARACAO.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "auditoria/io_v2/EXECUCAO_PREPARACAO.stdout.log": {
+      "bytes": 1734,
+      "sha256": "039a5b0dc671181f78bc9fcafe56bde7f7494af66d758d8b935f79e36d97d084"
+    },
+    "auditoria/io_v2/RECIBO_CONTADORES_OBSERVADOS.json": {
+      "bytes": 1031,
+      "sha256": "0f61f600d37731cc1069b81f1f03ed27a68cca37177a7c6a1d837db270395a89"
+    },
+    "auditoria/io_v2/RECIBO_EXTRACAO_PREPARACAO.json": {
+      "bytes": 3992,
+      "sha256": "8477171f7f09bae7514c894d46ceb07c194a84b71402d9996245ea1725a488c9"
+    },
+    "auditoria/io_v2/RELATORIO_IO_OPCIONAL_V2.md": {
+      "bytes": 5145,
+      "sha256": "7547deff74154484567e967257311b025256266ef328eadd009e77b76aabdfcd"
+    },
+    "auditoria/io_v2/Study5_214_Pesos_Opcionais_v2.zip": {
+      "bytes": 1983463,
+      "sha256": "54bdafe714ee5f06d2ead01455a2e0f8e6cfea8a04fac8106365e99de4d6c7a4"
+    },
+    "auditoria/io_v2/execucao_preparacao/B1_copia_derivada.pt": {
+      "bytes": 2169187,
+      "sha256": "db0b493a8b78575411001e75e2e14aef80451139928849cc5c543b6758ddd900"
+    },
+    "auditoria/io_v2/execucao_preparacao/RECIBO_IO_ESTRITO.json": {
+      "bytes": 14765,
+      "sha256": "7d94d45462476d9b035da03fc43242a9678c0dc678f816e3f020bed0610534d3"
+    },
+    "auditoria/io_v2/executar_io_com_guarda.py": {
+      "bytes": 4389,
+      "sha256": "2a4d043e1adf64d772f5bb5a77f39fe6fa234712f1c15e65b113e09e4eb11a0e"
+    },
+    "auditoria/io_v2/preparar_validar_pacote_opcional.py": {
+      "bytes": 10939,
+      "sha256": "2817a96892afb0840f176eacaa9b404e9642ac838cd39ac6bb65d91f64a72c77"
+    },
+    "pesos_opcionais/B1_historica.pt": {
+      "bytes": 2169833,
+      "sha256": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b"
+    },
+    "pesos_opcionais/LEIA_ME_PESOS_OPCIONAIS_V2.md": {
+      "bytes": 1916,
+      "sha256": "e4116eb0751a183186f16d7f6c7cf3721d14f5f0305e3797e302fd0fa2368a49"
+    },
+    "pesos_opcionais/MANIFESTO_PESOS_OPCIONAIS_V2.json": {
+      "bytes": 2103,
+      "sha256": "b35ae75bd1495db781988b537406d1c4bcf6e9fcc868684b33399e654713162e"
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0064.png": {
+    "sha256": "f92dbe546db496be5595b6c33d4b9a05199603523323633c0435296fa6597414",
+    "bytes": 822264,
+    "inspection": "direct_document_or_array_inspection"
+  },
+  "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0065.png": {
+    "sha256": "751fb0581c286bf2abe40cfe057206fa9a03c30ca85fb7291a2dd396a33d302b",
+    "bytes": 821743,
+    "inspection": "direct_document_or_array_inspection"
+  },
+  "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0066.png": {
+    "sha256": "e9676fea4a5ac29f37896a8757e7ea8164d0e092d72f8fb680dbc8f73f266896",
+    "bytes": 821663,
+    "inspection": "direct_document_or_array_inspection"
+  },
+  "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0067.png": {
+    "sha256": "84de9578f520bb8f1ab6a8890925f43de8128c3f99f9ac4a4a82752148ca5acc",
+    "bytes": 821943,
+    "inspection": "direct_document_or_array_inspection"
+  },
+  "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0068.png": {
+    "sha256": "27d7bfe182ce98aca788444935a2f8de4e3ab6ecb1f4b506aa11bbf962797a25",
+    "bytes": 822858,
+    "inspection": "direct_document_or_array_inspection"
+  },
+  "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0069.png": {
+    "sha256": "1367b6b6e78e40d10f2c44cf8c637ac95b414820a23ed6bd2b5ea4da55f0e929",
+    "bytes": 822106,
+    "inspection": "direct_document_or_array_inspection"
+  },
+  "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM1_0070.png": {
+    "sha256": "7f0aaa28d2e9f7a34f2a3358b1f351e96fdda710fbb2b767503302e2977970df",
+    "bytes": 823778,
+    "inspection": "direct_document_or_array_inspection"
+  },
+  "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM4_0065.png": {
+    "sha256": "f3e3c8b5cbefd1924cf5465f952b49940d1cd436f4eee8306384e0f864ef0ec2",
+    "bytes": 645367,
+    "inspection": "direct_document_or_array_inspection"
+  },
+  "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/ESM4_0040.png": {
+    "sha256": "218a3669556291bb66693d112fef61275b3ebb7dd0319955f35dc8b5d1c4bc16",
+    "bytes": 400699,
+    "inspection": "direct_document_or_array_inspection"
+  },
+  "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/C01_68_referencia.npz": {
+    "sha256": "c1de0cd8e0de96ef5adbcb20fb8e9e97a0b1cc9dd2fcbbff0802f9c8ee5d0407",
+    "bytes": 8026,
+    "inspection": "direct_document_or_array_inspection"
+  },
+  "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/P01_65_referencia.npz": {
+    "sha256": "8faeb8bc0bf832afc0499e130948040272c8a473ade47307df849d836fa5dcff",
+    "bytes": 7817,
+    "inspection": "direct_document_or_array_inspection"
+  },
+  "TRILHA3_214_215_CONTINUIDADE_20261129/dados/historicos/dados/editorial_masks.json": {
+    "sha256": "92df1edf30fb9dda0ae7ceb77ac6cb3f10922ca874f28de2287b2352accbe73e",
+    "bytes": 3262,
+    "inspection": "direct_document_or_array_inspection"
+  },
+  "TRILHA3_214_215_CONTINUIDADE_20261129/resultados/G01_40_SUPORTE_GEOMETRICO.npz": {
+    "sha256": "d32fda88c0197dc765bff9a49e8c1d8b46117209641022cd3de92d0e86b8a4fc",
+    "bytes": 936,
+    "inspection": "direct_document_or_array_inspection"
+  },
+  "C01_REFERENCIA_SUCESSORA_68_20261130_071906/referencia/REFERENCIA_C01_68_V2.npz": {
+    "sha256": "4bc45cce22cd1bd527e86596ced6144b77c4090035a82b97cf313850d874afe7",
+    "bytes": 7852,
+    "inspection": "direct_document_or_array_inspection"
+  },
+  "C01_REFERENCIA_SUCESSORA_68_20261130_071906/referencia/DELTA_U1_690.npz": {
+    "sha256": "209534b842cd985d314dc00f0128fac048577cfcf66c60c8b4834483efdeccf7",
+    "bytes": 1730,
+    "inspection": "direct_document_or_array_inspection"
+  },
+  "C01_COMPLEMENTO_INTERVALAR_RB_RELATIVO_20261202_092701/referencias/C01_68_69_RB_RESPOSTAS_2026-12-02T12-13-55.442Z.json": {
+    "sha256": "4740ece1b2da43664b5d862cf524de443fe098747b9e167ac337b46517be3e36",
+    "bytes": 32051,
+    "inspection": "direct_document_or_array_inspection"
+  },
+  "C01_COMPLEMENTO_INTERVALAR_RB_RELATIVO_20261202_092701/RESULTADO_INTERVALAR_DERIVADO.json": {
+    "sha256": "5dc6e1bbfcdf2509e9ed2f895e1ccafd7d363802a53c28e77051937c231d864a",
+    "bytes": 8732,
+    "inspection": "direct_document_or_array_inspection"
+  },
+  "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/primarios/METRICAS.json": {
+    "sha256": "9d4a8cfe7c7a46bf86c410a12a00feede0525b1a95bb40e5075d48ea9e28ed7d",
+    "bytes": 18442,
+    "inspection": "direct_document_or_array_inspection"
+  },
+  "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/sensibilidade/METRICAS.json": {
+    "sha256": "a9f6bb013c290220c4abf3e532c12ef3390a6003ac1a5d60d977213fff26c77f",
+    "bytes": 6255,
+    "inspection": "direct_document_or_array_inspection"
+  },
+  "TRILHA3_214_215_CONTINUIDADE_20261129/figuras/05_G01_DIAGNOSTICO_ESPACIAL.png": {
+    "sha256": "e8f2389190debb80850fc61eb7ae5159ca234c3635e363c5de45bf64b37c3d3a",
+    "bytes": 310867,
+    "inspection": "existing_figure_file_hashed; not_new_observation"
+  },
+  "C01_REFERENCIA_SUCESSORA_68_20261130_071906/SUCESSORA_E_ACRESCIMOS.png": {
+    "sha256": "9913c102ff569a4d9ac3e77038d487a8cb5f916b4a0f916a07210e3ef60109a2",
+    "bytes": 95999,
+    "inspection": "existing_figure_file_hashed; not_new_observation"
+  },
+  "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/CONTRASTE_E_COBERTURA.png": {
+    "sha256": "bd7db283c809640b8d9141f205fe9aa5eaf35b6f38fbd3bba8f1be74a3567abe",
+    "bytes": 82593,
+    "inspection": "existing_figure_file_hashed; not_new_observation"
+  },
+  "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/ARMADILHAS_ARTIFICIAIS.png": {
+    "sha256": "dc2cd46cce294788048c79b4c73430f04fa5fd04e945950b2a1a427a34f0c1c4",
+    "bytes": 712036,
+    "inspection": "existing_figure_file_hashed; not_new_observation"
+  },
+  "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/vistas/ESM1_65_66_forward_comparacao.png": {
+    "sha256": "94ed6586ae785492b9040ee7d24846e19fc172e045e342f1b0c34bca61f3a3a0",
+    "bytes": 691098,
+    "inspection": "existing_figure_file_hashed; not_new_observation"
+  },
+  "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/vistas/ESM1_68_69_forward_comparacao.png": {
+    "sha256": "9f081848ed318d5bb313250ce6092b0a483c304bc4d4d1234cbbd8f256603dc6",
+    "bytes": 739850,
+    "inspection": "existing_figure_file_hashed; not_new_observation"
+  },
+  "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/vistas/SENSIBILIDADE_noise1_forward.png": {
+    "sha256": "06c8a59714f2bbe0d374c5da8f1212a7ea10f117994e1875e3e8df4c0212f0a6",
+    "bytes": 656213,
+    "inspection": "existing_figure_file_hashed; not_new_observation"
+  },
+  "C01_COMPLEMENTO_INTERVALAR_RB_RELATIVO_20261202_092701/INTERVALOS_APARENTES_RELATIVOS.png": {
+    "sha256": "8c956f4ad01eebb639d9c7572593cb05e7d619dada13d49e3775a18af6dd6fdb",
+    "bytes": 87568,
+    "inspection": "existing_figure_file_hashed; not_new_observation"
+  },
+  "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_65_66_TVL1_forward.npz": {
+    "sha256": "f84fdeba8df1b0c87a83dd17c4d22168c8756f5589412ed79915a8c350559166",
+    "bytes": 2746771,
+    "inspection": "direct_document_or_array_inspection"
+  },
+  "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/B_translate_contrast_64_TVL1_forward.npz": {
+    "sha256": "d91be3e9dad0a19fd83efe23b5af303f8c20428b9ac800bd5feeb97ba8299e2f",
+    "bytes": 410687,
+    "inspection": "direct_document_or_array_inspection"
+  },
+  "PILOTO_FLUXO_C01_EXECUCAO_20261129_234422/campos_execucao_unica/ESM1_65_66_SEA_RAFT_forward.npz": {
+    "sha256": "3f36128c960717ed5bbfcbfcb217363e1e1718d7c587988ca8ee36507ef8c3ee",
+    "bytes": 5604325,
+    "inspection": "direct_document_or_array_inspection"
+  },
+  "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/B_translate_contrast_64_SEA_RAFT_forward.npz": {
+    "sha256": "de709d6b7c73f1d1947d7c492fb3256b591b1f86a5cf7b24d740ec16822fc015",
+    "bytes": 879221,
+    "inspection": "direct_document_or_array_inspection"
+  },
+  "PILOTO_FLUXO_C01_PREPARACAO_20261129_204306/controles/RUN_006/B_translate_contrast_64_inputs.npz": {
+    "sha256": "7f9c5cde511f89c8729f9f976d0d1873a1769bd82b697e96ff7d6f457f443923",
+    "bytes": 142503,
+    "inspection": "direct_document_or_array_inspection"
+  }
+}

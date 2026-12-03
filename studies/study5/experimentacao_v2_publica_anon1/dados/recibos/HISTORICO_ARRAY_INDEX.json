@@ -1,0 +1,1650 @@
+{
+  "schema": "STUDY5_EXISTING_HISTORICAL_ARRAY_EXTRACTION_1",
+  "artifact": "historical_b1b2_portable.npz",
+  "artifact_sha256": "b55bcb56b7bcf68d177370268e3151fea270e0d2a0d4b206d4cfb818bffb904d",
+  "artifact_size_bytes": 1206666,
+  "records": [
+    {
+      "id": "C02_27_C02_AXIS",
+      "arm": "B1",
+      "split": "TRAIN",
+      "identity": "C02_AXIS",
+      "group": "ESM1_ALL_LINEAGES",
+      "indices": [
+        27
+      ],
+      "prefix": "B1_00",
+      "source": "ESM1",
+      "frame": 27,
+      "context": [
+        -91,
+        619,
+        397,
+        1107
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/C02_27_C02_AXIS.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/C02_27_C02_AXIS.npz",
+      "input_sha256": "26c987d1aab39b0c7d382c8c3082e6b8ffc9b9c85b948c9074a4b7423b000433",
+      "prediction_sha256": "3d0bb90c081d307bd15889fd4e594c41909ffb61b0fe4333a07f4a7fce5248fd",
+      "array_keys": {
+        "raw": "B1_00_raw",
+        "labels": "B1_00_labels",
+        "valid": "B1_00_valid",
+        "context": "B1_00_context",
+        "indices": "B1_00_indices"
+      },
+      "fingerprint": "ab0b377f86daf403548b1704a29a2917e7369556d65b6b281d78f9d4f9b32383",
+      "checkpoint_sha256": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b",
+      "unit_id": "C02_27_C02_AXIS",
+      "input_shape": [
+        1,
+        3,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "AI_REASSIGNED_OBSERVABLE_PARTIAL_PORTIONS",
+      "historical_exposure": true
+    },
+    {
+      "id": "C02_27_C02_NEIGHBOR",
+      "arm": "B1",
+      "split": "TRAIN",
+      "identity": "C02_NEIGHBOR",
+      "group": "ESM1_ALL_LINEAGES",
+      "indices": [
+        27
+      ],
+      "prefix": "B1_01",
+      "source": "ESM1",
+      "frame": 27,
+      "context": [
+        -57,
+        703,
+        431,
+        1191
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/C02_27_C02_NEIGHBOR.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/C02_27_C02_NEIGHBOR.npz",
+      "input_sha256": "a046806af7fa207a258a709fced76a0a9614dd4812a788d8049e732508ddd58c",
+      "prediction_sha256": "c8e37b8efd0ffca77aa255d2c485d27410f8200accb6f0da0b92c961f0a9728c",
+      "array_keys": {
+        "raw": "B1_01_raw",
+        "labels": "B1_01_labels",
+        "valid": "B1_01_valid",
+        "context": "B1_01_context",
+        "indices": "B1_01_indices"
+      },
+      "fingerprint": "ab0b377f86daf403548b1704a29a2917e7369556d65b6b281d78f9d4f9b32383",
+      "checkpoint_sha256": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b",
+      "unit_id": "C02_27_C02_NEIGHBOR",
+      "input_shape": [
+        1,
+        3,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "AI_REASSIGNED_OBSERVABLE_PARTIAL_PORTIONS",
+      "historical_exposure": true
+    },
+    {
+      "id": "C02_40_C02_AXIS",
+      "arm": "B1",
+      "split": "TRAIN",
+      "identity": "C02_AXIS",
+      "group": "ESM1_ALL_LINEAGES",
+      "indices": [
+        40
+      ],
+      "prefix": "B1_02",
+      "source": "ESM1",
+      "frame": 40,
+      "context": [
+        -91,
+        619,
+        397,
+        1107
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/C02_40_C02_AXIS.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/C02_40_C02_AXIS.npz",
+      "input_sha256": "4594e20254da198d96a1fb5345b17b6cb967b45a7f137285440c546cb1bf5c30",
+      "prediction_sha256": "75839b599dd143c094286b8a2dad70cba8fdced7770f6db161d5e9e2c39ffc61",
+      "array_keys": {
+        "raw": "B1_02_raw",
+        "labels": "B1_02_labels",
+        "valid": "B1_02_valid",
+        "context": "B1_02_context",
+        "indices": "B1_02_indices"
+      },
+      "fingerprint": "ab0b377f86daf403548b1704a29a2917e7369556d65b6b281d78f9d4f9b32383",
+      "checkpoint_sha256": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b",
+      "unit_id": "C02_40_C02_AXIS",
+      "input_shape": [
+        1,
+        3,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "AI_REASSIGNED_OBSERVABLE_PARTIAL_PORTIONS",
+      "historical_exposure": true
+    },
+    {
+      "id": "C02_40_C02_NEIGHBOR",
+      "arm": "B1",
+      "split": "TRAIN",
+      "identity": "C02_NEIGHBOR",
+      "group": "ESM1_ALL_LINEAGES",
+      "indices": [
+        40
+      ],
+      "prefix": "B1_03",
+      "source": "ESM1",
+      "frame": 40,
+      "context": [
+        -57,
+        703,
+        431,
+        1191
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/C02_40_C02_NEIGHBOR.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/C02_40_C02_NEIGHBOR.npz",
+      "input_sha256": "02b09112e649c352daa09f23d7f3fb9aeeca03a9e275e4edd2dc15b662695d3d",
+      "prediction_sha256": "ff7c282ec63ef1dc97c1c8ef1f2ced5e1bb70d7404fc1403fab60e697502d1fe",
+      "array_keys": {
+        "raw": "B1_03_raw",
+        "labels": "B1_03_labels",
+        "valid": "B1_03_valid",
+        "context": "B1_03_context",
+        "indices": "B1_03_indices"
+      },
+      "fingerprint": "ab0b377f86daf403548b1704a29a2917e7369556d65b6b281d78f9d4f9b32383",
+      "checkpoint_sha256": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b",
+      "unit_id": "C02_40_C02_NEIGHBOR",
+      "input_shape": [
+        1,
+        3,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "AI_REASSIGNED_OBSERVABLE_PARTIAL_PORTIONS",
+      "historical_exposure": true
+    },
+    {
+      "id": "C01_68_C01_ATTACHED_REMNANT",
+      "arm": "B1",
+      "split": "TRAIN",
+      "identity": "C01_ATTACHED_REMNANT",
+      "group": "ESM1_ALL_LINEAGES",
+      "indices": [
+        68
+      ],
+      "prefix": "B1_04",
+      "source": "ESM1",
+      "frame": 68,
+      "context": [
+        793,
+        517,
+        1281,
+        1005
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/C01_68_C01_ATTACHED_REMNANT.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/C01_68_C01_ATTACHED_REMNANT.npz",
+      "input_sha256": "542a76f120f68e8361ec16212a9ec69827bea5597be172b4016a00b4cfd0fa4e",
+      "prediction_sha256": "98b15bf1901149c750872ad4d1ba855e23321e28c29b636b2e92586cb5fbd329",
+      "array_keys": {
+        "raw": "B1_04_raw",
+        "labels": "B1_04_labels",
+        "valid": "B1_04_valid",
+        "context": "B1_04_context",
+        "indices": "B1_04_indices"
+      },
+      "fingerprint": "ab0b377f86daf403548b1704a29a2917e7369556d65b6b281d78f9d4f9b32383",
+      "checkpoint_sha256": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b",
+      "unit_id": "C01_68_C01_ATTACHED_REMNANT",
+      "input_shape": [
+        1,
+        3,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "AI_REASSIGNED_OBSERVABLE_PARTIAL_PORTIONS",
+      "historical_exposure": true
+    },
+    {
+      "id": "C01_68_C01_UPPER_NEIGHBOR",
+      "arm": "B1",
+      "split": "TRAIN",
+      "identity": "C01_UPPER_NEIGHBOR",
+      "group": "ESM1_ALL_LINEAGES",
+      "indices": [
+        68
+      ],
+      "prefix": "B1_05",
+      "source": "ESM1",
+      "frame": 68,
+      "context": [
+        899,
+        425,
+        1387,
+        913
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/C01_68_C01_UPPER_NEIGHBOR.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/C01_68_C01_UPPER_NEIGHBOR.npz",
+      "input_sha256": "b0cda5efb808cb9537f86f8f240e50f6b6e882e7f281742f08a532b014f8fb29",
+      "prediction_sha256": "e108aa77aade833dce23f6ceeb90d35e5539dec7f18f58cdb2b5c6c87c4ec09a",
+      "array_keys": {
+        "raw": "B1_05_raw",
+        "labels": "B1_05_labels",
+        "valid": "B1_05_valid",
+        "context": "B1_05_context",
+        "indices": "B1_05_indices"
+      },
+      "fingerprint": "ab0b377f86daf403548b1704a29a2917e7369556d65b6b281d78f9d4f9b32383",
+      "checkpoint_sha256": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b",
+      "unit_id": "C01_68_C01_UPPER_NEIGHBOR",
+      "input_shape": [
+        1,
+        3,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "AI_REASSIGNED_OBSERVABLE_PARTIAL_PORTIONS",
+      "historical_exposure": true
+    },
+    {
+      "id": "C01_80_C01_ATTACHED_REMNANT",
+      "arm": "B1",
+      "split": "TRAIN",
+      "identity": "C01_ATTACHED_REMNANT",
+      "group": "ESM1_ALL_LINEAGES",
+      "indices": [
+        80
+      ],
+      "prefix": "B1_06",
+      "source": "ESM1",
+      "frame": 80,
+      "context": [
+        793,
+        517,
+        1281,
+        1005
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/C01_80_C01_ATTACHED_REMNANT.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/C01_80_C01_ATTACHED_REMNANT.npz",
+      "input_sha256": "eed5d6bb80027957424578a925e7932fcc6dc74d13d6123d634c7fd748eddc6e",
+      "prediction_sha256": "f7c6d1ebde901bdc9fe76054ab6dd07ed436c7509b0aaf35dedc9e1ba644fec2",
+      "array_keys": {
+        "raw": "B1_06_raw",
+        "labels": "B1_06_labels",
+        "valid": "B1_06_valid",
+        "context": "B1_06_context",
+        "indices": "B1_06_indices"
+      },
+      "fingerprint": "ab0b377f86daf403548b1704a29a2917e7369556d65b6b281d78f9d4f9b32383",
+      "checkpoint_sha256": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b",
+      "unit_id": "C01_80_C01_ATTACHED_REMNANT",
+      "input_shape": [
+        1,
+        3,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "AI_REASSIGNED_OBSERVABLE_PARTIAL_PORTIONS",
+      "historical_exposure": true
+    },
+    {
+      "id": "C01_80_C01_UPPER_NEIGHBOR",
+      "arm": "B1",
+      "split": "TRAIN",
+      "identity": "C01_UPPER_NEIGHBOR",
+      "group": "ESM1_ALL_LINEAGES",
+      "indices": [
+        80
+      ],
+      "prefix": "B1_07",
+      "source": "ESM1",
+      "frame": 80,
+      "context": [
+        899,
+        425,
+        1387,
+        913
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/C01_80_C01_UPPER_NEIGHBOR.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/C01_80_C01_UPPER_NEIGHBOR.npz",
+      "input_sha256": "d3a69e6262c0ab6722e5021edc465b4ac60a1cc376ad79000b5097ab6daa3603",
+      "prediction_sha256": "09cb6e1861b094ce99a402dcde3166e0415a583e4c517116dfb562eee4422105",
+      "array_keys": {
+        "raw": "B1_07_raw",
+        "labels": "B1_07_labels",
+        "valid": "B1_07_valid",
+        "context": "B1_07_context",
+        "indices": "B1_07_indices"
+      },
+      "fingerprint": "ab0b377f86daf403548b1704a29a2917e7369556d65b6b281d78f9d4f9b32383",
+      "checkpoint_sha256": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b",
+      "unit_id": "C01_80_C01_UPPER_NEIGHBOR",
+      "input_shape": [
+        1,
+        3,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "AI_REASSIGNED_OBSERVABLE_PARTIAL_PORTIONS",
+      "historical_exposure": true
+    },
+    {
+      "id": "P01_80_P01_VERTICAL_PORTION",
+      "arm": "B1",
+      "split": "VALIDATION_RETROSPECTIVE",
+      "identity": "P01_VERTICAL_PORTION",
+      "group": "ESM4_ALL_LINEAGES",
+      "indices": [
+        80
+      ],
+      "prefix": "B1_08",
+      "source": "ESM4",
+      "frame": 80,
+      "context": [
+        683,
+        236,
+        1171,
+        724
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/P01_80_P01_VERTICAL_PORTION.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/P01_80_P01_VERTICAL_PORTION.npz",
+      "input_sha256": "604581cd5fef73b8c5c783d5c72a1f32d894143c973131fd70b01e5f687513e7",
+      "prediction_sha256": "1ae17611098e2ce556281adbee421fe218469d3d1d15618b790160de58dadd3d",
+      "array_keys": {
+        "raw": "B1_08_raw",
+        "labels": "B1_08_labels",
+        "valid": "B1_08_valid",
+        "context": "B1_08_context",
+        "indices": "B1_08_indices"
+      },
+      "fingerprint": "ab0b377f86daf403548b1704a29a2917e7369556d65b6b281d78f9d4f9b32383",
+      "checkpoint_sha256": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b",
+      "unit_id": "P01_80_P01_VERTICAL_PORTION",
+      "input_shape": [
+        1,
+        3,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "AI_REASSIGNED_OBSERVABLE_PARTIAL_PORTIONS",
+      "historical_exposure": true
+    },
+    {
+      "id": "P01_80_P01_LEFT_NEIGHBOR",
+      "arm": "B1",
+      "split": "VALIDATION_RETROSPECTIVE",
+      "identity": "P01_LEFT_NEIGHBOR",
+      "group": "ESM4_ALL_LINEAGES",
+      "indices": [
+        80
+      ],
+      "prefix": "B1_09",
+      "source": "ESM4",
+      "frame": 80,
+      "context": [
+        633,
+        149,
+        1121,
+        637
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/P01_80_P01_LEFT_NEIGHBOR.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/P01_80_P01_LEFT_NEIGHBOR.npz",
+      "input_sha256": "d04958429d1a08568717bacd69e196704e4caedb1a192622c97fa2189d150c80",
+      "prediction_sha256": "a5ac7d11f8677b82df8bafcbde19b0196b78c1cd3190302a1ad8f1fe3e670c69",
+      "array_keys": {
+        "raw": "B1_09_raw",
+        "labels": "B1_09_labels",
+        "valid": "B1_09_valid",
+        "context": "B1_09_context",
+        "indices": "B1_09_indices"
+      },
+      "fingerprint": "ab0b377f86daf403548b1704a29a2917e7369556d65b6b281d78f9d4f9b32383",
+      "checkpoint_sha256": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b",
+      "unit_id": "P01_80_P01_LEFT_NEIGHBOR",
+      "input_shape": [
+        1,
+        3,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "AI_REASSIGNED_OBSERVABLE_PARTIAL_PORTIONS",
+      "historical_exposure": true
+    },
+    {
+      "id": "G01_40_G01_TRUNK",
+      "arm": "B1",
+      "split": "VALIDATION_RETROSPECTIVE",
+      "identity": "G01_TRUNK",
+      "group": "ESM4_ALL_LINEAGES",
+      "indices": [
+        40
+      ],
+      "prefix": "B1_10",
+      "source": "ESM4",
+      "frame": 40,
+      "context": [
+        436,
+        -34,
+        924,
+        454
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/G01_40_G01_TRUNK.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/G01_40_G01_TRUNK.npz",
+      "input_sha256": "8619bfe0930aa46e54d0495108bca790d5e8289028eb6cda14190cc9124ad9dc",
+      "prediction_sha256": "2c911f9b25c96cc2d2f275c0a38e23a1a1045e9d6a05b8d01b6cee3b4a14ef14",
+      "array_keys": {
+        "raw": "B1_10_raw",
+        "labels": "B1_10_labels",
+        "valid": "B1_10_valid",
+        "context": "B1_10_context",
+        "indices": "B1_10_indices"
+      },
+      "fingerprint": "ab0b377f86daf403548b1704a29a2917e7369556d65b6b281d78f9d4f9b32383",
+      "checkpoint_sha256": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b",
+      "unit_id": "G01_40_G01_TRUNK",
+      "input_shape": [
+        1,
+        3,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "AI_REASSIGNED_OBSERVABLE_PARTIAL_PORTIONS",
+      "historical_exposure": true
+    },
+    {
+      "id": "G01_60_G01_TRUNK",
+      "arm": "B1",
+      "split": "VALIDATION_RETROSPECTIVE",
+      "identity": "G01_TRUNK",
+      "group": "ESM4_ALL_LINEAGES",
+      "indices": [
+        60
+      ],
+      "prefix": "B1_11",
+      "source": "ESM4",
+      "frame": 60,
+      "context": [
+        436,
+        -34,
+        924,
+        454
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/G01_60_G01_TRUNK.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/G01_60_G01_TRUNK.npz",
+      "input_sha256": "893c81f0cbe43600ebad3db974197b9c566c878075740e14c581c8b56eca0e8b",
+      "prediction_sha256": "9d140dfd6e56673c12789f1593f0d601e36e2cbcf66553d008b84972c78fcb3d",
+      "array_keys": {
+        "raw": "B1_11_raw",
+        "labels": "B1_11_labels",
+        "valid": "B1_11_valid",
+        "context": "B1_11_context",
+        "indices": "B1_11_indices"
+      },
+      "fingerprint": "ab0b377f86daf403548b1704a29a2917e7369556d65b6b281d78f9d4f9b32383",
+      "checkpoint_sha256": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b",
+      "unit_id": "G01_60_G01_TRUNK",
+      "input_shape": [
+        1,
+        3,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "AI_REASSIGNED_OBSERVABLE_PARTIAL_PORTIONS",
+      "historical_exposure": true
+    },
+    {
+      "id": "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1",
+      "arm": "B1",
+      "split": "TRAIN",
+      "identity": "C01_FAINT_SEGMENT",
+      "group": "ESM1_ALL_LINEAGES",
+      "indices": [
+        68
+      ],
+      "prefix": "B1_12",
+      "source": "ESM1",
+      "frame": 68,
+      "context": [
+        816,
+        457,
+        1304,
+        945
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/preparacao_c01_68_v1/B1_C01_68.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1.npz",
+      "input_sha256": "33d099514768ce445b95c90008747f03ccbae58b3f9bfff6dfdb70bb29d352fe",
+      "prediction_sha256": "2b715bd1ff819ff77f34701c73b69fd9b763bf5560a3b0e32b30170bb0f35538",
+      "array_keys": {
+        "raw": "B1_12_raw",
+        "labels": "B1_12_labels",
+        "valid": "B1_12_valid",
+        "context": "B1_12_context",
+        "indices": "B1_12_indices"
+      },
+      "fingerprint": "ab0b377f86daf403548b1704a29a2917e7369556d65b6b281d78f9d4f9b32383",
+      "checkpoint_sha256": "0859b6771f36977e16a60a9f5e63d7c23e702db4d51a187443824be2ac0b237b",
+      "unit_id": "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1",
+      "input_shape": [
+        1,
+        3,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "Leonardo Maximino Bernardo",
+      "historical_exposure": null
+    },
+    {
+      "id": "C02_27_C02_AXIS",
+      "arm": "B2",
+      "split": "TRAIN",
+      "identity": "C02_AXIS",
+      "group": "ESM1_ALL_LINEAGES",
+      "indices": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "prefix": "B2_00",
+      "source": "ESM1",
+      "frame": 27,
+      "context": [
+        -91,
+        619,
+        397,
+        1107
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/C02_27_C02_AXIS.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/C02_27_C02_AXIS.npz",
+      "input_sha256": "a60dc969a82f4bbe445393b7d5214b9af46aeb841e3342b33d2fc0ab2ccf6208",
+      "prediction_sha256": "b5b7d4acf3027869da32e83a83abf8674ea9187716210794d35d7d8edd06f98f",
+      "array_keys": {
+        "raw": "B2_00_raw",
+        "labels": "B2_00_labels",
+        "valid": "B2_00_valid",
+        "context": "B2_00_context",
+        "indices": "B2_00_indices"
+      },
+      "fingerprint": "628e706d6c49189c404aff3e5a99956e0923304ab780b703e0e0675692d86c9d",
+      "checkpoint_sha256": "0297bde9b885de5cc55df0d88d24993aa4c15a00b0e00816b987043da0bc2258",
+      "unit_id": "C02_27_C02_AXIS",
+      "input_shape": [
+        1,
+        7,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "AI_REASSIGNED_OBSERVABLE_PARTIAL_PORTIONS",
+      "historical_exposure": true
+    },
+    {
+      "id": "C02_27_C02_NEIGHBOR",
+      "arm": "B2",
+      "split": "TRAIN",
+      "identity": "C02_NEIGHBOR",
+      "group": "ESM1_ALL_LINEAGES",
+      "indices": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "prefix": "B2_01",
+      "source": "ESM1",
+      "frame": 27,
+      "context": [
+        -57,
+        703,
+        431,
+        1191
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/C02_27_C02_NEIGHBOR.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/C02_27_C02_NEIGHBOR.npz",
+      "input_sha256": "670127aadec0589aa8b579adb904dcf3600fd859d2e825a8ca4487ffbc9d6fb2",
+      "prediction_sha256": "976a8e59b825e9b7d2c978731ca9efd619b10c7e3421077d783167e129265e1a",
+      "array_keys": {
+        "raw": "B2_01_raw",
+        "labels": "B2_01_labels",
+        "valid": "B2_01_valid",
+        "context": "B2_01_context",
+        "indices": "B2_01_indices"
+      },
+      "fingerprint": "628e706d6c49189c404aff3e5a99956e0923304ab780b703e0e0675692d86c9d",
+      "checkpoint_sha256": "0297bde9b885de5cc55df0d88d24993aa4c15a00b0e00816b987043da0bc2258",
+      "unit_id": "C02_27_C02_NEIGHBOR",
+      "input_shape": [
+        1,
+        7,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "AI_REASSIGNED_OBSERVABLE_PARTIAL_PORTIONS",
+      "historical_exposure": true
+    },
+    {
+      "id": "C02_40_C02_AXIS",
+      "arm": "B2",
+      "split": "TRAIN",
+      "identity": "C02_AXIS",
+      "group": "ESM1_ALL_LINEAGES",
+      "indices": [
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "prefix": "B2_02",
+      "source": "ESM1",
+      "frame": 40,
+      "context": [
+        -91,
+        619,
+        397,
+        1107
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/C02_40_C02_AXIS.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/C02_40_C02_AXIS.npz",
+      "input_sha256": "971edd44a1418a48945f3b395f915c6a197ee1d1075d2c78adfa8f646be9e928",
+      "prediction_sha256": "b42a5ec8b762e2eca17c2d393f1b2df6f2c1176766e27a3e7f65273e74428a64",
+      "array_keys": {
+        "raw": "B2_02_raw",
+        "labels": "B2_02_labels",
+        "valid": "B2_02_valid",
+        "context": "B2_02_context",
+        "indices": "B2_02_indices"
+      },
+      "fingerprint": "628e706d6c49189c404aff3e5a99956e0923304ab780b703e0e0675692d86c9d",
+      "checkpoint_sha256": "0297bde9b885de5cc55df0d88d24993aa4c15a00b0e00816b987043da0bc2258",
+      "unit_id": "C02_40_C02_AXIS",
+      "input_shape": [
+        1,
+        7,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "AI_REASSIGNED_OBSERVABLE_PARTIAL_PORTIONS",
+      "historical_exposure": true
+    },
+    {
+      "id": "C02_40_C02_NEIGHBOR",
+      "arm": "B2",
+      "split": "TRAIN",
+      "identity": "C02_NEIGHBOR",
+      "group": "ESM1_ALL_LINEAGES",
+      "indices": [
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "prefix": "B2_03",
+      "source": "ESM1",
+      "frame": 40,
+      "context": [
+        -57,
+        703,
+        431,
+        1191
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/C02_40_C02_NEIGHBOR.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/C02_40_C02_NEIGHBOR.npz",
+      "input_sha256": "d2056611c2ed8ac04e82df3e6e6f70a6bd2a3f439ed2061cc6c56f686e62884c",
+      "prediction_sha256": "04ab793db0b1761645b9de44cb656e3a1963f636aeb7ae8a7b9e5f529d2b864c",
+      "array_keys": {
+        "raw": "B2_03_raw",
+        "labels": "B2_03_labels",
+        "valid": "B2_03_valid",
+        "context": "B2_03_context",
+        "indices": "B2_03_indices"
+      },
+      "fingerprint": "628e706d6c49189c404aff3e5a99956e0923304ab780b703e0e0675692d86c9d",
+      "checkpoint_sha256": "0297bde9b885de5cc55df0d88d24993aa4c15a00b0e00816b987043da0bc2258",
+      "unit_id": "C02_40_C02_NEIGHBOR",
+      "input_shape": [
+        1,
+        7,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "AI_REASSIGNED_OBSERVABLE_PARTIAL_PORTIONS",
+      "historical_exposure": true
+    },
+    {
+      "id": "C01_68_C01_ATTACHED_REMNANT",
+      "arm": "B2",
+      "split": "TRAIN",
+      "identity": "C01_ATTACHED_REMNANT",
+      "group": "ESM1_ALL_LINEAGES",
+      "indices": [
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "prefix": "B2_04",
+      "source": "ESM1",
+      "frame": 68,
+      "context": [
+        793,
+        517,
+        1281,
+        1005
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/C01_68_C01_ATTACHED_REMNANT.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/C01_68_C01_ATTACHED_REMNANT.npz",
+      "input_sha256": "c66393a6e2df62a942f533735357dce1b17c8824ba0edb374085e76501a7f6b9",
+      "prediction_sha256": "0fa9bc8bcdc766e6aa7598b62f2f7348974fcb99f0bcbb7ab5d73b78024e5f75",
+      "array_keys": {
+        "raw": "B2_04_raw",
+        "labels": "B2_04_labels",
+        "valid": "B2_04_valid",
+        "context": "B2_04_context",
+        "indices": "B2_04_indices"
+      },
+      "fingerprint": "628e706d6c49189c404aff3e5a99956e0923304ab780b703e0e0675692d86c9d",
+      "checkpoint_sha256": "0297bde9b885de5cc55df0d88d24993aa4c15a00b0e00816b987043da0bc2258",
+      "unit_id": "C01_68_C01_ATTACHED_REMNANT",
+      "input_shape": [
+        1,
+        7,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "AI_REASSIGNED_OBSERVABLE_PARTIAL_PORTIONS",
+      "historical_exposure": true
+    },
+    {
+      "id": "C01_68_C01_UPPER_NEIGHBOR",
+      "arm": "B2",
+      "split": "TRAIN",
+      "identity": "C01_UPPER_NEIGHBOR",
+      "group": "ESM1_ALL_LINEAGES",
+      "indices": [
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "prefix": "B2_05",
+      "source": "ESM1",
+      "frame": 68,
+      "context": [
+        899,
+        425,
+        1387,
+        913
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/C01_68_C01_UPPER_NEIGHBOR.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/C01_68_C01_UPPER_NEIGHBOR.npz",
+      "input_sha256": "52822063e01290ebd85367582cb32d0246d1e18fc4e9dc98a1005bc534c9133c",
+      "prediction_sha256": "1469d38989fb3639e37277ca61d8cc21a495d8601cb486ff54b800aa41ca2209",
+      "array_keys": {
+        "raw": "B2_05_raw",
+        "labels": "B2_05_labels",
+        "valid": "B2_05_valid",
+        "context": "B2_05_context",
+        "indices": "B2_05_indices"
+      },
+      "fingerprint": "628e706d6c49189c404aff3e5a99956e0923304ab780b703e0e0675692d86c9d",
+      "checkpoint_sha256": "0297bde9b885de5cc55df0d88d24993aa4c15a00b0e00816b987043da0bc2258",
+      "unit_id": "C01_68_C01_UPPER_NEIGHBOR",
+      "input_shape": [
+        1,
+        7,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "AI_REASSIGNED_OBSERVABLE_PARTIAL_PORTIONS",
+      "historical_exposure": true
+    },
+    {
+      "id": "C01_80_C01_ATTACHED_REMNANT",
+      "arm": "B2",
+      "split": "TRAIN",
+      "identity": "C01_ATTACHED_REMNANT",
+      "group": "ESM1_ALL_LINEAGES",
+      "indices": [
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "prefix": "B2_06",
+      "source": "ESM1",
+      "frame": 80,
+      "context": [
+        793,
+        517,
+        1281,
+        1005
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/C01_80_C01_ATTACHED_REMNANT.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/C01_80_C01_ATTACHED_REMNANT.npz",
+      "input_sha256": "356597c34f00795826c4834d4c6e5bca686abecf0caaaf65bfc01ac9fb9c70b7",
+      "prediction_sha256": "8f6b5a5a8105f6f961789f269eef58b2d1ce8d6dfebd7d90afe6dd8f2e15201b",
+      "array_keys": {
+        "raw": "B2_06_raw",
+        "labels": "B2_06_labels",
+        "valid": "B2_06_valid",
+        "context": "B2_06_context",
+        "indices": "B2_06_indices"
+      },
+      "fingerprint": "628e706d6c49189c404aff3e5a99956e0923304ab780b703e0e0675692d86c9d",
+      "checkpoint_sha256": "0297bde9b885de5cc55df0d88d24993aa4c15a00b0e00816b987043da0bc2258",
+      "unit_id": "C01_80_C01_ATTACHED_REMNANT",
+      "input_shape": [
+        1,
+        7,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "AI_REASSIGNED_OBSERVABLE_PARTIAL_PORTIONS",
+      "historical_exposure": true
+    },
+    {
+      "id": "C01_80_C01_UPPER_NEIGHBOR",
+      "arm": "B2",
+      "split": "TRAIN",
+      "identity": "C01_UPPER_NEIGHBOR",
+      "group": "ESM1_ALL_LINEAGES",
+      "indices": [
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "prefix": "B2_07",
+      "source": "ESM1",
+      "frame": 80,
+      "context": [
+        899,
+        425,
+        1387,
+        913
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/C01_80_C01_UPPER_NEIGHBOR.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/C01_80_C01_UPPER_NEIGHBOR.npz",
+      "input_sha256": "b1152b27c76eec470822fe5103d15154b5187b1c56cf15241462c4a4e67ab44d",
+      "prediction_sha256": "1215b60b7e21dd6f53de51ad67d5469f37c577d792e3424a567d1abea558c938",
+      "array_keys": {
+        "raw": "B2_07_raw",
+        "labels": "B2_07_labels",
+        "valid": "B2_07_valid",
+        "context": "B2_07_context",
+        "indices": "B2_07_indices"
+      },
+      "fingerprint": "628e706d6c49189c404aff3e5a99956e0923304ab780b703e0e0675692d86c9d",
+      "checkpoint_sha256": "0297bde9b885de5cc55df0d88d24993aa4c15a00b0e00816b987043da0bc2258",
+      "unit_id": "C01_80_C01_UPPER_NEIGHBOR",
+      "input_shape": [
+        1,
+        7,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "AI_REASSIGNED_OBSERVABLE_PARTIAL_PORTIONS",
+      "historical_exposure": true
+    },
+    {
+      "id": "P01_80_P01_VERTICAL_PORTION",
+      "arm": "B2",
+      "split": "VALIDATION_RETROSPECTIVE",
+      "identity": "P01_VERTICAL_PORTION",
+      "group": "ESM4_ALL_LINEAGES",
+      "indices": [
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "prefix": "B2_08",
+      "source": "ESM4",
+      "frame": 80,
+      "context": [
+        683,
+        236,
+        1171,
+        724
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/P01_80_P01_VERTICAL_PORTION.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/P01_80_P01_VERTICAL_PORTION.npz",
+      "input_sha256": "fa31c629177f8ad42e321d06f5364c1a07274a459e7f1a0cdc0428270b1c38fc",
+      "prediction_sha256": "f8222013e38a271768b53a7d503a6c28431ae09182fb296d42025a5eec382d00",
+      "array_keys": {
+        "raw": "B2_08_raw",
+        "labels": "B2_08_labels",
+        "valid": "B2_08_valid",
+        "context": "B2_08_context",
+        "indices": "B2_08_indices"
+      },
+      "fingerprint": "628e706d6c49189c404aff3e5a99956e0923304ab780b703e0e0675692d86c9d",
+      "checkpoint_sha256": "0297bde9b885de5cc55df0d88d24993aa4c15a00b0e00816b987043da0bc2258",
+      "unit_id": "P01_80_P01_VERTICAL_PORTION",
+      "input_shape": [
+        1,
+        7,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "AI_REASSIGNED_OBSERVABLE_PARTIAL_PORTIONS",
+      "historical_exposure": true
+    },
+    {
+      "id": "P01_80_P01_LEFT_NEIGHBOR",
+      "arm": "B2",
+      "split": "VALIDATION_RETROSPECTIVE",
+      "identity": "P01_LEFT_NEIGHBOR",
+      "group": "ESM4_ALL_LINEAGES",
+      "indices": [
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "prefix": "B2_09",
+      "source": "ESM4",
+      "frame": 80,
+      "context": [
+        633,
+        149,
+        1121,
+        637
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/P01_80_P01_LEFT_NEIGHBOR.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/P01_80_P01_LEFT_NEIGHBOR.npz",
+      "input_sha256": "602318788e839693fd8cd117b3ebaa0a81baab629ac1288db4b0c6b0319fd666",
+      "prediction_sha256": "1c725189f8eea7495d77245c6c9f2342b207a364ffe0a5c0cf19900c9eebca34",
+      "array_keys": {
+        "raw": "B2_09_raw",
+        "labels": "B2_09_labels",
+        "valid": "B2_09_valid",
+        "context": "B2_09_context",
+        "indices": "B2_09_indices"
+      },
+      "fingerprint": "628e706d6c49189c404aff3e5a99956e0923304ab780b703e0e0675692d86c9d",
+      "checkpoint_sha256": "0297bde9b885de5cc55df0d88d24993aa4c15a00b0e00816b987043da0bc2258",
+      "unit_id": "P01_80_P01_LEFT_NEIGHBOR",
+      "input_shape": [
+        1,
+        7,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "AI_REASSIGNED_OBSERVABLE_PARTIAL_PORTIONS",
+      "historical_exposure": true
+    },
+    {
+      "id": "G01_40_G01_TRUNK",
+      "arm": "B2",
+      "split": "VALIDATION_RETROSPECTIVE",
+      "identity": "G01_TRUNK",
+      "group": "ESM4_ALL_LINEAGES",
+      "indices": [
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "prefix": "B2_10",
+      "source": "ESM4",
+      "frame": 40,
+      "context": [
+        436,
+        -34,
+        924,
+        454
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/G01_40_G01_TRUNK.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/G01_40_G01_TRUNK.npz",
+      "input_sha256": "b27e4ba410b154a1914caffc681f8cba6da6415f75db364ad60fb861090b5190",
+      "prediction_sha256": "7d240d0a48bcca34aeb01a24e243a1637cd3d977fb4f9fc0860520b402def22b",
+      "array_keys": {
+        "raw": "B2_10_raw",
+        "labels": "B2_10_labels",
+        "valid": "B2_10_valid",
+        "context": "B2_10_context",
+        "indices": "B2_10_indices"
+      },
+      "fingerprint": "628e706d6c49189c404aff3e5a99956e0923304ab780b703e0e0675692d86c9d",
+      "checkpoint_sha256": "0297bde9b885de5cc55df0d88d24993aa4c15a00b0e00816b987043da0bc2258",
+      "unit_id": "G01_40_G01_TRUNK",
+      "input_shape": [
+        1,
+        7,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "AI_REASSIGNED_OBSERVABLE_PARTIAL_PORTIONS",
+      "historical_exposure": true
+    },
+    {
+      "id": "G01_60_G01_TRUNK",
+      "arm": "B2",
+      "split": "VALIDATION_RETROSPECTIVE",
+      "identity": "G01_TRUNK",
+      "group": "ESM4_ALL_LINEAGES",
+      "indices": [
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "prefix": "B2_11",
+      "source": "ESM4",
+      "frame": 60,
+      "context": [
+        436,
+        -34,
+        924,
+        454
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/G01_60_G01_TRUNK.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/G01_60_G01_TRUNK.npz",
+      "input_sha256": "f9b0f45484d9ba8915e22c3392a604173944d3380bb88b32a69d3933017f9f53",
+      "prediction_sha256": "fb2bf8de8ce83b6476600e08c59533b672f686b9bf6b16f384133769c0f8b9ae",
+      "array_keys": {
+        "raw": "B2_11_raw",
+        "labels": "B2_11_labels",
+        "valid": "B2_11_valid",
+        "context": "B2_11_context",
+        "indices": "B2_11_indices"
+      },
+      "fingerprint": "628e706d6c49189c404aff3e5a99956e0923304ab780b703e0e0675692d86c9d",
+      "checkpoint_sha256": "0297bde9b885de5cc55df0d88d24993aa4c15a00b0e00816b987043da0bc2258",
+      "unit_id": "G01_60_G01_TRUNK",
+      "input_shape": [
+        1,
+        7,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "AI_REASSIGNED_OBSERVABLE_PARTIAL_PORTIONS",
+      "historical_exposure": true
+    },
+    {
+      "id": "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1",
+      "arm": "B2",
+      "split": "TRAIN",
+      "identity": "C01_FAINT_SEGMENT",
+      "group": "ESM1_ALL_LINEAGES",
+      "indices": [
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "prefix": "B2_12",
+      "source": "ESM1",
+      "frame": 68,
+      "context": [
+        816,
+        457,
+        1304,
+        945
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/preparacao_c01_68_v1/B2_C01_68.npz",
+      "prediction_path": "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1.npz",
+      "input_sha256": "c1183a48f85cc05368ec50b6f6f76887e1a5594192d47f72b4ee2febacb2ad4a",
+      "prediction_sha256": "afa3f4e3fcdb124ca4f5f536b4900ed6e42f7d805a99f2e2ea745351a4a90a3a",
+      "array_keys": {
+        "raw": "B2_12_raw",
+        "labels": "B2_12_labels",
+        "valid": "B2_12_valid",
+        "context": "B2_12_context",
+        "indices": "B2_12_indices"
+      },
+      "fingerprint": "628e706d6c49189c404aff3e5a99956e0923304ab780b703e0e0675692d86c9d",
+      "checkpoint_sha256": "0297bde9b885de5cc55df0d88d24993aa4c15a00b0e00816b987043da0bc2258",
+      "unit_id": "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1",
+      "input_shape": [
+        1,
+        7,
+        488,
+        488
+      ],
+      "reference_semantics": "TARGET_MEMBERSHIP_NOT_LIQUID",
+      "reference_author": "Leonardo Maximino Bernardo",
+      "historical_exposure": null
+    }
+  ],
+  "input_examples": {
+    "B1": {
+      "array_key": "B1_C01_68_input",
+      "input_shape": [
+        1,
+        3,
+        488,
+        488
+      ],
+      "row_prefix": "B1_12",
+      "id": "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1",
+      "context": [
+        816,
+        457,
+        1304,
+        945
+      ],
+      "indices": [
+        68
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/preparacao_c01_68_v1/B1_C01_68.npz",
+      "input_sha256": "33d099514768ce445b95c90008747f03ccbae58b3f9bfff6dfdb70bb29d352fe",
+      "channel_order": [
+        "I(68)/127.5-1",
+        "D_positive/64 clipped [0,1]",
+        "D_negative/64 clipped [0,1]"
+      ],
+      "prompt_from_historical_reference": true,
+      "semantics": "Actual prepared tensor used in historical C01/68 faint membership task; not a new forward."
+    },
+    "B2": {
+      "array_key": "B2_C01_68_input",
+      "input_shape": [
+        1,
+        7,
+        488,
+        488
+      ],
+      "row_prefix": "B2_12",
+      "id": "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1",
+      "context": [
+        816,
+        457,
+        1304,
+        945
+      ],
+      "indices": [
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "input_path": "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/preparacao_c01_68_v1/B2_C01_68.npz",
+      "input_sha256": "c1183a48f85cc05368ec50b6f6f76887e1a5594192d47f72b4ee2febacb2ad4a",
+      "channel_order": [
+        "I(66)/127.5-1",
+        "I(67)/127.5-1",
+        "I(68)/127.5-1",
+        "I(69)/127.5-1",
+        "I(70)/127.5-1",
+        "D_positive/64 clipped [0,1]",
+        "D_negative/64 clipped [0,1]"
+      ],
+      "prompt_from_historical_reference": true,
+      "semantics": "Actual prepared tensor used in historical C01/68 faint membership task; not a new forward."
+    }
+  },
+  "array_keys": [
+    "B1_00_raw",
+    "B1_00_labels",
+    "B1_00_valid",
+    "B1_00_context",
+    "B1_00_indices",
+    "B1_01_raw",
+    "B1_01_labels",
+    "B1_01_valid",
+    "B1_01_context",
+    "B1_01_indices",
+    "B1_02_raw",
+    "B1_02_labels",
+    "B1_02_valid",
+    "B1_02_context",
+    "B1_02_indices",
+    "B1_03_raw",
+    "B1_03_labels",
+    "B1_03_valid",
+    "B1_03_context",
+    "B1_03_indices",
+    "B1_04_raw",
+    "B1_04_labels",
+    "B1_04_valid",
+    "B1_04_context",
+    "B1_04_indices",
+    "B1_05_raw",
+    "B1_05_labels",
+    "B1_05_valid",
+    "B1_05_context",
+    "B1_05_indices",
+    "B1_06_raw",
+    "B1_06_labels",
+    "B1_06_valid",
+    "B1_06_context",
+    "B1_06_indices",
+    "B1_07_raw",
+    "B1_07_labels",
+    "B1_07_valid",
+    "B1_07_context",
+    "B1_07_indices",
+    "B1_08_raw",
+    "B1_08_labels",
+    "B1_08_valid",
+    "B1_08_context",
+    "B1_08_indices",
+    "B1_09_raw",
+    "B1_09_labels",
+    "B1_09_valid",
+    "B1_09_context",
+    "B1_09_indices",
+    "B1_10_raw",
+    "B1_10_labels",
+    "B1_10_valid",
+    "B1_10_context",
+    "B1_10_indices",
+    "B1_11_raw",
+    "B1_11_labels",
+    "B1_11_valid",
+    "B1_11_context",
+    "B1_11_indices",
+    "B1_12_raw",
+    "B1_12_labels",
+    "B1_12_valid",
+    "B1_12_context",
+    "B1_12_indices",
+    "B1_C01_68_input",
+    "B2_00_raw",
+    "B2_00_labels",
+    "B2_00_valid",
+    "B2_00_context",
+    "B2_00_indices",
+    "B2_01_raw",
+    "B2_01_labels",
+    "B2_01_valid",
+    "B2_01_context",
+    "B2_01_indices",
+    "B2_02_raw",
+    "B2_02_labels",
+    "B2_02_valid",
+    "B2_02_context",
+    "B2_02_indices",
+    "B2_03_raw",
+    "B2_03_labels",
+    "B2_03_valid",
+    "B2_03_context",
+    "B2_03_indices",
+    "B2_04_raw",
+    "B2_04_labels",
+    "B2_04_valid",
+    "B2_04_context",
+    "B2_04_indices",
+    "B2_05_raw",
+    "B2_05_labels",
+    "B2_05_valid",
+    "B2_05_context",
+    "B2_05_indices",
+    "B2_06_raw",
+    "B2_06_labels",
+    "B2_06_valid",
+    "B2_06_context",
+    "B2_06_indices",
+    "B2_07_raw",
+    "B2_07_labels",
+    "B2_07_valid",
+    "B2_07_context",
+    "B2_07_indices",
+    "B2_08_raw",
+    "B2_08_labels",
+    "B2_08_valid",
+    "B2_08_context",
+    "B2_08_indices",
+    "B2_09_raw",
+    "B2_09_labels",
+    "B2_09_valid",
+    "B2_09_context",
+    "B2_09_indices",
+    "B2_10_raw",
+    "B2_10_labels",
+    "B2_10_valid",
+    "B2_10_context",
+    "B2_10_indices",
+    "B2_11_raw",
+    "B2_11_labels",
+    "B2_11_valid",
+    "B2_11_context",
+    "B2_11_indices",
+    "B2_12_raw",
+    "B2_12_labels",
+    "B2_12_valid",
+    "B2_12_context",
+    "B2_12_indices",
+    "B2_C01_68_input"
+  ],
+  "rows_verified_after_reopening": [
+    {
+      "arm": "B1",
+      "id": "C02_27_C02_AXIS",
+      "TP": 683,
+      "FP": 2031,
+      "FN": 326,
+      "TN": 4676,
+      "unknown_predicted": 5407
+    },
+    {
+      "arm": "B1",
+      "id": "C02_27_C02_NEIGHBOR",
+      "TP": 286,
+      "FP": 186,
+      "FN": 0,
+      "TN": 7244,
+      "unknown_predicted": 8668
+    },
+    {
+      "arm": "B1",
+      "id": "C02_40_C02_AXIS",
+      "TP": 1194,
+      "FP": 981,
+      "FN": 528,
+      "TN": 3142,
+      "unknown_predicted": 6517
+    },
+    {
+      "arm": "B1",
+      "id": "C02_40_C02_NEIGHBOR",
+      "TP": 271,
+      "FP": 654,
+      "FN": 0,
+      "TN": 4920,
+      "unknown_predicted": 8607
+    },
+    {
+      "arm": "B1",
+      "id": "C01_68_C01_ATTACHED_REMNANT",
+      "TP": 807,
+      "FP": 238,
+      "FN": 9,
+      "TN": 3851,
+      "unknown_predicted": 10630
+    },
+    {
+      "arm": "B1",
+      "id": "C01_68_C01_UPPER_NEIGHBOR",
+      "TP": 701,
+      "FP": 946,
+      "FN": 0,
+      "TN": 3258,
+      "unknown_predicted": 9078
+    },
+    {
+      "arm": "B1",
+      "id": "C01_80_C01_ATTACHED_REMNANT",
+      "TP": 975,
+      "FP": 582,
+      "FN": 0,
+      "TN": 3696,
+      "unknown_predicted": 9993
+    },
+    {
+      "arm": "B1",
+      "id": "C01_80_C01_UPPER_NEIGHBOR",
+      "TP": 827,
+      "FP": 1122,
+      "FN": 0,
+      "TN": 3304,
+      "unknown_predicted": 8358
+    },
+    {
+      "arm": "B1",
+      "id": "P01_80_P01_VERTICAL_PORTION",
+      "TP": 402,
+      "FP": 895,
+      "FN": 496,
+      "TN": 2711,
+      "unknown_predicted": 7482
+    },
+    {
+      "arm": "B1",
+      "id": "P01_80_P01_LEFT_NEIGHBOR",
+      "TP": 676,
+      "FP": 507,
+      "FN": 0,
+      "TN": 3321,
+      "unknown_predicted": 10727
+    },
+    {
+      "arm": "B1",
+      "id": "G01_40_G01_TRUNK",
+      "TP": 756,
+      "FP": 1095,
+      "FN": 705,
+      "TN": 16433,
+      "unknown_predicted": 7457
+    },
+    {
+      "arm": "B1",
+      "id": "G01_60_G01_TRUNK",
+      "TP": 911,
+      "FP": 597,
+      "FN": 811,
+      "TN": 9720,
+      "unknown_predicted": 8917
+    },
+    {
+      "arm": "B1",
+      "id": "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1",
+      "TP": 285,
+      "FP": 0,
+      "FN": 322,
+      "TN": 0,
+      "unknown_predicted": 8986
+    },
+    {
+      "arm": "B2",
+      "id": "C02_27_C02_AXIS",
+      "TP": 1009,
+      "FP": 0,
+      "FN": 0,
+      "TN": 6707,
+      "unknown_predicted": 4149
+    },
+    {
+      "arm": "B2",
+      "id": "C02_27_C02_NEIGHBOR",
+      "TP": 286,
+      "FP": 107,
+      "FN": 0,
+      "TN": 7323,
+      "unknown_predicted": 4889
+    },
+    {
+      "arm": "B2",
+      "id": "C02_40_C02_AXIS",
+      "TP": 1715,
+      "FP": 0,
+      "FN": 7,
+      "TN": 4123,
+      "unknown_predicted": 4475
+    },
+    {
+      "arm": "B2",
+      "id": "C02_40_C02_NEIGHBOR",
+      "TP": 271,
+      "FP": 12,
+      "FN": 0,
+      "TN": 5562,
+      "unknown_predicted": 4825
+    },
+    {
+      "arm": "B2",
+      "id": "C01_68_C01_ATTACHED_REMNANT",
+      "TP": 816,
+      "FP": 0,
+      "FN": 0,
+      "TN": 4089,
+      "unknown_predicted": 6003
+    },
+    {
+      "arm": "B2",
+      "id": "C01_68_C01_UPPER_NEIGHBOR",
+      "TP": 701,
+      "FP": 0,
+      "FN": 0,
+      "TN": 4204,
+      "unknown_predicted": 4163
+    },
+    {
+      "arm": "B2",
+      "id": "C01_80_C01_ATTACHED_REMNANT",
+      "TP": 975,
+      "FP": 0,
+      "FN": 0,
+      "TN": 4278,
+      "unknown_predicted": 3658
+    },
+    {
+      "arm": "B2",
+      "id": "C01_80_C01_UPPER_NEIGHBOR",
+      "TP": 827,
+      "FP": 0,
+      "FN": 0,
+      "TN": 4426,
+      "unknown_predicted": 3039
+    },
+    {
+      "arm": "B2",
+      "id": "P01_80_P01_VERTICAL_PORTION",
+      "TP": 547,
+      "FP": 91,
+      "FN": 351,
+      "TN": 3515,
+      "unknown_predicted": 2611
+    },
+    {
+      "arm": "B2",
+      "id": "P01_80_P01_LEFT_NEIGHBOR",
+      "TP": 676,
+      "FP": 541,
+      "FN": 0,
+      "TN": 3287,
+      "unknown_predicted": 10136
+    },
+    {
+      "arm": "B2",
+      "id": "G01_40_G01_TRUNK",
+      "TP": 681,
+      "FP": 342,
+      "FN": 780,
+      "TN": 17186,
+      "unknown_predicted": 4566
+    },
+    {
+      "arm": "B2",
+      "id": "G01_60_G01_TRUNK",
+      "TP": 774,
+      "FP": 361,
+      "FN": 948,
+      "TN": 9956,
+      "unknown_predicted": 9470
+    },
+    {
+      "arm": "B2",
+      "id": "C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1",
+      "TP": 607,
+      "FP": 0,
+      "FN": 0,
+      "TN": 0,
+      "unknown_predicted": 13774
+    }
+  ],
+  "sources": {
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/C02_27_C02_AXIS.npz": "26c987d1aab39b0c7d382c8c3082e6b8ffc9b9c85b948c9074a4b7423b000433",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/C02_27_C02_AXIS.npz": "3d0bb90c081d307bd15889fd4e594c41909ffb61b0fe4333a07f4a7fce5248fd",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/C02_27_C02_NEIGHBOR.npz": "a046806af7fa207a258a709fced76a0a9614dd4812a788d8049e732508ddd58c",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/C02_27_C02_NEIGHBOR.npz": "c8e37b8efd0ffca77aa255d2c485d27410f8200accb6f0da0b92c961f0a9728c",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/C02_40_C02_AXIS.npz": "4594e20254da198d96a1fb5345b17b6cb967b45a7f137285440c546cb1bf5c30",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/C02_40_C02_AXIS.npz": "75839b599dd143c094286b8a2dad70cba8fdced7770f6db161d5e9e2c39ffc61",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/C02_40_C02_NEIGHBOR.npz": "02b09112e649c352daa09f23d7f3fb9aeeca03a9e275e4edd2dc15b662695d3d",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/C02_40_C02_NEIGHBOR.npz": "ff7c282ec63ef1dc97c1c8ef1f2ced5e1bb70d7404fc1403fab60e697502d1fe",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/C01_68_C01_ATTACHED_REMNANT.npz": "542a76f120f68e8361ec16212a9ec69827bea5597be172b4016a00b4cfd0fa4e",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/C01_68_C01_ATTACHED_REMNANT.npz": "98b15bf1901149c750872ad4d1ba855e23321e28c29b636b2e92586cb5fbd329",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/C01_68_C01_UPPER_NEIGHBOR.npz": "b0cda5efb808cb9537f86f8f240e50f6b6e882e7f281742f08a532b014f8fb29",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/C01_68_C01_UPPER_NEIGHBOR.npz": "e108aa77aade833dce23f6ceeb90d35e5539dec7f18f58cdb2b5c6c87c4ec09a",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/C01_80_C01_ATTACHED_REMNANT.npz": "eed5d6bb80027957424578a925e7932fcc6dc74d13d6123d634c7fd748eddc6e",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/C01_80_C01_ATTACHED_REMNANT.npz": "f7c6d1ebde901bdc9fe76054ab6dd07ed436c7509b0aaf35dedc9e1ba644fec2",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/C01_80_C01_UPPER_NEIGHBOR.npz": "d3a69e6262c0ab6722e5021edc465b4ac60a1cc376ad79000b5097ab6daa3603",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/C01_80_C01_UPPER_NEIGHBOR.npz": "09cb6e1861b094ce99a402dcde3166e0415a583e4c517116dfb562eee4422105",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/P01_80_P01_VERTICAL_PORTION.npz": "604581cd5fef73b8c5c783d5c72a1f32d894143c973131fd70b01e5f687513e7",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/P01_80_P01_VERTICAL_PORTION.npz": "1ae17611098e2ce556281adbee421fe218469d3d1d15618b790160de58dadd3d",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/P01_80_P01_LEFT_NEIGHBOR.npz": "d04958429d1a08568717bacd69e196704e4caedb1a192622c97fa2189d150c80",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/P01_80_P01_LEFT_NEIGHBOR.npz": "a5ac7d11f8677b82df8bafcbde19b0196b78c1cd3190302a1ad8f1fe3e670c69",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/G01_40_G01_TRUNK.npz": "8619bfe0930aa46e54d0495108bca790d5e8289028eb6cda14190cc9124ad9dc",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/G01_40_G01_TRUNK.npz": "2c911f9b25c96cc2d2f275c0a38e23a1a1045e9d6a05b8d01b6cee3b4a14ef14",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B1/G01_60_G01_TRUNK.npz": "893c81f0cbe43600ebad3db974197b9c566c878075740e14c581c8b56eca0e8b",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/G01_60_G01_TRUNK.npz": "9d140dfd6e56673c12789f1593f0d601e36e2cbcf66553d008b84972c78fcb3d",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/preparacao_c01_68_v1/B1_C01_68.npz": "33d099514768ce445b95c90008747f03ccbae58b3f9bfff6dfdb70bb29d352fe",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B1/predictions/C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1.npz": "2b715bd1ff819ff77f34701c73b69fd9b763bf5560a3b0e32b30170bb0f35538",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/C02_27_C02_AXIS.npz": "a60dc969a82f4bbe445393b7d5214b9af46aeb841e3342b33d2fc0ab2ccf6208",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/C02_27_C02_AXIS.npz": "b5b7d4acf3027869da32e83a83abf8674ea9187716210794d35d7d8edd06f98f",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/C02_27_C02_NEIGHBOR.npz": "670127aadec0589aa8b579adb904dcf3600fd859d2e825a8ca4487ffbc9d6fb2",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/C02_27_C02_NEIGHBOR.npz": "976a8e59b825e9b7d2c978731ca9efd619b10c7e3421077d783167e129265e1a",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/C02_40_C02_AXIS.npz": "971edd44a1418a48945f3b395f915c6a197ee1d1075d2c78adfa8f646be9e928",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/C02_40_C02_AXIS.npz": "b42a5ec8b762e2eca17c2d393f1b2df6f2c1176766e27a3e7f65273e74428a64",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/C02_40_C02_NEIGHBOR.npz": "d2056611c2ed8ac04e82df3e6e6f70a6bd2a3f439ed2061cc6c56f686e62884c",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/C02_40_C02_NEIGHBOR.npz": "04ab793db0b1761645b9de44cb656e3a1963f636aeb7ae8a7b9e5f529d2b864c",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/C01_68_C01_ATTACHED_REMNANT.npz": "c66393a6e2df62a942f533735357dce1b17c8824ba0edb374085e76501a7f6b9",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/C01_68_C01_ATTACHED_REMNANT.npz": "0fa9bc8bcdc766e6aa7598b62f2f7348974fcb99f0bcbb7ab5d73b78024e5f75",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/C01_68_C01_UPPER_NEIGHBOR.npz": "52822063e01290ebd85367582cb32d0246d1e18fc4e9dc98a1005bc534c9133c",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/C01_68_C01_UPPER_NEIGHBOR.npz": "1469d38989fb3639e37277ca61d8cc21a495d8601cb486ff54b800aa41ca2209",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/C01_80_C01_ATTACHED_REMNANT.npz": "356597c34f00795826c4834d4c6e5bca686abecf0caaaf65bfc01ac9fb9c70b7",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/C01_80_C01_ATTACHED_REMNANT.npz": "8f6b5a5a8105f6f961789f269eef58b2d1ce8d6dfebd7d90afe6dd8f2e15201b",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/C01_80_C01_UPPER_NEIGHBOR.npz": "b1152b27c76eec470822fe5103d15154b5187b1c56cf15241462c4a4e67ab44d",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/C01_80_C01_UPPER_NEIGHBOR.npz": "1215b60b7e21dd6f53de51ad67d5469f37c577d792e3424a567d1abea558c938",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/P01_80_P01_VERTICAL_PORTION.npz": "fa31c629177f8ad42e321d06f5364c1a07274a459e7f1a0cdc0428270b1c38fc",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/P01_80_P01_VERTICAL_PORTION.npz": "f8222013e38a271768b53a7d503a6c28431ae09182fb296d42025a5eec382d00",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/P01_80_P01_LEFT_NEIGHBOR.npz": "602318788e839693fd8cd117b3ebaa0a81baab629ac1288db4b0c6b0319fd666",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/P01_80_P01_LEFT_NEIGHBOR.npz": "1c725189f8eea7495d77245c6c9f2342b207a364ffe0a5c0cf19900c9eebca34",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/G01_40_G01_TRUNK.npz": "b27e4ba410b154a1914caffc681f8cba6da6415f75db364ad60fb861090b5190",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/G01_40_G01_TRUNK.npz": "7d240d0a48bcca34aeb01a24e243a1637cd3d977fb4f9fc0860520b402def22b",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/entradas/B2/G01_60_G01_TRUNK.npz": "f9b0f45484d9ba8915e22c3392a604173944d3380bb88b32a69d3933017f9f53",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/G01_60_G01_TRUNK.npz": "fb2bf8de8ce83b6476600e08c59533b672f686b9bf6b16f384133769c0f8b9ae",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/preparacao_c01_68_v1/B2_C01_68.npz": "c1183a48f85cc05368ec50b6f6f76887e1a5594192d47f72b4ee2febacb2ad4a",
+    "experimento_integrado/fechamento_cientifico_v2/MODELOS/SEGMENTATION_SCOPE_1/B2/predictions/C01_ESM1_68_460a533fc5a34a70a27e11d23865ccdf_prep_v1.npz": "afa3f4e3fcdb124ca4f5f536b4900ed6e42f7d805a99f2e2ea745351a4a90a3a",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/ENTRADAS.json": "a8baa04aa334ccb9136a52b095d6947fd8f522be296b8a8bc05ca7241ce9e7c2",
+    "experimento_integrado/fechamento_cientifico_v2/REFERENCIAS_V2/banco_comparavel_v1/BANCO_COMPARAVEL.json": "0662626bcb4e3bad2c7030c242ece521a43ace362ea3a2083eb97ff198a75cf8"
+  },
+  "sources_unchanged": true,
+  "neural_forwards": 0,
+  "optimizer_updates": 0,
+  "note": "Exact existing boolean prediction masks, aligned int8 labels and validity. Logits omitted; no new inference. Native contexts retained for coordinate mapping."
+}

@@ -1,0 +1,140 @@
+{
+  "B1": {
+    "metrics": {
+      "TP": 2745,
+      "FP": 3094,
+      "FN": 2012,
+      "TN": 32185,
+      "positive_hit": 2745,
+      "positive_total": 4757,
+      "negative_included": 3094,
+      "negative_total": 35279,
+      "positive_recovery": 0.5770443556863569,
+      "negative_fraction": 0.08770089855154625,
+      "conditional_dice": 0.5181200453001132,
+      "conditional_iou": 0.3496369889186091,
+      "conditional_precision": 0.4701147456756294,
+      "conditional_accuracy": 0.8724647816964731,
+      "metric_terms": {
+        "positive_recovery": {
+          "numerator": 2745,
+          "denominator": 4757,
+          "formula": "TP / (TP + FN)",
+          "substitution": "2745 / (2745 + 2012)",
+          "value": 0.5770443556863569
+        },
+        "negative_fraction": {
+          "numerator": 3094,
+          "denominator": 35279,
+          "formula": "FP / (FP + TN)",
+          "substitution": "3094 / (3094 + 32185)",
+          "value": 0.08770089855154625
+        },
+        "conditional_dice": {
+          "numerator": 5490,
+          "denominator": 10596,
+          "formula": "2TP / (2TP + FP + FN)",
+          "substitution": "2×2745 / (2×2745 + 3094 + 2012)",
+          "value": 0.5181200453001132
+        },
+        "conditional_iou": {
+          "numerator": 2745,
+          "denominator": 7851,
+          "formula": "TP / (TP + FP + FN)",
+          "substitution": "2745 / (2745 + 3094 + 2012)",
+          "value": 0.3496369889186091
+        },
+        "conditional_precision": {
+          "numerator": 2745,
+          "denominator": 5839,
+          "formula": "TP / (TP + FP)",
+          "substitution": "2745 / (2745 + 3094)",
+          "value": 0.4701147456756294
+        },
+        "conditional_accuracy": {
+          "numerator": 34930,
+          "denominator": 40036,
+          "formula": "(TP + TN) / conhecidos",
+          "substitution": "(2745 + 32185) / (2745 + 32185 + 3094 + 2012)",
+          "value": 0.8724647816964731
+        }
+      }
+    },
+    "dice_macro_historical": 0.5346213188121753,
+    "valid_occurrences": 917440,
+    "known_occurrences": 40036,
+    "reference_coverage": 0.04363882106731776,
+    "unknown_predicted": 34583,
+    "unknown_occurrences": 877404,
+    "units": 4
+  },
+  "B2": {
+    "metrics": {
+      "TP": 2678,
+      "FP": 1335,
+      "FN": 2079,
+      "TN": 33944,
+      "positive_hit": 2678,
+      "positive_total": 4757,
+      "negative_included": 1335,
+      "negative_total": 35279,
+      "positive_recovery": 0.5629598486441034,
+      "negative_fraction": 0.03784120865103886,
+      "conditional_dice": 0.6107183580387685,
+      "conditional_iou": 0.4395929087327643,
+      "conditional_precision": 0.6673311736855221,
+      "conditional_accuracy": 0.9147267459286642,
+      "metric_terms": {
+        "positive_recovery": {
+          "numerator": 2678,
+          "denominator": 4757,
+          "formula": "TP / (TP + FN)",
+          "substitution": "2678 / (2678 + 2079)",
+          "value": 0.5629598486441034
+        },
+        "negative_fraction": {
+          "numerator": 1335,
+          "denominator": 35279,
+          "formula": "FP / (FP + TN)",
+          "substitution": "1335 / (1335 + 33944)",
+          "value": 0.03784120865103886
+        },
+        "conditional_dice": {
+          "numerator": 5356,
+          "denominator": 8770,
+          "formula": "2TP / (2TP + FP + FN)",
+          "substitution": "2×2678 / (2×2678 + 1335 + 2079)",
+          "value": 0.6107183580387685
+        },
+        "conditional_iou": {
+          "numerator": 2678,
+          "denominator": 6092,
+          "formula": "TP / (TP + FP + FN)",
+          "substitution": "2678 / (2678 + 1335 + 2079)",
+          "value": 0.4395929087327643
+        },
+        "conditional_precision": {
+          "numerator": 2678,
+          "denominator": 4013,
+          "formula": "TP / (TP + FP)",
+          "substitution": "2678 / (2678 + 1335)",
+          "value": 0.6673311736855221
+        },
+        "conditional_accuracy": {
+          "numerator": 36622,
+          "denominator": 40036,
+          "formula": "(TP + TN) / conhecidos",
+          "substitution": "(2678 + 33944) / (2678 + 33944 + 1335 + 2079)",
+          "value": 0.9147267459286642
+        }
+      }
+    },
+    "dice_macro_historical": 0.6571726555552487,
+    "valid_occurrences": 917440,
+    "known_occurrences": 40036,
+    "reference_coverage": 0.04363882106731776,
+    "unknown_predicted": 26783,
+    "unknown_occurrences": 877404,
+    "units": 4
+  }
+}

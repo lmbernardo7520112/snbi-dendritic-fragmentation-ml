@@ -1,0 +1,17 @@
+test_absent_class_is_not_in_bce_class_mean (test_dominio.DomainTests.test_absent_class_is_not_in_bce_class_mean) ... ok
+test_channel_check_precedes_gray_extraction (test_dominio.DomainTests.test_channel_check_precedes_gray_extraction) ... ok
+test_interval_conservative_difference_without_centres (test_dominio.DomainTests.test_interval_conservative_difference_without_centres) ... ok
+test_invalid_is_separate_and_does_not_enter_unknown_denominator (test_dominio.DomainTests.test_invalid_is_separate_and_does_not_enter_unknown_denominator) ... ok
+test_loss_ignores_unknown_and_uses_present_class_means (test_dominio.DomainTests.test_loss_ignores_unknown_and_uses_present_class_means) ... ok
+test_metrics_on_directed_support_are_conditional_only (test_dominio.DomainTests.test_metrics_on_directed_support_are_conditional_only) ... ok
+test_micro_and_macro_have_explicit_different_blocks (test_dominio.DomainTests.test_micro_and_macro_have_explicit_different_blocks) ... ok
+test_missing_input_has_no_synthetic_fallback (test_dominio.DomainTests.test_missing_input_has_no_synthetic_fallback) ... ok
+test_reference_union_exact_and_external_unknown_unchanged (test_dominio.DomainTests.test_reference_union_exact_and_external_unknown_unchanged) ... ok
+test_reflected_padding_never_creates_valid_native_observations (test_dominio.DomainTests.test_reflected_padding_never_creates_valid_native_observations) ... ok
+test_signed_difference_preserves_negative_values (test_dominio.DomainTests.test_signed_difference_preserves_negative_values) ... ok
+test_unknown_is_not_negative_and_absent_negative_rate_is_null (test_dominio.DomainTests.test_unknown_is_not_negative_and_absent_negative_rate_is_null) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.003s
+
+OK

@@ -1,0 +1,7 @@
+Carregamento de Dados: integração e demonstração de uso da base de dados selecionada na etapa anterior em notebook Python, uso de bibliotecas para exploração de dados, visualização, e transformação e integração (quando necessário).
+2.1.4 Experimentação: Parte 1
+Pipeline: carregamento e tratamento de dados, divisão do dataset, carregamento de modelo pré-treinado ou de modelo não inicializado. Treinamento (modelo base ou modelo fine-tunado, validação e teste com métricas relevantes. Salvaguarda e carregamento de modelos. Comparativo entre modelos (benchmarking). Análise e organização dos resultados. Na análise dos resultados, definir função de perda (seja MSE, softmax ou outra) e as métricas (rmse, mae, r² para regressão, IoU para segmentação, acurácia, F1-score, AUC-ROC, para classificação, etc).
+2.1.5 Experimentação: Parte 2
+Refinamento dos estudos exploratórios da etapa anterior.
+Tarefa 4: Pipeline de Experimentação e Benchmarking
+Tarefa 5: Otimização e Refinamento dos Modelos

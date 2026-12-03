@@ -1,0 +1,16 @@
+{
+  "model": "sam2.1_hiera_tiny",
+  "config": "configs/sam2.1/sam2.1_hiera_t.yaml",
+  "device": "cpu",
+  "torch_threads": 4,
+  "dtype": "float32",
+  "image_size": 1024,
+  "apply_postprocessing": false,
+  "fill_hole_area": 0,
+  "mask_threshold_logit": 0,
+  "native_resize": "PIL bilinear full native RGB to 1024 square; ImageNet mean/std; logits bilinear return align_corners=False; no JPEG",
+  "max_A1_correction_rounds": 1,
+  "max_corrected_frames_per_case": 3,
+  "author": "AI_PROPOSED",
+  "selection_not_by_evaluation": true
+}
